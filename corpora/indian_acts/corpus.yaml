@@ -1,0 +1,34 @@
+name: indian_acts
+description: >
+  Four Indian central Acts with different drafting styles: the Right to
+  Information Act, 2005 (short, procedural), the Consumer Protection Act, 2019
+  (long, many definitions), the Information Technology Act, 2000 (technical
+  terms, many amendments) and the Indian Contract Act, 1872 (old drafting style,
+  illustrations).
+  Note: Schedules contain tables that do not extract cleanly; no gold questions
+  are written on Schedules.
+source: |
+  India Code (https://www.indiacode.nic.in/). Official PDFs downloaded by hand
+  and kept in raw/; converted to text with scripts/pdf_to_text.py (pypdf), which
+  removes page numbers, the IndiaCode watermark, the cover, list of amending Acts,
+  list of abbreviations, arrangement of sections, the Statement of Objects and
+  Reasons, footnotes without amendment text and inline footnote markers ("1[",
+  "]", "2***", superscript footnote numbers). The wording of the Acts is not
+  changed. Downloaded on 2026-12-07.
+
+  - The Right to Information Act, 2005 (Act No. 22 of 2005)
+    As on: 18 November 2025 (date printed on the PDF's title page)
+    docs/rti_act_2005.txt <- raw/A2005-22.pdf
+    URL: https://www.indiacode.nic.in/ (page URL to be added)
+  - The Consumer Protection Act, 2019 (Act No. 35 of 2019)
+    As on: 1 September 2026 (date printed on the PDF's title page)
+    docs/consumer_protection_2019.txt <- raw/A2019-35.pdf
+    URL: https://www.indiacode.nic.in/ (page URL to be added)
+  - The Information Technology Act, 2000 (Act No. 21 of 2000)
+    As on: 27 June 2025 (date printed on the PDF's title page)
+    docs/it_act_2000.txt <- raw/A2000-21.pdf
+    URL: https://www.indiacode.nic.in/ (page URL to be added)
+  - The Indian Contract Act, 1872 (Act No. 9 of 1872)
+    As on: none (the PDF has no title page and gives no date)
+    docs/contract_act_1872.txt <- raw/a1872-9.pdf
+    URL: https://www.indiacode.nic.in/ (page URL to be added)

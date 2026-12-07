@@ -1,0 +1,634 @@
+Removal report for docs/contract_act_1872.txt (written by scripts/pdf_to_text.py)
+
+Summary:
+     31 x footnote (not amendment)
+    362 x front matter / table of contents
+    192 x heading dash
+     17 x inline marker: amendment bracket (closing)
+     17 x inline marker: amendment bracket (opening)
+      7 x inline marker: omission mark
+     31 x inline marker: superscript footnote number
+     53 x page number
+      2 x underscore rule
+     53 x watermark
+
+Inline markers (rule 5), in document order:  page | kind | removed
+    before: original text, removed part in ⟦ ⟧
+    after:  cleaned text, ‸ = where it was
+
+p10 | superscript footnote number | 1
+    before: ACT NO. 9 OF 1872 ⟦1⟧ 
+    after:  ACT NO. 9 OF 1872‸
+p10 | amendment bracket (opening) | 2[
+    before: ement.—It extends to the whole of India ⟦2[⟧ 3***]; and it shall come into force on
+    after:  ement.—It extends to the whole of India ‸ ; and it shall come into force on
+p10 | omission mark | 3***
+    before: nt.—It extends to the whole of India 2[ ⟦3***⟧ ]; and it shall come into force on
+    after:  ent.—It extends to the whole of India ‸; and it shall come into force on
+p10 | amendment bracket (closing) | ]
+    before: It extends to the whole of India 2[ 3*** ⟦]⟧ ; and it shall come into force on
+    after:  nt.—It extends to the whole of India ‸; and it shall come into force on
+p10 | omission mark | 4***
+    before: Saving— ⟦4***⟧ Nothing herein contained shall affect t
+    after:  Saving—‸ Nothing herein contained shall affect t
+p13 | amendment bracket (opening) | 1[
+    before: tained shall affect any law in force in ⟦1[⟧ India] and not hereby expressly repealed
+    after:  tained shall affect any law in force in ‸India and not hereby expressly repealed
+p13 | amendment bracket (closing) | ]
+    before: shall affect any law in force in 1[India ⟦]⟧ and not hereby expressly repealed
+    after:  shall affect any law in force in India‸ and not hereby expressly repealed
+p13 | superscript footnote number | 2
+    before: ntract is required to be made in writing ⟦2⟧ or in the presence of witnesses, or any
+    after:  ntract is required to be made in writing‸ or in the presence of witnesses, or any
+p13 | superscript footnote number | 3
+    before: ording to the law to which he is subject ⟦3⟧ , and who is of sound mind, and is not d
+    after:  ording to the law to which he is subject‸, and who is of sound mind, and is not d
+p14 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ 16.“Undue influence” defined.—(1) A cont
+    after:  ‸16.“Undue influence” defined.—(1) A cont
+p14 | amendment bracket (closing) | ]
+    before: not induced by undue influence. ⟦]⟧ 
+    after:  not induced by undue influence.‸
+p14 | superscript footnote number | 2
+    before: or with his connivance, or by his agent ⟦2⟧ , with intent to deceive another party t
+    after:  or with his connivance, or by his agent‸, with intent to deceive another party t
+p14 | superscript footnote number | 3
+    before: y of the person keeping silence to speak ⟦3⟧ , or unless his silence is, in itself, e
+    after:  y of the person keeping silence to speak‸, or unless his silence is, in itself, e
+p15 | omission mark | 1***
+    before: coercion, ⟦1***⟧ fraud or misrepresentation, the agreeme
+    after:  coercion,‸ fraud or misrepresentation, the agreeme
+p15 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ 19A. Power to set aside contract induced
+    after:  ‸19A. Power to set aside contract induced
+p16 | amendment bracket (closing) | ]
+    before: interest as may seem just. ⟦]⟧ 
+    after:  interest as may seem just.‸
+p16 | amendment bracket (opening) | 1[
+    before: to any law in force in ⟦1[⟧ India]; but a mistake as to a law not in
+    after:  to any law in force in ‸India; but a mistake as to a law not in
+p16 | amendment bracket (closing) | ]
+    before: to any law in force in 1[India ⟦]⟧ ; but a mistake as to a law not in force
+    after:  to any law in force in India‸; but a mistake as to a law not in force
+p16 | amendment bracket (opening) | 1[
+    before: t a mistake as to a law not in force in ⟦1[⟧ India] has the same effect as a
+    after:  t a mistake as to a law not in force in ‸India has the same effect as a
+p16 | amendment bracket (closing) | ]
+    before: take as to a law not in force in 1[India ⟦]⟧ has the same effect as a
+    after:  stake as to a law not in force in India‸ has the same effect as a
+p16 | omission mark | 2*   *   *   *   *
+    before:  ⟦2*   *   *   *   *⟧ 
+    after:  ‸
+p16 | omission mark | 3*   *   *   *   *
+    before:  ⟦3*   *   *   *   *⟧ 
+    after:  ‸
+p16 | superscript footnote number | 4
+    before: it is forbidden by law ⟦4⟧ ; or
+    after:  it is forbidden by law‸; or
+p17 | amendment bracket (opening) | 1[
+    before: registration of ⟦1[⟧ documents], and is made on account of na
+    after:  registration of ‸documents, and is made on account of na
+p17 | amendment bracket (closing) | ]
+    before: registration of 1[documents ⟦]⟧ , and is made on account of natural love
+    after:  registration of documents‸, and is made on account of natural love
+p18 | omission mark | 1*    *    *    *  *
+    before:  ⟦1*    *    *    *  *⟧ .
+    after:  ‸.
+p18 | amendment bracket (opening) | 2[
+    before: n restraint of legal proceedings, void.— ⟦2[⟧ Every agreement,—
+    after:  n restraint of legal proceedings, void.—‸Every agreement,—
+p18 | amendment bracket (closing) | ]
+    before: is void to the extent. ⟦]⟧ 
+    after:  is void to the extent.‸
+p18 | omission mark | 3*****
+    before:  ⟦3*****⟧ 
+    after:  ‸
+p18 | superscript footnote number | 4
+    before: me being as to references to arbitration ⟦4⟧ .
+    after:  me being as to references to arbitration‸.
+p19 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ Exception 3.—Saving of a guarantee agree
+    after:  ‸Exception 3.—Saving of a guarantee agree
+p19 | amendment bracket (closing) | ]
+    before: A of the Companies Act, 1956(1 of 1956). ⟦]⟧ 
+    after:  A of the Companies Act, 1956(1 of 1956).‸
+p22 | amendment bracket (opening) | 1[
+    before: s agreement to the contrary, compel any ⟦1[⟧ one or
+    after:  s agreement to the contrary, compel any ‸one or
+p22 | amendment bracket (closing) | ]
+    before: more ⟦]⟧ of such joint promisors to perform the
+    after:  more‸ of such joint promisors to perform the
+p23 | superscript footnote number | 1
+    before: promisor or joint promisors. ⟦1⟧ 
+    after:  promisor or joint promisors.‸
+p23 | superscript footnote number | 2
+    before: with the representatives of all jointly. ⟦2⟧ 
+    after:  with the representatives of all jointly.‸
+p25 | superscript footnote number | 1
+    before: compensation ⟦1⟧ from the other party for any loss which
+    after:  compensation ‸from the other party for any loss which
+p25 | superscript footnote number | 2
+    before: the promisor of his intention to do so. ⟦2⟧ 
+    after:  the promisor of his intention to do so.‸
+p26 | superscript footnote number | 1
+    before: the act becomes impossible or unlawful. ⟦1⟧ 
+    after:  the act becomes impossible or unlawful.‸
+p27 | superscript footnote number | 1
+    before: time for such performance ⟦1⟧ ,or may accept instead of it any satisfa
+    after:  time for such performance‸,or may accept instead of it any satisfa
+p27 | superscript footnote number | 2
+    before: the whole claim ⟦2⟧ .
+    after:  the whole claim‸.
+p27 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ composition] of eight annas in the rupee
+    after:  ‸composition of eight annas in the rupee
+p27 | amendment bracket (closing) | ]
+    before: 3[composition ⟦]⟧ of eight annas in the rupee upon their
+    after:  composition‸ of eight annas in the rupee upon their
+p27 | superscript footnote number | 4
+    before: received. ⟦4⟧ 
+    after:  received.‸
+p28 | superscript footnote number | 1
+    before: ommunication or revocation of a proposal ⟦1⟧ .
+    after:  ommunication or revocation of a proposal‸.
+p28 | superscript footnote number | 2
+    before: m the property of such incapable person. ⟦2⟧ 
+    after:  m the property of such incapable person.‸
+p29 | superscript footnote number | 1
+    before: restore, the thing so done or delivered ⟦1⟧ .
+    after:  restore, the thing so done or delivered‸.
+p29 | superscript footnote number | 2
+    before: t to the same responsibility as a bailee ⟦2⟧ .
+    after:  t to the same responsibility as a bailee‸.
+p31 | amendment bracket (opening) | 1[
+    before: contract where penalty stipulated for.— ⟦1[⟧ When a contract has
+    after:  contract where penalty stipulated for.—‸When a contract has
+p31 | amendment bracket (closing) | ]
+    before: way of penalty. ⟦]⟧ 
+    after:  way of penalty.‸
+p31 | amendment bracket (opening) | 2[
+    before: of any law, or under the orders of the ⟦2[⟧ Central Government] or of
+    after:  of any law, or under the orders of the ‸Central Government or of
+p31 | amendment bracket (closing) | ]
+    before: r the orders of the 2[Central Government ⟦]⟧ or of
+    after:  er the orders of the Central Government‸ or of
+p31 | amendment bracket (opening) | 3[
+    before: any ⟦3[⟧ State Government], gives any bond for th
+    after:  any ‸State Government, gives any bond for th
+p31 | amendment bracket (closing) | ]
+    before: any 3[State Government ⟦]⟧ , gives any bond for the performance of
+    after:  any State Government‸, gives any bond for the performance of
+p32 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (d)A gives B a bond for the repayment of
+    after:  ‸(d)A gives B a bond for the repayment of
+p32 | amendment bracket (closing) | ]
+    before: This is a stipulation by way of penalty. ⟦]⟧ 
+    after:  This is a stipulation by way of penalty.‸
+p35 | amendment bracket (opening) | 1[
+    before: s of the contract between the principal ⟦1[⟧ debtor] and the creditor, discharges
+    after:  s of the contract between the principal ‸debtor and the creditor, discharges
+p35 | amendment bracket (closing) | ]
+    before: contract between the principal 1[debtor ⟦]⟧ and the creditor, discharges
+    after:  e contract between the principal debtor‸ and the creditor, discharges
+p37 | superscript footnote number | 1
+    before: his responsibility to the other sureties ⟦1⟧ .
+    after:  his responsibility to the other sureties‸.
+p38 | superscript footnote number | 1
+    before: h remains unpaid by the principal debtor ⟦1⟧ .
+    after:  h remains unpaid by the principal debtor‸.
+p39 | superscript footnote number | 1
+    before:  ⟦1⟧ 151. Care to be taken by bailee.—In all
+    after:  ‸151. Care to be taken by bailee.—In all
+p39 | superscript footnote number | 2
+    before: k, quality and value as the goods bailed ⟦2⟧ .
+    after:  k, quality and value as the goods bailed‸.
+p40 | superscript footnote number | 1
+    before:  ⟦1⟧ 161. Bailee’s responsibility when goods
+    after:  ‸161. Bailee’s responsibility when goods
+p40 | superscript footnote number | 2
+    before: terioration of the goods from that time. ⟦2⟧ 
+    after:  terioration of the goods from that time.‸
+p41 | superscript footnote number | 1
+    before: to the owner in respect of such delivery ⟦1⟧ .
+    after:  to the owner in respect of such delivery‸.
+p42 | superscript footnote number | 1
+    before: express contract to that effect ⟦1⟧ .
+    after:  express contract to that effect‸.
+p42 | superscript footnote number | 2
+    before: uent time before the actual sale of them ⟦2⟧ ; but he must, in that case, pay, in add
+    after:  uent time before the actual sale of them‸; but he must, in that case, pay, in add
+p42 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ 178. Pledge by mercantile agent.—Where a
+    after:  ‸178. Pledge by mercantile agent.—Where a
+p43 | amendment bracket (closing) | ]
+    before: notice of the pawnor’s defect of title. ⟦]⟧ 
+    after:  notice of the pawnor’s defect of title.‸
+p43 | superscript footnote number | 1
+    before: or implied ⟦1⟧ .
+    after:  or implied‸.
+p49 | superscript footnote number | 1
+    before: him against the consequences of that Act ⟦1⟧ .
+    after:  him against the consequences of that Act‸.
+p49 | superscript footnote number | 2
+    before: sation to his agent in respect of injury ⟦2⟧ caused to such agent by the principal’s
+    after:  sation to his agent in respect of injury‸ caused to such agent by the principal’s
+
+Other removals:
+[underscore rule] ____________ 
+[underscore rule] ____________ 
+[footnote (not amendment)] 1. For the Statement of Objects and Reasons for the Bill which was based on a a report of Her Majesty’s Commissioners appointed to prepare a body of substantive law for India, dated 6th July, 1866, see Gazette of India, 1867 Extraordinary, p. 34; for the Report of the Select Committee, see ibid., Extraordinary, dated 28th March, 1872; for discussions in Council, see ibid., 1867, Supplement, p. 1064; ibid., 1871, p. 313, and ibid., 1872, p. 527. It has been amended in C.P. by C.P. Act 1 of 1915 and in C.P. and Berar by C.P. and Berar Act 15 of 1938. The Chapters and sections of the Transfer of Property Act, 1882 (4 of 1882), which relate to contracts are, in places in which that Act is in force, to be taken as part of this Act—see Act 4 of 1882, s. 4. This Act has been extended to Berar by the Berar Laws Act, 1941 (4 of 1941) to Dadra and Nagar Haveli by Reg. 6 of 1963, s. 2 and Sch. I to Goa, Daman and Diu by Reg. 11 of 1963, s. 3 and Sch., (w.e.f. 1-10-1965) to Laccadive, Minicoy and Amindivi Islands by Reg. 8 of 1965, s. 3 and Sch., to Pondicherry by Act 26 of 1968, s. 3 and Sch. and has been declared to be in force in—the Sonthal Parganas—see Sonthal Parganas Settlement Regulation, 1872 (3 of 1872), s. 3, as amended by the Sonthal Parganas Justice and Laws Regulation, 1899 (3 of 1899), s. 3. Panth Piploda—see the Panth Piploda Law Regulation, 1929 (1 of 1929), s. 2. It has been declared, by notification under s. 3(a) of the Scheduled Districts Act, 1874 (14 of 1874), to be in force in—The Tarai of the Province of Agra—see Gazette of India, 1876, Pt. I, p. 505; the Districts of Hazari bagh, Lohardaga and Manbhum, and Pargana Dhalbhum and the Kolhan in the District of Singhbhum—see Gazette of India, 1881, pt. I, p. 504.—The District of Lohardaga included at this time the present District of Palamau which was separated in 1894. The District of Lohardaga is now called the Ranchi District—see Calcutta Gazette, 1899, pt. I, p. 44.
+[footnote (not amendment)] 2. See e.g., s. 25, infra; the Copyright Act, 1957 (14 of 1957), s. 19; the Carriers Act, 1865 (3 of 1865) ss. 6 and 7; the Companies Act, 1956 (1 of 1956), ss. 12, 30, 46 and 109.
+[footnote (not amendment)] 3. See the Indian Majority Act, 1875 (9 of 1875).
+[footnote (not amendment)] 2. Cf. s. 238, infra.
+[footnote (not amendment)] 3. See s. 143, infra.
+[footnote (not amendment)] 4. See ss. 26, 27, 28 and 30, infra.
+[footnote (not amendment)] 4. Cf. the Arbitration Act, 1940 (10 of 1940) and the Companies Act, 1956 (1 of 1956), s. 389.
+[footnote (not amendment)] 1. See s. 138, infra.
+[footnote (not amendment)] 2. For an Exception to s. 45 in case of Government securities, see the Public Debt Act, 1944 (18 of 1944), s. 8.
+[footnote (not amendment)] 1. See s. 73, infra.
+[footnote (not amendment)] 2. C.f. ss. 62 and 63, infra.
+[footnote (not amendment)] 1. See s. 65, infra.
+[footnote (not amendment)] 1. But see s. 135, infra.
+[footnote (not amendment)] 2. See s. 41, supra.
+[footnote (not amendment)] 4. See s. 75, infra.
+[footnote (not amendment)] 1. See ss. 3 and 5, supra.
+[footnote (not amendment)] 2. The property of a Government ward in Madhya Pradesh is not liable under this section, see the C.P. Court of Wards Act, 1899 (24 of 1899), s. 31(1).
+[footnote (not amendment)] 1. As to suits by minors under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882 (15 of 1882), s. 32.
+[footnote (not amendment)] 2. See ss. 151 and 152, infra.
+[footnote (not amendment)] 1. See s. 44, supra.
+[footnote (not amendment)] 1. See s. 43, supra.
+[footnote (not amendment)] 1. The responsibility of the Trustees of the Port of Madras constituted under the Madras Port Trust Act, 1905 (Madras Act 2 of 1905), in regard to goods has been declared to be that of a bailee under these sections, without the qualifying words “in the absence of any special contract” in s. 152, see s. 40(1) of that Act.
+[footnote (not amendment)] 2.As to railway contracts see the Indian Railways Act, 1890 (9 of 1890), s. 72. As to the liability of common carriers, see the Carriers Act, 1865 (3 of 1865), s. 8.
+[footnote (not amendment)] 1. S. 161 has been declared to apply to the responsibility of the Trustees of the Port of Madras as to goods in their possession seethe Madras Port Trust Act, 1905 (Madras Act 2 of 1905).
+[footnote (not amendment)] 2. As to Railway contracts, see the Indian Railways Act, 1890 (9 of 1890), s. 72.
+[footnote (not amendment)] 1. See the Indian Evidence Act, 1872 (1 of 1872), s. 117.
+[footnote (not amendment)] 1. As to lien of an agent, see s. 221, infra. As to lien of a Railway Administration, see the Indian Railways Act, 1890 (9 of 1890), s. 55.
+[footnote (not amendment)] 2. For limitation, see the Limitation Act, 1963 (36 of 1963), the Second Schedule.
+[footnote (not amendment)] 1. See, however, the Registration Act, 1908 (16 of 1908), s. 33; see also the Code of Civil Procedure, 1908 (5 of 1908), Sch. I, Order III, rule 4.
+[footnote (not amendment)] 1. See s. 24, supra.
+[footnote (not amendment)] 2. Cf. the Indian Fatal Accidents Act, 1855 (13 of 1855).
+[front matter / table of contents] THE INDIAN CONTRACT ACT, 1872
+[front matter / table of contents] ARRANGEMENT OF SECTIONS
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] PREAMBLE
+[front matter / table of contents] PRELIMINARY
+[front matter / table of contents] 1. Short title.
+[front matter / table of contents] Extent.
+[front matter / table of contents] Commencement.
+[front matter / table of contents] Saving.
+[front matter / table of contents] 2. Interpretation-clause.
+[front matter / table of contents] CHAPTER I
+[front matter / table of contents] OF THE COMMUNICATION, ACCEPTANCE AND
+[front matter / table of contents] REVOCATION OF PROPOSALS
+[front matter / table of contents] 3. Communication, acceptance and revocation of proposals.
+[front matter / table of contents] 4. Communication when complete.
+[front matter / table of contents] 5. Revocation of proposals and acceptances.
+[front matter / table of contents] 6. Revocation how made.
+[front matter / table of contents] 7. Acceptance must be absolute.
+[front matter / table of contents] 8. Acceptance by performing conditions, or receiving consideration.
+[front matter / table of contents] 9. Promises, express and implied.
+[front matter / table of contents] CHAPTER II
+[front matter / table of contents] OF CONTRACTS, VOIDABLE CONTRACTS AND VOID
+[front matter / table of contents] AGREEMENTS
+[front matter / table of contents] 10. What agreements are contracts.
+[front matter / table of contents] 11. Who are competent to contract.
+[front matter / table of contents] 12. What is a sound mind for the purposes of contracting.
+[front matter / table of contents] 13. “Consent” defined.
+[front matter / table of contents] 14. “Free consent” defined.
+[front matter / table of contents] 15. “Coercion” defined.
+[front matter / table of contents] 16. “Undue influence” defined.
+[front matter / table of contents] 17. “Fraud” defined.
+[front matter / table of contents] 18. “Misrepresentation” defined.
+[front matter / table of contents] 19. Voidability of agreements without free consent.
+[front matter / table of contents] 19A. Power to set aside contract induced by undue influence.
+[front matter / table of contents] 20. Agreement void where both parties are under mistake as to matter of fact.
+[front matter / table of contents] 21. Effect of mistakes as to law.
+[front matter / table of contents] 22. Contract caused by mistake of one party as to matter of fact.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 23. What considerations and objects are lawful, and what not.
+[front matter / table of contents] Void agreements
+[front matter / table of contents] 24. Agreement void, if considerations and objects unlawful in part.
+[front matter / table of contents] 25. Agreement without consideration, void, unless it is in writing and registered, or is a promise to
+[front matter / table of contents] compensate for something done, or is a promise to pay a debt barred by limitation law.
+[front matter / table of contents] 26. Agreement in restraint of marriage, void.
+[front matter / table of contents] 27. Agreement in restraint of trade, void.
+[front matter / table of contents] Saving of agreement not to carry on business of which good-will is sold.
+[front matter / table of contents] 28. Agreements in restraint of legal proceeding void.
+[front matter / table of contents] Saving of contract to refer to arbitration dispute that may arise.
+[front matter / table of contents] Saving of contract to refer questions that have already arisen.
+[front matter / table of contents] Saving of a guarantee agreement of a bank or a financial institution.
+[front matter / table of contents] 29. Agreements void for uncertainty.
+[front matter / table of contents] 30. Agreements by way of wager, void.
+[front matter / table of contents] Exception in favour of certain prizes for horse-racing.
+[front matter / table of contents] Section 294A of the Indian Penal Code not affected.
+[front matter / table of contents] CHAPTER III
+[front matter / table of contents] OF CONTINGENT CONTRACTS
+[front matter / table of contents] 31. “Contingent contract” defined.
+[front matter / table of contents] 32. Enforcement of contracts contingent on an event happening.
+[front matter / table of contents] 33. Enforcement of contracts contingent on an event not happening.
+[front matter / table of contents] 34. When event on which contract is contingent to be deemed impossible, if it is the future conduct of
+[front matter / table of contents] a living person.
+[front matter / table of contents] 35. When contracts become void which are contingent on happening of specified event within fixed
+[front matter / table of contents] time.
+[front matter / table of contents] When contracts may be enforced, which are contingent on specified event not happening within
+[front matter / table of contents] fixed time.
+[front matter / table of contents] 36. Agreement contingent on impossible events void.
+[front matter / table of contents] CHAPTER IV
+[front matter / table of contents] OF THE PERFORMANCE OF CONTRACTS
+[front matter / table of contents] Contracts which must be performed
+[front matter / table of contents] 37. Obligation of parties to contracts.
+[front matter / table of contents] 38. Effect of refusal to accept offer of performance.
+[front matter / table of contents] 39. Effect of refusal of party to perform promise wholly.
+[front matter / table of contents] By whom contracts must be performed
+[front matter / table of contents] 40. Person by whom promise is to be performed.
+[front matter / table of contents] 41. Effect of accepting performance from third person.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 42. Devolution of joint liabilities.
+[front matter / table of contents] 43. Any one of joint promisors may be compelled to perform.
+[front matter / table of contents] Each promisor may compel contribution.
+[front matter / table of contents] Sharing of loss by default in contribution.
+[front matter / table of contents] 44. Effect of release of one joint promisor.
+[front matter / table of contents] 45. Devolution of joint rights.
+[front matter / table of contents] Time and place for performance
+[front matter / table of contents] 46. Time for performance of promise, when no application is to be made and no time is specified.
+[front matter / table of contents] 47. Time and place for performance of promise, where time is specified and no application to be
+[front matter / table of contents] made.
+[front matter / table of contents] 48. Application for performance on certain day to be at proper time and place.
+[front matter / table of contents] 49. Place for performance of promise, where no application to be made and no place fixed for
+[front matter / table of contents] performance.
+[front matter / table of contents] 50. Performance in manner or at time prescribed or sanctioned by promisee.
+[front matter / table of contents] Performance of reciprocal promises
+[front matter / table of contents] 51. Promisor not bound to perform, unless reciprocal promisee ready and willing to perform.
+[front matter / table of contents] 52. Order of performance of reciprocal promises.
+[front matter / table of contents] 53. Liability of party preventing event on which the contract is to take effect.
+[front matter / table of contents] 54. Effect of default as to that promise which should be first performed, in contract consisting of
+[front matter / table of contents] reciprocal promises.
+[front matter / table of contents] 55. Effect of failure to perform at fixed time, in contract in which time is essential.
+[front matter / table of contents] Effect of such failure when time is not essential.
+[front matter / table of contents] Effect of acceptance of performance at time other than that agreed upon.
+[front matter / table of contents] 56. Agreement to do impossible act.
+[front matter / table of contents] Contract to do an act afterwards becoming impossible or unlawful.
+[front matter / table of contents] Compensation for loss through non-performance of act known to be impossible or unlawful.
+[front matter / table of contents] 57. Reciprocal promise to do things legal, and also other things illegal.
+[front matter / table of contents] 58. Alternative promise, one branch being illegal.
+[front matter / table of contents] Appropriation of payments
+[front matter / table of contents] 59. Application of payment where debt to be discharged is indicated.
+[front matter / table of contents] 60. Application of payment where debt to be discharged is not indicated.
+[front matter / table of contents] 61. Application of payment where neither party appropriates.
+[front matter / table of contents] Contracts which need not be performed
+[front matter / table of contents] 62. Effect of novation, rescission, and alteration of contract.
+[front matter / table of contents] 63. Promisee may dispense with or remit performance of promise.
+[front matter / table of contents] 64. Consequences of rescission of voidable contract.
+[front matter / table of contents] 65. Obligation of person who has received advantage under void agreement, or contract that becomes
+[front matter / table of contents] void.
+[front matter / table of contents] 66. Mode of communicating or revoking rescission of voidable contract.
+[front matter / table of contents] 67. Effect of neglect of promisee to afford promisor reasonable facilities for performance.
+[front matter / table of contents] CHAPTER V
+[front matter / table of contents] OF CERTAIN RELATIONS RESEMBLING THOSE CREATED BY CONTRACT
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 68. Claim for necessaries supplied to person incapable of contracting, or on his account.
+[front matter / table of contents] 69. Reimbursement of person paying money due by another, in payment of which he is interested.
+[front matter / table of contents] 70. Obligation of person enjoying benefit of non-gratuitous act.
+[front matter / table of contents] 71. Responsibility of finder of goods.
+[front matter / table of contents] 72. Liability of person to whom money is paid, or thing delivered, by mistake or under coercion.
+[front matter / table of contents] CHAPTER VI
+[front matter / table of contents] OF THE CONSEQUENCES OF BREACH OF CONTRACT
+[front matter / table of contents] 73. Compensation for loss or damage caused by breach of contract.
+[front matter / table of contents] Compensation for failure to discharge obligation resembling those created by contract.
+[front matter / table of contents] 74. Compensation for breach of contract where penalty stipulated for.
+[front matter / table of contents] 75. Party rightfully rescinding contract, entitled to compensation.
+[front matter / table of contents] [CHAPTER VII SALE OF GOODS.][Repealed.].
+[front matter / table of contents] 76. [Repealed.].
+[front matter / table of contents] 77. [Repealed.].
+[front matter / table of contents] 78. [Repealed.].
+[front matter / table of contents] 79. [Repealed.].
+[front matter / table of contents] 80. [Repealed.].
+[front matter / table of contents] 81. [Repealed.].
+[front matter / table of contents] 82. [Repealed.].
+[front matter / table of contents] 83. [Repealed.].
+[front matter / table of contents] 84. [Repealed.].
+[front matter / table of contents] 85. [Repealed.].
+[front matter / table of contents] 86. [Repealed.].
+[front matter / table of contents] 87. [Repealed.].
+[front matter / table of contents] 88. [Repealed.].
+[front matter / table of contents] 89. [Repealed.].
+[front matter / table of contents] [DELIVERY.][Repealed.].
+[front matter / table of contents] 90. Repealed.].
+[front matter / table of contents] 91. [Repealed.].
+[front matter / table of contents] 92. [Repealed.].
+[front matter / table of contents] 93. [Repealed.].
+[front matter / table of contents] 94. [Repealed.]
+[front matter / table of contents] [SELLER’S LIEN.][Repealed.].
+[front matter / table of contents] 95. [Repealed.].
+[front matter / table of contents] 96. [Repealed.].
+[front matter / table of contents] 97. [Repealed.].
+[front matter / table of contents] 98. [Repealed.]
+[front matter / table of contents] [STOPPAGE IN TRANSIT.][Repealed.].
+[front matter / table of contents] 99. [Repealed.].
+[front matter / table of contents] 100. [Repealed.].
+[front matter / table of contents] 101. [Repealed.].
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 102. [Repealed.].
+[front matter / table of contents] 103. [Repealed.].
+[front matter / table of contents] 104. [Repealed.].
+[front matter / table of contents] 105. [Repealed.].
+[front matter / table of contents] 106. [Repealed.].
+[front matter / table of contents] [RESALE.][Repealed.].
+[front matter / table of contents] 107. [Repealed.].
+[front matter / table of contents] [TITLE.][Repealed.].
+[front matter / table of contents] 108. [Repealed.].
+[front matter / table of contents] [WARRANTY.]Repealed.].
+[front matter / table of contents] 109. [Repealed.].
+[front matter / table of contents] 110. [Repealed.].
+[front matter / table of contents] 111. [Repealed.].
+[front matter / table of contents] 112. [Repealed.].
+[front matter / table of contents] 113. [Repealed.].
+[front matter / table of contents] 114. [Repealed.].
+[front matter / table of contents] 115. [Repealed.].
+[front matter / table of contents] 116. [Repealed.].
+[front matter / table of contents] 117. [Repealed.].
+[front matter / table of contents] 118. [Repealed.].
+[front matter / table of contents] [MISCELLANEOUS.][Repealed.].
+[front matter / table of contents] 119. [Repealed.].
+[front matter / table of contents] 120. [Repealed.].
+[front matter / table of contents] 121. [Repealed.].
+[front matter / table of contents] 122. [Repealed.].
+[front matter / table of contents] 123. [Repealed.].
+[front matter / table of contents] CHAPTERVIII
+[front matter / table of contents] OF INDEMNITY AND GUARANTEE
+[front matter / table of contents] 124. “Contract of indemnity” defined.
+[front matter / table of contents] 125. Rights of indemnity-holder when sued.
+[front matter / table of contents] 126. “Contract of guarantee”, “surety”, “principal debtor” and “creditor”.
+[front matter / table of contents] 127. Consideration for guarantee.
+[front matter / table of contents] 128. Surety’s liability.
+[front matter / table of contents] 129. “Continuing guarantee”.
+[front matter / table of contents] 130. Revocation of continuing guarantee.
+[front matter / table of contents] 131. Revocation of continuing guarantee by surety’s death.
+[front matter / table of contents] 132. Liability of two persons, primarily liable, not affected by arrangement between them that one shall be
+[front matter / table of contents] surety on other’s default.
+[front matter / table of contents] 133. Discharge of surety by variance in terms of contract.
+[front matter / table of contents] 134. Discharge of surety by release or discharge of principal debtor.
+[front matter / table of contents] 135. Discharge of surety when creditor compounds with, gives time to, or agrees not to sue, principal debtor.
+[front matter / table of contents] 136. Surety not discharged when agreement made with third person to give time to principal debtor.
+[front matter / table of contents] 137. Creditor’s forbearance to sue does not discharge surety.
+[front matter / table of contents] 138. Release of one co-surety does not discharge others.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 139. Discharge of surety of creditor’s act or omission impairing surety’s eventual remedy.
+[front matter / table of contents] 140. Rights of surety on payment or performance.
+[front matter / table of contents] 141. Surety’s right to benefit of creditor’s securities.
+[front matter / table of contents] 142. Guarantee obtained by misrepresentation invalid.
+[front matter / table of contents] 143. Guarantee obtained by concealment invalid.
+[front matter / table of contents] 144. Guarantee on contract that creditor shall not act on it until co-surety joins.
+[front matter / table of contents] 145. Implied promise to indemnify surety.
+[front matter / table of contents] 146. Co-sureties liable to contribute equally.
+[front matter / table of contents] 147. Liability of co-sureties bound in different sums.
+[front matter / table of contents] CHAPTER IX
+[front matter / table of contents] OF BAILMENT
+[front matter / table of contents] 148. “Bailment”, “bailor” and “bailee” defined.
+[front matter / table of contents] 149. Delivery to bailee how made.
+[front matter / table of contents] 150. Bailor’s duty to disclose faults in goods bailed.
+[front matter / table of contents] 151. Care to be taken by bailee.
+[front matter / table of contents] 152. Bailee when not liable for loss, etc., of thing bailed.
+[front matter / table of contents] 153. Termination of bailment by bailee’s act inconsistent with conditions.
+[front matter / table of contents] 154. Liability of bailee making unauthorized use of goods bailed.
+[front matter / table of contents] 155. Effect of mixture, with bailor’s consent, of his goods with bailee’s.
+[front matter / table of contents] 156. Effect of mixture, without bailor’s consent, when the goods can be separated.
+[front matter / table of contents] 157. Effect of mixture, without bailor’s consent, when the goods cannot be separated.
+[front matter / table of contents] 158. Repayment, by bailor, of necessary expenses.
+[front matter / table of contents] 159. Restoration of goods lent gratuitously.
+[front matter / table of contents] 160. Return of goods bailed on expiration of time or accomplishment of purpose.
+[front matter / table of contents] 161. Bailee’s responsibility when goods are not duly returned.
+[front matter / table of contents] 162. Termination of gratuitous bailment by death.
+[front matter / table of contents] 163. Bailor entitled to increase or profit from goods bailed.
+[front matter / table of contents] 164. Bailor’s responsibility to bailee.
+[front matter / table of contents] 165. Bailment by several joint owners.
+[front matter / table of contents] 166. Bailee not responsible on re-delivery to bailor without title.
+[front matter / table of contents] 167. Right of third person claiming goods bailed.
+[front matter / table of contents] 168. Right of finder of goods.
+[front matter / table of contents] May sue for specific reward offered.
+[front matter / table of contents] 169. When finder of thing commonly on sale may sell it.
+[front matter / table of contents] 170. Bailee’s particular lien.
+[front matter / table of contents] 171. General lien of bankers, factors, wharfingers, attorneys and policy-brokers.
+[front matter / table of contents] Bailments of pledges
+[front matter / table of contents] 172. “Pledge”, “Pawnor” and “Pawnee” defined.
+[front matter / table of contents] 173. Pawnee’s right of retainer.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 174. Pawnee not to retain for debt or promise other than that for which goods pledged.
+[front matter / table of contents] Presumption in case of subsequent advances.
+[front matter / table of contents] 175. Pawnee’s right as to extraordinary expenses incurred.
+[front matter / table of contents] 176. Pawnee’s right where pawnor makes default.
+[front matter / table of contents] 177. Defaulting pawnor’s right to redeem.
+[front matter / table of contents] 178. Pledge by mercantile agent.
+[front matter / table of contents] 178A. Pledge by person in possession under voidable contract.
+[front matter / table of contents] 179. Pledge where pawnor has only a limited interest.
+[front matter / table of contents] Suits by bailees or bailors against wrong-doers
+[front matter / table of contents] 180. Suit by bailor or bailee against wrong-doer.
+[front matter / table of contents] 181. Apportionment of relief or compensation obtained by such suits.
+[front matter / table of contents] CHAPTER X
+[front matter / table of contents] AGENCY
+[front matter / table of contents] Appointment and authority of agents
+[front matter / table of contents] 182. “Agent” and “principal” defined.
+[front matter / table of contents] 183. Who may employ agent.
+[front matter / table of contents] 184. Who may be an agent.
+[front matter / table of contents] 185. Consideration not necessary.
+[front matter / table of contents] 186. Agent’s authority may be expressed or implied.
+[front matter / table of contents] 187. Definitions of express and implied authority.
+[front matter / table of contents] 188. Extent of agent’s authority.
+[front matter / table of contents] 189. Agent’s authority in an emergency.
+[front matter / table of contents] Sub-agents
+[front matter / table of contents] 190. When agent cannot delegate.
+[front matter / table of contents] 191. “Sub-agent” defined.
+[front matter / table of contents] 192. Representation of principal by sub-agent properly appointed.
+[front matter / table of contents] Agent’s responsibility for sub-agent.
+[front matter / table of contents] Sub-agent’s responsibility.
+[front matter / table of contents] 193. Agent’s responsibility for sub-agent appointed without authority.
+[front matter / table of contents] 194. Relation between principal and person duly appointed by agent to act in business of agency.
+[front matter / table of contents] 195. Agent’s duty in naming such person.
+[front matter / table of contents] Ratification
+[front matter / table of contents] 196. Right of person as to acts done for him without his authority.
+[front matter / table of contents] Effect of ratification.
+[front matter / table of contents] 197. Ratification may be expressed or implied.
+[front matter / table of contents] 198. Knowledge requisite for valid ratification.
+[front matter / table of contents] 199. Effect of ratifying unauthorized act forming part of a transaction.
+[front matter / table of contents] 200. Ratification of unauthorized act cannot injure third person.
+[front matter / table of contents] Revocation of authority
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 201. Termination of agency.
+[front matter / table of contents] 202. Termination of agency, where agent has an interest in subject-matter.
+[front matter / table of contents] 203. When principal may revoke agent’s authority.
+[front matter / table of contents] 204. Revocation where authority has been partly exercised.
+[front matter / table of contents] 205. Compensation for revocation by principal, or renunciation by agent.
+[front matter / table of contents] 206. Notice of revocation or renunciation.
+[front matter / table of contents] 207. Revocation and renunciation may be expressed or implied.
+[front matter / table of contents] 208. When termination of agent’s authority takes effect as to agent, and as to third persons.
+[front matter / table of contents] 209. Agent’s duty on termination of agency by principal’s death or insanity.
+[front matter / table of contents] 210. Termination of sub-agent’s authority.
+[front matter / table of contents] Agent’s duty to principal
+[front matter / table of contents] 211. Agent’s duty in conducting principal’s business.
+[front matter / table of contents] 212. Skill and diligence required from agent.
+[front matter / table of contents] 213. Agent’s accounts.
+[front matter / table of contents] 214. Agent’s duty to communicate with principal.
+[front matter / table of contents] 215. Right of principal when agent deals, on his own account, in business of agency without
+[front matter / table of contents] principal’s consent.
+[front matter / table of contents] 216. Principal’s right to benefit gained by agent dealing on his own account in business of agency.
+[front matter / table of contents] 217. Agent’s right of retainer out of sums received on principal’s account.
+[front matter / table of contents] 218. Agent’s duty to pay sums received for principal.
+[front matter / table of contents] 219. When agent’s remuneration becomes due.
+[front matter / table of contents] 220. Agent not entitled to remuneration for business misconducted.
+[front matter / table of contents] 221. Agent’s lien on principal’s property.
+[front matter / table of contents] Principal’s duty to agent
+[front matter / table of contents] 222. Agent to be indemnified against consequences of lawful acts.
+[front matter / table of contents] 223. Agent to be indemnified against consequences of acts done in good faith.
+[front matter / table of contents] 224. Non-liability of employer of agent to do a criminal act.
+[front matter / table of contents] 225. Compensation to agent for injury caused by principal’s neglect.
+[front matter / table of contents] Effect of agency on contracts with third persons
+[front matter / table of contents] 226. Enforcement and consequences of agent’s contracts.
+[front matter / table of contents] 227. Principal how far bound, when agent exceeds authority.
+[front matter / table of contents] 228. Principal not bound when excess of agent’s authority is not separable.
+[front matter / table of contents] 229. Consequences of notice given to agent.
+[front matter / table of contents] 230. Agent cannot personally enforce, nor be bound by, contracts on behalf of principal.
+[front matter / table of contents] Presumption of contract to contrary.
+[front matter / table of contents] 231. Rights of parties to a contract made by agent not disclosed.
+[front matter / table of contents] 232. Performance of contract with agent supposed to be principal.
+[front matter / table of contents] 233. Right of person dealing with agent personally liable.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 234. Consequence of inducing agent or principal to act on belief that principal or agent will be held
+[front matter / table of contents] exclusively liable.
+[front matter / table of contents] 235. Liability of pretended agent.
+[front matter / table of contents] 236. Person falsely contracting as agent not entitled to performance.
+[front matter / table of contents] 237. Liability of principal inducing belief that agent’s unauthorized acts were authorized.
+[front matter / table of contents] 238. Effect, on agreement, of misrepresentation or fraud by agent.
+[front matter / table of contents] CHAPTER XI
+[front matter / table of contents] OF PARTNERSHIP
+[front matter / table of contents] 239. [Repealed.].
+[front matter / table of contents] 240. [Repealed.].
+[front matter / table of contents] 241. [Repealed.].
+[front matter / table of contents] 242. [Repealed.].
+[front matter / table of contents] 243. [Repealed.].
+[front matter / table of contents] 244. [Repealed.].
+[front matter / table of contents] 245. [Repealed.].
+[front matter / table of contents] 246. [Repealed.].
+[front matter / table of contents] 247. [Repealed.].
+[front matter / table of contents] 248. [Repealed.].
+[front matter / table of contents] 249. [Repealed.].
+[front matter / table of contents] 250. [Repealed.].
+[front matter / table of contents] 251. [Repealed.].
+[front matter / table of contents] 252. [Repealed.].
+[front matter / table of contents] 253. [Repealed.].
+[front matter / table of contents] 254. [Repealed.].
+[front matter / table of contents] 255. [Repealed.].
+[front matter / table of contents] 256. [Repealed.].
+[front matter / table of contents] 257. [Repealed.].
+[front matter / table of contents] 258. [Repealed.].
+[front matter / table of contents] 259. [Repealed.].
+[front matter / table of contents] 260. [Repealed.].
+[front matter / table of contents] 261. [Repealed.].
+[front matter / table of contents] 262. [Repealed.].
+[front matter / table of contents] 263. [Repealed.].
+[front matter / table of contents] 264. [Repealed.].
+[front matter / table of contents] 265. [Repealed.].
+[front matter / table of contents] 266. [Repealed.].
+[front matter / table of contents] SCHEDULE—[Repealed.]
+
+Hyphen joins (line breaks repaired, hyphen kept): non-performance
+Group headings: Void agreements | Contracts which must be performed | By whom contracts must be performed | Time and place for performance | Performance of reciprocal promises | Appropriation of payments | Contracts which need not be performed | Bailments of Pledges | Suits by bailees or bailors against wrong-doers | Appointment and authority of agents | Sub-Agents | Ratification | Revocation of Authority | Agent’s duty to principal | Principal’s duty to agent | Effect of agency on contracts with third persons

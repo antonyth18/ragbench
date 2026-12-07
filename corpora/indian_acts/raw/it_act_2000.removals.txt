@@ -1,0 +1,1245 @@
+Removal report for docs/it_act_2000.txt (written by scripts/pdf_to_text.py)
+
+Summary:
+      2 x footnote (not amendment)
+    186 x front matter / table of contents
+    124 x heading dash
+    154 x inline marker: amendment bracket (closing)
+      1 x inline marker: amendment bracket (closing, no opening in the PDF)
+    155 x inline marker: amendment bracket (opening)
+     16 x inline marker: omission mark
+      2 x inline marker: superscript footnote number
+     44 x page number
+     45 x statement of objects and reasons
+      3 x underscore rule
+     44 x watermark
+
+Inline markers (rule 5), in document order:  page | kind | removed
+    before: original text, removed part in ⟦ ⟧
+    after:  cleaned text, ‸ = where it was
+
+p7 | superscript footnote number | 1
+    before: 3) It shall come into force on such date ⟦1⟧ as the Central Government may, by notif
+    after:  3) It shall come into force on such date‸ as the Central Government may, by notif
+p7 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (4) Nothing in this Act shall apply to d
+    after:  ‸(4) Nothing in this Act shall apply to d
+p7 | amendment bracket (closing) | ]
+    before: be laid before each House of Parliament. ⟦]⟧ 
+    after:  be laid before each House of Parliament.‸
+p8 | amendment bracket (opening) | 1[
+    before: (d) “affixing ⟦1[⟧ electronic signature]” with its grammati
+    after:  (d) “affixing ‸electronic signature” with its grammati
+p8 | amendment bracket (closing) | ]
+    before: (d) “affixing 1[electronic signature ⟦]⟧ ” with its grammatical variations and co
+    after:  (d) “affixing electronic signature‸” with its grammatical variations and co
+p8 | amendment bracket (opening) | 1[
+    before: electronic record by means of ⟦1[⟧ electronic signature];
+    after:  electronic record by means of ‸electronic signature;
+p8 | amendment bracket (closing) | ]
+    before: ecord by means of 1[electronic signature ⟦]⟧ ;
+    after:  record by means of electronic signature‸;
+p8 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (da) “Appellate Tribunal” means the Appe
+    after:  ‸(da) “Appellate Tribunal” means the Appe
+p8 | amendment bracket (closing) | ]
+    before: section 48; ⟦]⟧ 
+    after:  section 48;‸
+p8 | amendment bracket (opening) | 1[
+    before: o has been granted a licence to issue a ⟦1[⟧ electronic
+    after:  o has been granted a licence to issue a ‸electronic
+p8 | amendment bracket (closing) | ]
+    before: signature ⟦]⟧ Certificate under section 24;
+    after:  signature‸ Certificate under section 24;
+p8 | amendment bracket (opening) | 1[
+    before: Certifying Authority employs in issuing ⟦1[⟧ electronic signature]
+    after:  Certifying Authority employs in issuing ‸electronic signature
+p8 | amendment bracket (closing) | ]
+    before: mploys in issuing 1[electronic signature ⟦]⟧ 
+    after:  employs in issuing electronic signature‸
+p8 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ (ha) “communication device” means cell p
+    after:  ‸(ha) “communication device” means cell p
+p8 | amendment bracket (closing) | ]
+    before: ransmit any text, video, audio or image; ⟦]⟧ 
+    after:  ransmit any text, video, audio or image;‸
+p8 | amendment bracket (opening) | 4[
+    before:  ⟦4[⟧ (j) “computer network” means the inter-c
+    after:  ‸(j) “computer network” means the inter-c
+p8 | amendment bracket (closing) | ]
+    before: r-connection is continuously maintained; ⟦]⟧ 
+    after:  r-connection is continuously maintained;‸
+p8 | omission mark | 5*   *   *  *   *
+    before:  ⟦5*   *   *  *   *⟧ 
+    after:  ‸
+p8 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ (na) “cyber cafe” means any facility fro
+    after:  ‸(na) “cyber cafe” means any facility fro
+p9 | amendment bracket (closing) | ]
+    before: disruption, modification or destruction; ⟦]⟧ 
+    after:  disruption, modification or destruction;‸
+p9 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (ta) “electronic signature” means authen
+    after:  ‸(ta) “electronic signature” means authen
+p9 | amendment bracket (closing) | ]
+    before: includes Digital Signature Certificate; ⟦]⟧ 
+    after:  includes Digital Signature Certificate;‸
+p9 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (ua) Indian Computer Emergency Response
+    after:  ‸(ua) Indian Computer Emergency Response
+p9 | amendment bracket (closing) | ]
+    before: section (1) of Section 70B; ⟦]⟧ 
+    after:  section (1) of Section 70B;‸
+p9 | amendment bracket (opening) | 2[
+    before: (v) “information” includes ⟦2[⟧ data, message, text,] images, sound, voi
+    after:  (v) “information” includes ‸data, message, text, images, sound, voi
+p9 | amendment bracket (closing) | ]
+    before: rmation” includes 2[data, message, text, ⟦]⟧ images, sound, voice, codes, computer
+    after:  ormation” includes data, message, text,‸ images, sound, voice, codes, computer
+p9 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ (w) “intermediary”, with respect to any
+    after:  ‸(w) “intermediary”, with respect to any
+p9 | amendment bracket (closing) | ]
+    before: online-market places and cyber cafes; ⟦]⟧ 
+    after:  online-market places and cyber cafes;‸
+p10 | amendment bracket (opening) | 1[
+    before: riber” means a person in whose name the ⟦1[⟧ electronic signature] Certificate is iss
+    after:  riber” means a person in whose name the ‸electronic signature Certificate is iss
+p10 | amendment bracket (closing) | ]
+    before: in whose name the 1[electronic signature ⟦]⟧ Certificate is issued;
+    after:  in whose name the electronic signature‸ Certificate is issued;
+p10 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ DIGITAL SIGNATURE AND ELECTRONIC SIGNATU
+    after:  ‸DIGITAL SIGNATURE AND ELECTRONIC SIGNATU
+p10 | amendment bracket (closing) | ]
+    before: GITAL SIGNATURE AND ELECTRONIC SIGNATURE ⟦]⟧ 
+    after:  GITAL SIGNATURE AND ELECTRONIC SIGNATURE‸
+p10 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ 3A. Electronic signature.–(1) Notwithsta
+    after:  ‸3A. Electronic signature.–(1) Notwithsta
+p11 | amendment bracket (closing) | ]
+    before: be laid before each House of Parliament. ⟦]⟧ 
+    after:  be laid before each House of Parliament.‸
+p11 | amendment bracket (opening) | 1[
+    before: 5. Legal recognition of ⟦1[⟧ electronic signatures].–Where any law pr
+    after:  5. Legal recognition of ‸electronic signatures.–Where any law pr
+p11 | amendment bracket (closing) | ]
+    before: l recognition of 1[electronic signatures ⟦]⟧ .–Where any law provides that informatio
+    after:  al recognition of electronic signatures‸.–Where any law provides that informatio
+p11 | amendment bracket (opening) | 1[
+    before: or matter is authenticated by means of ⟦1[⟧ electronic
+    after:  or matter is authenticated by means of ‸electronic
+p11 | amendment bracket (closing) | ]
+    before: signature ⟦]⟧ affixed in such manner as may be prescr
+    after:  signature‸ affixed in such manner as may be prescr
+p11 | amendment bracket (opening) | 1[
+    before: 6. Use of electronic records and ⟦1[⟧ electronic signatures] in Government and
+    after:  6. Use of electronic records and ‸electronic signatures in Government and
+p11 | amendment bracket (closing) | ]
+    before: onic records and 1[electronic signatures ⟦]⟧ in Government and its agencies.–(1)
+    after:  ronic records and electronic signatures‸ in Government and its agencies.–(1)
+p12 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ 6A. Delivery of services by service prov
+    after:  ‸6A. Delivery of services by service prov
+p12 | amendment bracket (closing) | ]
+    before: types of services. ⟦]⟧ 
+    after:  types of services.‸
+p12 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ 7A. Audit of documents, etc., maintained
+    after:  ‸7A. Audit of documents, etc., maintained
+p12 | amendment bracket (closing) | ]
+    before: form. ⟦]⟧ 
+    after:  form.‸
+p13 | amendment bracket (opening) | 1[
+    before: les by Central Government in respect of ⟦1[⟧ electronic signature].–The
+    after:  les by Central Government in respect of ‸electronic signature.–The
+p13 | amendment bracket (closing) | ]
+    before: ent in respect of 1[electronic signature ⟦]⟧ .–The
+    after:  ment in respect of electronic signature‸.–The
+p13 | amendment bracket (opening) | 1[
+    before: (a) the type of ⟦1[⟧ electronic signature];
+    after:  (a) the type of ‸electronic signature;
+p13 | amendment bracket (closing) | ]
+    before: (a) the type of 1[electronic signature ⟦]⟧ ;
+    after:  (a) the type of electronic signature‸;
+p13 | amendment bracket (opening) | 1[
+    before: (b) the manner and format in which the ⟦1[⟧ electronic signature] shall be affixed;
+    after:  (b) the manner and format in which the ‸electronic signature shall be affixed;
+p13 | amendment bracket (closing) | ]
+    before: rmat in which the 1[electronic signature ⟦]⟧ shall be affixed;
+    after:  ormat in which the electronic signature‸ shall be affixed;
+p13 | amendment bracket (opening) | 1[
+    before: entification of the person affixing the ⟦1[⟧ electronic
+    after:  entification of the person affixing the ‸electronic
+p13 | amendment bracket (closing) | ]
+    before: signature ⟦]⟧ ;
+    after:  signature‸;
+p13 | amendment bracket (opening) | 1[
+    before: ch is necessary to give legal effect to ⟦1[⟧ electronic signatures].
+    after:  ch is necessary to give legal effect to ‸electronic signatures.
+p13 | amendment bracket (closing) | ]
+    before: legal effect to 1[electronic signatures ⟦]⟧ .
+    after:  e legal effect to electronic signatures‸.
+p13 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ 10A. Validity of contracts formed throug
+    after:  ‸10A. Validity of contracts formed throug
+p13 | amendment bracket (closing) | ]
+    before: that purpose. ⟦]⟧ 
+    after:  that purpose.‸
+p13 | amendment bracket (opening) | 3[
+    before: ceipt.–(1) Where the originator has not ⟦3[⟧ stipulated] that the
+    after:  ceipt.–(1) Where the originator has not ‸stipulated that the
+p13 | amendment bracket (closing) | ]
+    before: here the originator has not 3[stipulated ⟦]⟧ that the
+    after:  Where the originator has not stipulated‸ that the
+p14 | amendment bracket (opening) | 1[
+    before: SECURE ELECTRONIC RECORDS ANS SECURE ⟦1[⟧ ELECTRONIC SIGNATURE]
+    after:  SECURE ELECTRONIC RECORDS ANS SECURE ‸ELECTRONIC SIGNATURE
+p14 | amendment bracket (closing) | ]
+    before: ECORDS ANS SECURE 1[ELECTRONIC SIGNATURE ⟦]⟧ 
+    after:  RECORDS ANS SECURE ELECTRONIC SIGNATURE‸
+p14 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ 15. Secure electronic signature.– An ele
+    after:  ‸15. Secure electronic signature.– An ele
+p14 | amendment bracket (closing) | ]
+    before: may consider appropriate. ⟦]⟧ 
+    after:  may consider appropriate.‸
+p14 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ , Assistant Controllers, other officers
+    after:  ‸, Assistant Controllers, other officers
+p14 | amendment bracket (closing) | ]
+    before: ontrollers, other officers and employees ⟦]⟧ as it deems fit.
+    after:  ontrollers, other officers and employees‸ as it deems fit.
+p15 | amendment bracket (opening) | 1[
+    before: Controllers ⟦1[⟧ , Assistant Controllers, other officers
+    after:  Controllers‸, Assistant Controllers, other officers
+p15 | amendment bracket (closing) | ]
+    before: ontrollers, other officers and employees ⟦]⟧ shall be such as may be prescribed by
+    after:  ontrollers, other officers and employees‸ shall be such as may be prescribed by
+p15 | amendment bracket (opening) | 2[
+    before: distributed or used in respect of a ⟦2[⟧ electronic signature] Certificate and th
+    after:  distributed or used in respect of a ‸electronic signature Certificate and th
+p15 | amendment bracket (closing) | ]
+    before: d in respect of a 2[electronic signature ⟦]⟧ Certificate and the public key;
+    after:  ed in respect of a electronic signature‸ Certificate and the public key;
+p15 | amendment bracket (opening) | 2[
+    before: g) specifying the form and content of a ⟦2[⟧ electronic signature] Certificate and th
+    after:  g) specifying the form and content of a ‸electronic signature Certificate and th
+p15 | amendment bracket (closing) | ]
+    before: and content of a 2[electronic signature ⟦]⟧ Certificate and the key;
+    after:  m and content of a electronic signature‸ Certificate and the key;
+p15 | amendment bracket (opening) | 2[
+    before: s recognised under sub-section (1), the ⟦2[⟧ electronic signature]
+    after:  s recognised under sub-section (1), the ‸electronic signature
+p15 | amendment bracket (closing) | ]
+    before: -section (1), the 2[electronic signature ⟦]⟧ 
+    after:  b-section (1), the electronic signature‸
+p16 | amendment bracket (opening) | 1[
+    before: 21. Licence to issue ⟦1[⟧ electronic signature] Certificates.–(1)
+    after:  21. Licence to issue ‸electronic signature Certificates.–(1)
+p16 | amendment bracket (closing) | ]
+    before: Licence to issue 1[electronic signature ⟦]⟧ Certificates.–(1) Subject to the provis
+    after:  . Licence to issue electronic signature‸ Certificates.–(1) Subject to the provis
+p16 | amendment bracket (opening) | 1[
+    before: the Controller, for a licence to issue ⟦1[⟧ electronic
+    after:  the Controller, for a licence to issue ‸electronic
+p16 | amendment bracket (closing) | ]
+    before: signature ⟦]⟧ Certificates.
+    after:  signature‸ Certificates.
+p16 | amendment bracket (opening) | 1[
+    before: which arc necessary to issue ⟦1[⟧ electronic signature] Certificates as ma
+    after:  which arc necessary to issue ‸electronic signature Certificates as ma
+p16 | amendment bracket (closing) | ]
+    before: ecessary to issue 1[electronic signature ⟦]⟧ Certificates as may be prescribed by th
+    after:  necessary to issue electronic signature‸ Certificates as may be prescribed by th
+p16 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (c) failed to maintain the procedures an
+    after:  ‸(c) failed to maintain the procedures an
+p16 | amendment bracket (closing) | ]
+    before: s and standards specified in section 30; ⟦]⟧ 
+    after:  s and standards specified in section 30;‸
+p17 | amendment bracket (opening) | 1[
+    before: ence has been suspended shall issue any ⟦1[⟧ electronic signature]
+    after:  ence has been suspended shall issue any ‸electronic signature
+p17 | amendment bracket (closing) | ]
+    before: d shall issue any 1[electronic signature ⟦]⟧ 
+    after:  ed shall issue any electronic signature‸
+p17 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ any contravention of the provisions of t
+    after:  ‸any contravention of the provisions of t
+p17 | amendment bracket (closing) | ]
+    before: ention of the provisions of this Chapter ⟦]⟧ has been committed, have access to any
+    after:  ention of the provisions of this Chapter‸ has been committed, have access to any
+p17 | amendment bracket (opening) | 1[
+    before: ure that the secrecy and privacy of the ⟦1[⟧ electronic
+    after:  ure that the secrecy and privacy of the ‸electronic
+p17 | amendment bracket (closing) | ]
+    before: signatures ⟦]⟧ are assured; 3***
+    after:  signatures‸ are assured;
+p17 | omission mark | 3***
+    before: signatures] are assured; ⟦3***⟧ 
+    after:  signatures are assured; ‸
+p17 | amendment bracket (opening) | 4[
+    before:  ⟦4[⟧ (ca) be the repository of all electronic
+    after:  ‸(ca) be the repository of all electronic
+p17 | amendment bracket (closing) | ]
+    before: status of such certificates; and ⟦]⟧ 
+    after:  status of such certificates; and ‸
+p18 | amendment bracket (opening) | 1[
+    before: ll be guilty of an offence and shall be ⟦1[⟧ liable to penalty which may
+    after:  ll be guilty of an offence and shall be ‸liable to penalty which may
+p18 | amendment bracket (closing) | ]
+    before: extend to five lakh rupees ⟦]⟧ .
+    after:  extend to five lakh rupees‸.
+p18 | amendment bracket (opening) | 2[
+    before: (a) its ⟦2[⟧ electronic signature] Certificate 3***;
+    after:  (a) its ‸electronic signature Certificate;
+p18 | amendment bracket (closing) | ]
+    before: (a) its 2[electronic signature ⟦]⟧ Certificate 3***;
+    after:  (a) its electronic signature‸ Certificate;
+p18 | omission mark | 3***
+    before: its 2[electronic signature] Certificate ⟦3***⟧ ;
+    after:  ) its electronic signature Certificate‸;
+p18 | amendment bracket (opening) | 2[
+    before: ely affects either the reliability of a ⟦2[⟧ electronic signature]
+    after:  ely affects either the reliability of a ‸electronic signature
+p18 | amendment bracket (closing) | ]
+    before: reliability of a 2[electronic signature ⟦]⟧ 
+    after:  e reliability of a electronic signature‸
+p18 | amendment bracket (opening) | 2[
+    before: subject to which a ⟦2[⟧ electronic signature] Certificate was gr
+    after:  subject to which a ‸electronic signature Certificate was gr
+p18 | amendment bracket (closing) | ]
+    before: ubject to which a 2[electronic signature ⟦]⟧ Certificate was granted, then, the Cert
+    after:  subject to which a electronic signature‸ Certificate was granted, then, the Cert
+p18 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ ELECTRONIC SIGNATURE] CERTIFICATES
+    after:  ‸ELECTRONIC SIGNATURE CERTIFICATES
+p18 | amendment bracket (closing) | ]
+    before: 2[ELECTRONIC SIGNATURE ⟦]⟧ CERTIFICATES
+    after:  ELECTRONIC SIGNATURE‸ CERTIFICATES
+p18 | amendment bracket (opening) | 2[
+    before: 35. Certifying authority to issue ⟦2[⟧ electronic signature] Certificate.–(1) A
+    after:  35. Certifying authority to issue ‸electronic signature Certificate.–(1) A
+p18 | amendment bracket (closing) | ]
+    before: uthority to issue 2[electronic signature ⟦]⟧ Certificate.–(1) Any person may make an
+    after:  authority to issue electronic signature‸ Certificate.–(1) Any person may make an
+p18 | amendment bracket (opening) | 2[
+    before: Certifying Authority for the issue of a ⟦2[⟧ electronic signature] Certificate in suc
+    after:  Certifying Authority for the issue of a ‸electronic signature Certificate in suc
+p18 | amendment bracket (closing) | ]
+    before: or the issue of a 2[electronic signature ⟦]⟧ Certificate in such form as
+    after:  for the issue of a electronic signature‸ Certificate in such form as
+p18 | amendment bracket (opening) | 2[
+    before: enquiries as it may deem fit, grant the ⟦2[⟧ electronic signature] Certificate or for
+    after:  enquiries as it may deem fit, grant the ‸electronic signature Certificate or for
+p18 | amendment bracket (closing) | ]
+    before: em fit, grant the 2[electronic signature ⟦]⟧ Certificate or for reasons to be
+    after:  eem fit, grant the electronic signature‸ Certificate or for reasons to be
+p18 | omission mark | 4*   *   *   *   *
+    before:  ⟦4*   *   *   *   *⟧ 
+    after:  ‸
+p18 | amendment bracket (opening) | 5[
+    before:  ⟦5[⟧ Provided] that no application shall be r
+    after:  ‸Provided that no application shall be r
+p18 | amendment bracket (closing) | ]
+    before: 5[Provided ⟦]⟧ that no application shall be rejected u
+    after:  Provided‸ that no application shall be rejected u
+p19 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (ca) the subscriber holds a private key
+    after:  ‸(ca) the subscriber holds a private key
+p19 | amendment bracket (closing) | ]
+    before: the private key held by the subscriber; ⟦]⟧ 
+    after:  the private key held by the subscriber;‸
+p20 | omission mark | 1***
+    before: has been accepted by a subscriber, ⟦1***⟧ the subscriber shall generate 2[that ke
+    after:  has been accepted by a subscriber, ‸ the subscriber shall generate that key
+p20 | amendment bracket (opening) | 2[
+    before: ber, 1*** the subscriber shall generate ⟦2[⟧ that key] pair by applying the
+    after:  criber, the subscriber shall generate ‸that key pair by applying the
+p20 | amendment bracket (closing) | ]
+    before: the subscriber shall generate 2[that key ⟦]⟧ pair by applying the
+    after:  the subscriber shall generate that key‸ pair by applying the
+p20 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ 40A. Duties of subscriber of Electronic
+    after:  ‸40A. Duties of subscriber of Electronic
+p20 | amendment bracket (closing) | ]
+    before: erform such duties as may be prescribed. ⟦]⟧ 
+    after:  erform such duties as may be prescribed.‸
+p20 | omission mark | 4***
+    before: to prevent its disclosure ⟦4***⟧ .
+    after:  to prevent its disclosure‸.
+p20 | amendment bracket (opening) | 5[
+    before:  ⟦5[⟧ PENALTIES, COMPENSATION AND ADJUDICATION
+    after:  ‸PENALTIES, COMPENSATION AND ADJUDICATION
+p20 | amendment bracket (closing) | ]
+    before: PENALTIES, COMPENSATION AND ADJUDICATION ⟦]⟧ 
+    after:  PENALTIES, COMPENSATION AND ADJUDICATION‸
+p20 | amendment bracket (opening) | 6[
+    before: 43. ⟦6[⟧ Penalty and compensation] for damage to
+    after:  43. ‸Penalty and compensation for damage to
+p20 | amendment bracket (closing) | ]
+    before: 43. 6[Penalty and compensation ⟦]⟧ for damage to computer, computer system
+    after:  43. Penalty and compensation‸ for damage to computer, computer system
+p20 | amendment bracket (opening) | 7[
+    before:  ⟦7[⟧ or computer resource];
+    after:  ‸or computer resource;
+p20 | amendment bracket (closing) | ]
+    before: 7[or computer resource ⟦]⟧ ;
+    after:  or computer resource‸;
+p21 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (i) destroys, deletes or alters any info
+    after:  ‸(i) destroys, deletes or alters any info
+p21 | amendment bracket (closing) | ]
+    before: ource with an intention to cause damage; ⟦]⟧ 
+    after:  ource with an intention to cause damage;‸
+p21 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ he shall be liable to pay damages by way
+    after:  ‸he shall be liable to pay damages by way
+p21 | amendment bracket (closing) | ]
+    before: compensation to the person so affected. ⟦]⟧ 
+    after:  compensation to the person so affected.‸
+p21 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (v) “computer source code” means the lis
+    after:  ‸(v) “computer source code” means the lis
+p21 | amendment bracket (closing) | ]
+    before: alysis of computer resource in any form. ⟦]⟧ 
+    after:  alysis of computer resource in any form.‸
+p21 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ 43A. Compensation for failure to protect
+    after:  ‸43A. Compensation for failure to protect
+p22 | amendment bracket (closing) | ]
+    before: it may deem fit. ⟦]⟧ 
+    after:  it may deem fit.‸
+p22 | amendment bracket (opening) | 1[
+    before: ll be liable to a penalty not exceeding ⟦1[⟧ fifteen lakh] rupees for each such
+    after:  ll be liable to a penalty not exceeding ‸fifteen lakh rupees for each such
+p22 | amendment bracket (closing) | ]
+    before: o a penalty not exceeding 1[fifteen lakh ⟦]⟧ rupees for each such
+    after:  to a penalty not exceeding fifteen lakh‸ rupees for each such
+p22 | amendment bracket (opening) | 2[
+    before: ll be liable to a penalty not exceeding ⟦2[⟧ fifty thousand] rupees for every day
+    after:  ll be liable to a penalty not exceeding ‸fifty thousand rupees for every day
+p22 | amendment bracket (closing) | ]
+    before: a penalty not exceeding 2[fifty thousand ⟦]⟧ rupees for every day
+    after:  a penalty not exceeding fifty thousand‸ rupees for every day
+p22 | amendment bracket (opening) | 3[
+    before: not exceeding ⟦3[⟧ one lakh] rupees for every day during wh
+    after:  not exceeding ‸one lakh rupees for every day during wh
+p22 | amendment bracket (closing) | ]
+    before: not exceeding 3[one lakh ⟦]⟧ rupees for every day during which the f
+    after:  not exceeding one lakh‸ rupees for every day during which the f
+p22 | amendment bracket (opening) | 4[
+    before: iduary penalty.–Whoever contravenes any ⟦4[⟧ rules, regulations, directions or orders
+    after:  iduary penalty.–Whoever contravenes any ‸rules, regulations, directions or orders
+p22 | amendment bracket (closing) | ]
+    before: rules, regulations, directions or orders ⟦]⟧ made
+    after:  rules, regulations, directions or orders‸ made
+p22 | amendment bracket (opening) | 5[
+    before: pay a ⟦5[⟧ penalty not exceeding one lakh rupees, i
+    after:  pay a ‸penalty not exceeding one lakh rupees, i
+p22 | amendment bracket (closing) | ]
+    before: b) one lakh rupees, by any other person. ⟦]⟧ 
+    after:  b) one lakh rupees, by any other person.‸
+p22 | amendment bracket (opening) | 6[
+    before: icate.–(1) For the purpose of adjudging ⟦6[⟧ under this Act] whether any person has
+    after:  icate.–(1) For the purpose of adjudging ‸under this Act whether any person has
+p22 | amendment bracket (closing) | ]
+    before: he purpose of adjudging 6[under this Act ⟦]⟧ whether any person has
+    after:  the purpose of adjudging under this Act‸ whether any person has
+p22 | amendment bracket (opening) | 7[
+    before: of this Act or of any rule, regulation, ⟦7[⟧ direction or
+    after:  of this Act or of any rule, regulation, ‸direction or
+p22 | amendment bracket (closing) | ]
+    before: m liable to pay penalty or compensation, ⟦]⟧ the Central Government
+    after:  m liable to pay penalty or compensation,‸ the Central Government
+p22 | amendment bracket (opening) | 8[
+    before:  ⟦8[⟧ (1A) The adjudicating officer appointed
+    after:  ‸(1A) The adjudicating officer appointed
+p22 | omission mark | 9***
+    before: judicate matters in which the claim for ⟦9***⟧ damage does not exceed rupees five cror
+    after:  judicate matters in which the claim for ‸ damage does not exceed rupees five cror
+p22 | omission mark | 9***
+    before: urisdiction in respect of the claim for ⟦9***⟧ damage exceeding rupees five crores
+    after:  urisdiction in respect of the claim for ‸ damage exceeding rupees five crores
+p22 | amendment bracket (closing) | ]
+    before: shall vest with the competent court. ⟦]⟧ 
+    after:  shall vest with the competent court.‸
+p23 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ Appellate Tribunal] under sub-section (2
+    after:  ‸Appellate Tribunal under sub-section (2
+p23 | amendment bracket (closing) | ]
+    before: 1[Appellate Tribunal ⟦]⟧ under sub-section (2) of section 58, an
+    after:  Appellate Tribunal‸ under sub-section (2) of section 58, an
+p23 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (c) shall be deemed to be a civil court
+    after:  ‸(c) shall be deemed to be a civil court
+p23 | amendment bracket (closing) | ]
+    before: 1908 (5 of 1908). ⟦]⟧ 
+    after:  1908 (5 of 1908).‸
+p23 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ APPELLATE TRIBUNAL]
+    after:  ‸APPELLATE TRIBUNAL
+p23 | amendment bracket (closing) | ]
+    before: 3[APPELLATE TRIBUNAL ⟦]⟧ 
+    after:  APPELLATE TRIBUNAL‸
+p23 | amendment bracket (opening) | 1[
+    before: 48. Establishment of ⟦1[⟧ Appellate Tribunal].–4[(1) The Telecom D
+    after:  48. Establishment of ‸Appellate Tribunal.–(1) The Telecom Di
+p23 | amendment bracket (closing) | ]
+    before: 8. Establishment of 1[Appellate Tribunal ⟦]⟧ .–4[(1) The Telecom Disputes Settlement
+    after:  48. Establishment of Appellate Tribunal‸.–(1) The Telecom Disputes Settlement a
+p23 | amendment bracket (opening) | 4[
+    before: Establishment of 1[Appellate Tribunal].– ⟦4[⟧ (1) The Telecom Disputes Settlement and
+    after:  Establishment of Appellate Tribunal.–‸(1) The Telecom Disputes Settlement and
+p23 | amendment bracket (closing) | ]
+    before: ty conferred on it by or under this Act. ⟦]⟧ 
+    after:  ty conferred on it by or under this Act.‸
+p23 | amendment bracket (opening) | 5[
+    before: (2) The Central Government ⟦5[⟧ shall specify, by notification] the matt
+    after:  (2) The Central Government ‸shall specify, by notification the matt
+p23 | amendment bracket (closing) | ]
+    before: ernment 5[shall specify, by notification ⟦]⟧ the matters and places in relation to
+    after:  vernment shall specify, by notification‸ the matters and places in relation to
+p23 | amendment bracket (opening) | 1[
+    before: which the ⟦1[⟧ Appellate Tribunal] may exercise jurisdi
+    after:  which the ‸Appellate Tribunal may exercise jurisdi
+p23 | amendment bracket (closing) | ]
+    before: which the 1[Appellate Tribunal ⟦]⟧ may exercise jurisdiction.
+    after:  which the Appellate Tribunal‸ may exercise jurisdiction.
+p23 | amendment bracket (opening) | 1[
+    before: Chairperson of the ⟦1[⟧ Appellate Tribunal] who shall hear the p
+    after:  Chairperson of the ‸Appellate Tribunal who shall hear the p
+p23 | amendment bracket (closing) | ]
+    before: Chairperson of the 1[Appellate Tribunal ⟦]⟧ who shall hear the point or points hims
+    after:  Chairperson of the Appellate Tribunal‸ who shall hear the point or points hims
+p24 | amendment bracket (closing, no opening in the PDF) | ]
+    before: including those who first heard it. ⟦]⟧ 
+    after:  including those who first heard it.‸
+p24 | amendment bracket (opening) | 1[
+    before: Government appointing any person as the ⟦1[⟧ Chairperson or the Member] of a
+    after:  Government appointing any person as the ‸Chairperson or the Member of a
+p24 | amendment bracket (closing) | ]
+    before: erson as the 1[Chairperson or the Member ⟦]⟧ of a
+    after:  person as the Chairperson or the Member‸ of a
+p24 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ Appellate Tribunal] shall be called in q
+    after:  ‸Appellate Tribunal shall be called in q
+p24 | amendment bracket (closing) | ]
+    before: 2[Appellate Tribunal ⟦]⟧ shall be called in question in any mann
+    after:  Appellate Tribunal‸ shall be called in question in any mann
+p24 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ Appellate Tribunal] shall be called in q
+    after:  ‸Appellate Tribunal shall be called in q
+p24 | amendment bracket (closing) | ]
+    before: 2[Appellate Tribunal ⟦]⟧ shall be called in question in any mann
+    after:  Appellate Tribunal‸ shall be called in question in any mann
+p24 | amendment bracket (opening) | 2[
+    before: constitution of a ⟦2[⟧ Appellate Tribunal].
+    after:  constitution of a ‸Appellate Tribunal.
+p24 | amendment bracket (closing) | ]
+    before: constitution of a 2[Appellate Tribunal ⟦]⟧ .
+    after:  constitution of a Appellate Tribunal‸.
+p24 | amendment bracket (opening) | 2[
+    before: 57. Appeal to ⟦2[⟧ Appellate Tribunal].–(1) Save as provide
+    after:  57. Appeal to ‸Appellate Tribunal.–(1) Save as provide
+p24 | amendment bracket (closing) | ]
+    before: 57. Appeal to 2[Appellate Tribunal ⟦]⟧ .–(1) Save as provided in sub-section (2
+    after:  57. Appeal to Appellate Tribunal‸.–(1) Save as provided in sub-section (2
+p24 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ Appellate Tribunal] having jurisdiction
+    after:  ‸Appellate Tribunal having jurisdiction
+p24 | amendment bracket (closing) | ]
+    before: 2[Appellate Tribunal ⟦]⟧ having jurisdiction in the matter.
+    after:  Appellate Tribunal‸ having jurisdiction in the matter.
+p24 | amendment bracket (opening) | 2[
+    before: (2) No appeal shall lie to the ⟦2[⟧ Appellate Tribunal] from an order made b
+    after:  (2) No appeal shall lie to the ‸Appellate Tribunal from an order made b
+p24 | amendment bracket (closing) | ]
+    before: al shall lie to the 2[Appellate Tribunal ⟦]⟧ from an order made by an adjudicating o
+    after:  eal shall lie to the Appellate Tribunal‸ from an order made by an adjudicating o
+p24 | amendment bracket (opening) | 2[
+    before: Provided that the ⟦2[⟧ Appellate Tribunal] may entertain an app
+    after:  Provided that the ‸Appellate Tribunal may entertain an app
+p24 | amendment bracket (closing) | ]
+    before: Provided that the 2[Appellate Tribunal ⟦]⟧ may entertain an appeal after the expir
+    after:  Provided that the Appellate Tribunal‸ may entertain an appeal after the expir
+p24 | amendment bracket (opening) | 2[
+    before: of an appeal under sub-section (1), the ⟦2[⟧ Appellate Tribunal] may, after giving th
+    after:  of an appeal under sub-section (1), the ‸Appellate Tribunal may, after giving th
+p24 | amendment bracket (closing) | ]
+    before: ub-section (1), the 2[Appellate Tribunal ⟦]⟧ may, after giving the
+    after:  sub-section (1), the Appellate Tribunal‸ may, after giving the
+p24 | amendment bracket (opening) | 2[
+    before: (5) The ⟦2[⟧ Appellate Tribunal] shall send a copy of
+    after:  (5) The ‸Appellate Tribunal shall send a copy of
+p24 | amendment bracket (closing) | ]
+    before: (5) The 2[Appellate Tribunal ⟦]⟧ shall send a copy of every order made b
+    after:  (5) The Appellate Tribunal‸ shall send a copy of every order made b
+p24 | amendment bracket (opening) | 2[
+    before: (6) The appeal filed before the ⟦2[⟧ Appellate Tribunal] under sub-section (1
+    after:  (6) The appeal filed before the ‸Appellate Tribunal under sub-section (1
+p24 | amendment bracket (closing) | ]
+    before: al filed before the 2[Appellate Tribunal ⟦]⟧ under sub-section (1) shall be dealt wi
+    after:  eal filed before the Appellate Tribunal‸ under sub-section (1) shall be dealt wi
+p24 | amendment bracket (opening) | 2[
+    before: 58. Procedure and powers of the ⟦2[⟧ Appellate Tribunal].–(1) The 2[Appellate
+    after:  58. Procedure and powers of the ‸Appellate Tribunal.–(1) The Appellate
+p24 | amendment bracket (closing) | ]
+    before: e and powers of the 2[Appellate Tribunal ⟦]⟧ .–(1) The 2[Appellate Tribunal] shall no
+    after:  re and powers of the Appellate Tribunal‸.–(1) The Appellate Tribunal shall not
+p24 | amendment bracket (opening) | 2[
+    before: s of the 2[Appellate Tribunal].–(1) The ⟦2[⟧ Appellate Tribunal] shall not be
+    after:  rs of the Appellate Tribunal.–(1) The ‸Appellate Tribunal shall not be
+p24 | amendment bracket (closing) | ]
+    before: Tribunal].–(1) The 2[Appellate Tribunal ⟦]⟧ shall not be
+    after:  e Tribunal.–(1) The Appellate Tribunal‸ shall not be
+p24 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ Appellate Tribunal] shall have powers to
+    after:  ‸Appellate Tribunal shall have powers to
+p24 | amendment bracket (closing) | ]
+    before: 2[Appellate Tribunal ⟦]⟧ shall have powers to regulate its own p
+    after:  Appellate Tribunal‸ shall have powers to regulate its own p
+p24 | amendment bracket (opening) | 2[
+    before: (2) The ⟦2[⟧ Appellate Tribunal] shall have, for the
+    after:  (2) The ‸Appellate Tribunal shall have, for the
+p24 | amendment bracket (closing) | ]
+    before: (2) The 2[Appellate Tribunal ⟦]⟧ shall have, for the purposes of dischar
+    after:  (2) The Appellate Tribunal‸ shall have, for the purposes of dischar
+p25 | amendment bracket (opening) | 1[
+    before: (3) Every proceeding before the ⟦1[⟧ Appellate Tribunal] shall be deemed to b
+    after:  (3) Every proceeding before the ‸Appellate Tribunal shall be deemed to b
+p25 | amendment bracket (closing) | ]
+    before: oceeding before the 1[Appellate Tribunal ⟦]⟧ shall be deemed to be a judicial procee
+    after:  roceeding before the Appellate Tribunal‸ shall be deemed to be a judicial procee
+p25 | amendment bracket (opening) | 1[
+    before: (45 of 1860) and the ⟦1[⟧ Appellate Tribunal] shall be deemed to b
+    after:  (45 of 1860) and the ‸Appellate Tribunal shall be deemed to b
+p25 | amendment bracket (closing) | ]
+    before: 45 of 1860) and the 1[Appellate Tribunal ⟦]⟧ shall be deemed to be a civil court for
+    after:  (45 of 1860) and the Appellate Tribunal‸ shall be deemed to be a civil court for
+p25 | amendment bracket (opening) | 1[
+    before: s to present his or its case before the ⟦1[⟧ Appellate Tribunal].
+    after:  s to present his or its case before the ‸Appellate Tribunal.
+p25 | amendment bracket (closing) | ]
+    before: its case before the 1[Appellate Tribunal ⟦]⟧ .
+    after:  its case before the Appellate Tribunal‸.
+p25 | amendment bracket (opening) | 1[
+    before: apply to an appeal made to the ⟦1[⟧ Appellate Tribunal].
+    after:  apply to an appeal made to the ‸Appellate Tribunal.
+p25 | amendment bracket (closing) | ]
+    before: appeal made to the 1[Appellate Tribunal ⟦]⟧ .
+    after:  n appeal made to the Appellate Tribunal‸.
+p25 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ Appellate Tribunal] constituted under th
+    after:  ‸Appellate Tribunal constituted under th
+p25 | amendment bracket (closing) | ]
+    before: 1[Appellate Tribunal ⟦]⟧ constituted under this Act is empowered
+    after:  Appellate Tribunal‸ constituted under this Act is empowered
+p25 | amendment bracket (opening) | 1[
+    before: grieved by any decision or order of the ⟦1[⟧ Appellate
+    after:  grieved by any decision or order of the ‸Appellate
+p25 | amendment bracket (closing) | ]
+    before: Tribunal ⟦]⟧ may file an appeal to the High Court wi
+    after:  Tribunal‸ may file an appeal to the High Court wi
+p25 | amendment bracket (opening) | 1[
+    before: decision or order of the ⟦1[⟧ Appellate Tribunal] to him on any questi
+    after:  decision or order of the ‸Appellate Tribunal to him on any questi
+p25 | amendment bracket (closing) | ]
+    before: ion or order of the 1[Appellate Tribunal ⟦]⟧ to him on any question of fact or law a
+    after:  sion or order of the Appellate Tribunal‸ to him on any question of fact or law a
+p25 | amendment bracket (opening) | 2[
+    before: tions.–(1) Any contravention under this ⟦2[⟧ Act] may, either before or
+    after:  tions.–(1) Any contravention under this ‸Act may, either before or
+p25 | amendment bracket (closing) | ]
+    before: .–(1) Any contravention under this 2[Act ⟦]⟧ may, either before or
+    after:  s.–(1) Any contravention under this Act‸ may, either before or
+p25 | amendment bracket (opening) | 3[
+    before: 64. Recovery of ⟦3[⟧ penalty or compensation].–A 4[penalty im
+    after:  64. Recovery of ‸penalty or compensation.–A penalty imp
+p25 | amendment bracket (closing) | ]
+    before: 4. Recovery of 3[penalty or compensation ⟦]⟧ .–A 4[penalty imposed or compensation aw
+    after:  64. Recovery of penalty or compensation‸.–A penalty imposed or compensation awa
+p25 | amendment bracket (opening) | 4[
+    before: covery of 3[penalty or compensation].–A ⟦4[⟧ penalty imposed or compensation awarded]
+    after:  ecovery of penalty or compensation.–A ‸penalty imposed or compensation awarded
+p25 | amendment bracket (closing) | ]
+    before: [penalty imposed or compensation awarded ⟦]⟧ under
+    after:  penalty imposed or compensation awarded‸ under
+p25 | amendment bracket (opening) | 5[
+    before: of land revenue and the licence or the ⟦5[⟧ electronic
+    after:  of land revenue and the licence or the ‸electronic
+p25 | amendment bracket (closing) | ]
+    before: signature ⟦]⟧ Certificate, as the case may be, shall
+    after:  signature‸ Certificate, as the case may be, shall
+p26 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ 66. Computer related offences.–If any pe
+    after:  ‸66. Computer related offences.–If any pe
+p26 | superscript footnote number | 2
+    before:  ⟦2⟧ 66A. [Punishment for sending offensive m
+    after:  ‸66A. [Punishment for sending offensive m
+p28 | amendment bracket (opening) | 1[
+    before: shall be ⟦1[⟧ liable to penalty which may extend to tw
+    after:  shall be ‸liable to penalty which may extend to tw
+p28 | amendment bracket (closing) | ]
+    before: ch may extend to twenty-five lakh rupees ⟦]⟧ .]
+    after:  ch may extend to twenty-five lakh rupees‸.
+p28 | amendment bracket (closing) | ]
+    before: may extend to twenty-five lakh rupees]. ⟦]⟧ 
+    after:  may extend to twenty-five lakh rupees.‸
+p28 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (2) Any person who intentionally or know
+    after:  ‸(2) Any person who intentionally or know
+p28 | amendment bracket (opening) | 1[
+    before: uilty of an offence and shall be liable ⟦1[⟧ to penalty which may extend to twenty-fi
+    after:  uilty of an offence and shall be liable ‸to penalty which may extend to twenty-fi
+p28 | amendment bracket (closing) | ]
+    before: rupees ⟦]⟧ .]
+    after:  rupees‸.
+p28 | amendment bracket (closing) | ]
+    before: rupees]. ⟦]⟧ 
+    after:  rupees.‸
+p28 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ 69. Power to issue directions for interc
+    after:  ‸69. Power to issue directions for interc
+p29 | amendment bracket (opening) | 1[
+    before: isonment for a term which any extend to ⟦1[⟧ one year or shall be liable to fine
+    after:  isonment for a term which any extend to ‸one year or shall be liable to fine
+p29 | amendment bracket (closing) | ]
+    before: extend to one crore rupees, or with both ⟦]⟧ .
+    after:  extend to one crore rupees, or with both‸.
+p29 | amendment bracket (closing) | ]
+    before: lying service and any other information. ⟦]⟧ 
+    after:  lying service and any other information.‸
+p29 | amendment bracket (opening) | 2[
+    before: 70. Protected system.– ⟦2[⟧ (1) The appropriate Government may, by n
+    after:  70. Protected system.–‸(1) The appropriate Government may, by n
+p29 | amendment bracket (closing) | ]
+    before: urity, economy, public health or safety. ⟦]⟧ 
+    after:  urity, economy, public health or safety.‸
+p29 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ (4) The Central Government shall prescri
+    after:  ‸(4) The Central Government shall prescri
+p29 | amendment bracket (closing) | ]
+    before: such protected system. ⟦]⟧ 
+    after:  such protected system.‸
+p29 | amendment bracket (opening) | 4[
+    before:  ⟦4[⟧ 70A. National nodal agency.–(1) The Cent
+    after:  ‸70A. National nodal agency.–(1) The Cent
+p30 | amendment bracket (opening) | 1[
+    before: e year or with fine which may extend to ⟦1[⟧ one crore]
+    after:  e year or with fine which may extend to ‸one crore
+p30 | amendment bracket (closing) | ]
+    before: ith fine which may extend to 1[one crore ⟦]⟧ 
+    after:  with fine which may extend to one crore‸
+p30 | amendment bracket (closing) | ]
+    before: e agency referred to in sub-section (1). ⟦]⟧ 
+    after:  e agency referred to in sub-section (1).‸
+p30 | amendment bracket (opening) | 2[
+    before: Authority for obtaining any licence or ⟦2[⟧ electronic
+    after:  Authority for obtaining any licence or ‸electronic
+p30 | amendment bracket (closing) | ]
+    before: signature ⟦]⟧ Certificate, as the case may be, shall
+    after:  signature‸ Certificate, as the case may be, shall
+p30 | amendment bracket (opening) | 3[
+    before: r material to any other person shall be ⟦3[⟧ liable to penalty which may extend to fi
+    after:  r material to any other person shall be ‸liable to penalty which may extend to fi
+p30 | amendment bracket (closing) | ]
+    before: lty which may extend to five lakh rupees ⟦]⟧ .
+    after:  lty which may extend to five lakh rupees‸.
+p30 | amendment bracket (opening) | 4[
+    before:  ⟦4[⟧ 72A. 5[Penalty] for disclosure of inform
+    after:  ‸72A. Penalty for disclosure of informa
+p30 | amendment bracket (opening) | 5[
+    before: 4[72A. ⟦5[⟧ Penalty] for disclosure of information i
+    after:  72A. ‸Penalty for disclosure of information i
+p30 | amendment bracket (closing) | ]
+    before: 4[72A. 5[Penalty ⟦]⟧ for disclosure of information in breach
+    after:  72A. Penalty‸ for disclosure of information in breach
+p31 | amendment bracket (opening) | 1[
+    before: material to any other person, shall be ⟦1[⟧ liable to penalty which may
+    after:  material to any other person, shall be ‸liable to penalty which may
+p31 | amendment bracket (closing) | ]
+    before: extend to twenty-five lakh rupees ⟦]⟧ .]
+    after:  extend to twenty-five lakh rupees‸.
+p31 | amendment bracket (closing) | ]
+    before: extend to twenty-five lakh rupees]. ⟦]⟧ 
+    after:  extend to twenty-five lakh rupees.‸
+p31 | amendment bracket (opening) | 2[
+    before: 73. Penalty for publishing ⟦2[⟧ electronic signature] Certificate false
+    after:  73. Penalty for publishing ‸electronic signature Certificate false
+p31 | amendment bracket (closing) | ]
+    before: ty for publishing 2[electronic signature ⟦]⟧ Certificate false in certain particular
+    after:  lty for publishing electronic signature‸ Certificate false in certain particular
+p31 | amendment bracket (opening) | 2[
+    before: person shall publish a ⟦2[⟧ electronic signature] Certificate or oth
+    after:  person shall publish a ‸electronic signature Certificate or oth
+p31 | amendment bracket (closing) | ]
+    before: n shall publish a 2[electronic signature ⟦]⟧ Certificate or otherwise make it availa
+    after:  on shall publish a electronic signature‸ Certificate or otherwise make it availa
+p31 | amendment bracket (opening) | 2[
+    before: ation is for the purpose of verifying a ⟦2[⟧ electronic signature] created prior to s
+    after:  ation is for the purpose of verifying a ‸electronic signature created prior to s
+p31 | amendment bracket (closing) | ]
+    before: se of verifying a 2[electronic signature ⟦]⟧ created prior to such
+    after:  ose of verifying a electronic signature‸ created prior to such
+p31 | amendment bracket (opening) | 2[
+    before: available a ⟦2[⟧ electronic signature] Certificate for an
+    after:  available a ‸electronic signature Certificate for an
+p31 | amendment bracket (closing) | ]
+    before: available a 2[electronic signature ⟦]⟧ Certificate for any fraudulent or unlaw
+    after:  available a electronic signature‸ Certificate for any fraudulent or unlaw
+p31 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ 77. Compensation, penalties or confiscat
+    after:  ‸77. Compensation, penalties or confiscat
+p32 | amendment bracket (closing) | ]
+    before: bailable. ⟦]⟧ 
+    after:  bailable.‸
+p32 | amendment bracket (opening) | 1[
+    before: a police officer not below the rank of ⟦1[⟧ Inspector] shall investigate any
+    after:  a police officer not below the rank of ‸Inspector shall investigate any
+p32 | amendment bracket (closing) | ]
+    before: fficer not below the rank of 1[Inspector ⟦]⟧ shall investigate any
+    after:  officer not below the rank of Inspector‸ shall investigate any
+p32 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ CHAPTER XII
+    after:  ‸CHAPTER XII
+p33 | amendment bracket (closing) | ]
+    before: ideo, cell phones, digital fax machines. ⟦]⟧ 
+    after:  ideo, cell phones, digital fax machines.‸
+p33 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ Inspector], or any other officer of the
+    after:  ‸Inspector, or any other officer of the
+p33 | amendment bracket (closing) | ]
+    before: 1[Inspector ⟦]⟧ , or any other officer of the Central Go
+    after:  Inspector‸, or any other officer of the Central Go
+p33 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ Provided that nothing contained in this
+    after:  ‸Provided that nothing contained in this
+p33 | amendment bracket (closing) | ]
+    before: ) or the Patents Act, 1970 (39 of 1970). ⟦]⟧ 
+    after:  ) or the Patents Act, 1970 (39 of 1970).‸
+p33 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ 81A. Application of the Act to electroni
+    after:  ‸81A. Application of the Act to electroni
+p33 | amendment bracket (closing) | ]
+    before: 1881 (26 of 1881). ⟦]⟧ 
+    after:  1881 (26 of 1881).‸
+p33 | amendment bracket (opening) | 4[
+    before:  ⟦4[⟧ 82. Controller, Deputy Controller and As
+    after:  ‸82. Controller, Deputy Controller and As
+p33 | amendment bracket (closing) | ]
+    before: 1 of the Indian Penal Code (45 of 1860). ⟦]⟧ 
+    after:  1 of the Indian Penal Code (45 of 1860).‸
+p34 | amendment bracket (opening) | 1[
+    before: him, ⟦1[⟧ and adjudicating officers] for anything
+    after:  him, ‸and adjudicating officers for anything
+p34 | amendment bracket (closing) | ]
+    before: him, 1[and adjudicating officers ⟦]⟧ for anything which is in good faith don
+    after:  him, and adjudicating officers‸ for anything which is in good faith don
+p34 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ 84A. Modes or methods for encryption.–Th
+    after:  ‸84A. Modes or methods for encryption.–Th
+p34 | amendment bracket (closing) | ]
+    before: provided for the offence, or with both. ⟦]⟧ 
+    after:  provided for the offence, or with both.‸
+p35 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (a) the conditions for considering relia
+    after:  ‸(a) the conditions for considering relia
+p35 | amendment bracket (closing) | ]
+    before: signature under section 5; ⟦]⟧ 
+    after:  signature under section 5;‸
+p35 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (ca) the manner in which the authorised
+    after:  ‸(ca) the manner in which the authorised
+p35 | amendment bracket (closing) | ]
+    before: ges under sub-section (2) of section 6A; ⟦]⟧ 
+    after:  ges under sub-section (2) of section 6A;‸
+p35 | amendment bracket (opening) | 3[
+    before: (d) the matters relating to the type of ⟦3[⟧ electronic signature], manner and format
+    after:  (d) the matters relating to the type of ‸electronic signature, manner and format
+p35 | amendment bracket (closing) | ]
+    before: ng to the type of 3[electronic signature ⟦]⟧ , manner and format in which it may
+    after:  ing to the type of electronic signature‸, manner and format in which it may
+p35 | amendment bracket (opening) | 4[
+    before:  ⟦4[⟧ (e) the manner of storing and affixing e
+    after:  ‸(e) the manner of storing and affixing e
+p35 | amendment bracket (closing) | ]
+    before: ocedures and practices under section 16; ⟦]⟧ 
+    after:  ocedures and practices under section 16;‸
+p35 | amendment bracket (opening) | 5[
+    before: Controllers ⟦5[⟧ , Assistant Controllers, other officers
+    after:  Controllers‸, Assistant Controllers, other officers
+p35 | amendment bracket (closing) | ]
+    before: ontrollers, other officers and employees ⟦]⟧ under section 17;
+    after:  ontrollers, other officers and employees‸ under section 17;
+p35 | omission mark | 6*  *   *   *   *
+    before:  ⟦6*  *   *   *   *⟧ 
+    after:  ‸
+p35 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (ma) the form of application and fee for
+    after:  ‸(ma) the form of application and fee for
+p35 | amendment bracket (closing) | ]
+    before: section 35; ⟦]⟧ 
+    after:  section 35;‸
+p35 | amendment bracket (opening) | 3[
+    before: orm in which application for issue of a ⟦3[⟧ electronic signature] Certificate may be
+    after:  orm in which application for issue of a ‸electronic signature Certificate may be
+p35 | amendment bracket (closing) | ]
+    before: on for issue of a 3[electronic signature ⟦]⟧ Certificate may be made
+    after:  ion for issue of a electronic signature‸ Certificate may be made
+p35 | amendment bracket (opening) | 3[
+    before: the Certifying Authority for issue of a ⟦3[⟧ electronic signature] Certificate
+    after:  the Certifying Authority for issue of a ‸electronic signature Certificate
+p35 | amendment bracket (closing) | ]
+    before: ty for issue of a 3[electronic signature ⟦]⟧ Certificate
+    after:  ity for issue of a electronic signature‸ Certificate
+p35 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (oa) the duties of subscribers under sec
+    after:  ‸(oa) the duties of subscribers under sec
+p35 | amendment bracket (closing) | ]
+    before: under section 43A; ⟦]⟧ 
+    after:  under section 43A;‸
+p36 | omission mark | 1*   *     *   *
+    before:  ⟦1*   *     *   *⟧ 
+    after:  ‸
+p36 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (w) the powers and functions of the Chai
+    after:  ‸(w) the powers and functions of the Chai
+p36 | amendment bracket (opening) | 3[
+    before: and functions of the Chairperson of the ⟦3[⟧ Appellate Tribunal] under
+    after:  and functions of the Chairperson of the ‸Appellate Tribunal under
+p36 | amendment bracket (closing) | ]
+    before: Chairperson of the 3[Appellate Tribunal ⟦]⟧ under
+    after:  e Chairperson of the Appellate Tribunal‸ under
+p36 | amendment bracket (closing) | ]
+    before: thods for encryption under section 84 A. ⟦]⟧ 
+    after:  thods for encryption under section 84 A.‸
+p36 | amendment bracket (opening) | 4[
+    before: (3) ⟦4[⟧ Every notification made by the Central G
+    after:  (3) ‸Every notification made by the Central G
+p36 | amendment bracket (closing) | ]
+    before: every rule made by it ⟦]⟧ shall be laid, as soon as may be after
+    after:  every rule made by it‸ shall be laid, as soon as may be after
+p36 | omission mark | 5***
+    before: ses agree in making any modification in ⟦5***⟧ the rule or both
+    after:  ses agree in making any modification in ‸ the rule or both
+p36 | omission mark | 5***
+    before: Houses agree that ⟦5***⟧ the rule should not be made, 5*** the r
+    after:  Houses agree that ‸ the rule should not be made, the rule
+p36 | omission mark | 5***
+    before: that 5*** the rule should not be made, ⟦5***⟧ the rule shall thereafter have effect o
+    after:  ree that the rule should not be made, ‸ the rule shall thereafter have effect o
+p37 | amendment bracket (opening) | 1[
+    before: Certifying Authority under clause ⟦1[⟧ (n)] of section 18;
+    after:  Certifying Authority under clause ‸(n) of section 18;
+p37 | amendment bracket (closing) | ]
+    before: Certifying Authority under clause 1[(n) ⟦]⟧ of section 18;
+    after:  Certifying Authority under clause (n)‸ of section 18;
+p37 | omission mark | 2*  *   *   *   *
+    before:  ⟦2*  *   *   *   *⟧ 
+    after:  ‸
+p38 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ THE FIRST SCHEDULE
+    after:  ‸THE FIRST SCHEDULE
+p38 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ 1. A negotiable instrument (other than a
+    after:  ‸1. A negotiable instrument (other than a
+p38 | amendment bracket (closing) | ]
+    before: iable Instrument Act, 1881 (26 of 1881). ⟦]⟧ 
+    after:  iable Instrument Act, 1881 (26 of 1881).‸
+p38 | amendment bracket (opening) | 3[
+    before:  ⟦3[⟧ but excluding those power-of-attorney th
+    after:  ‸but excluding those power-of-attorney th
+p38 | amendment bracket (closing) | ]
+    before: n the name of the person executing them. ⟦]⟧ .
+    after:  n the name of the person executing them.‸.
+p38 | omission mark | 4[***
+    before: 5. ⟦4[***⟧ ]
+    after:  5. ‸
+p38 | amendment bracket (closing) | ]
+    before: 5. 4[*** ⟦]⟧ 
+    after:  5. ‸
+p39 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ THE SECOND SCHEDULE
+    after:  ‸THE SECOND SCHEDULE
+p39 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ 1. e-authentication technique using Aadh
+    after:  ‸1. e-authentication technique using Aadh
+p39 | amendment bracket (opening) | 3[
+    before: -authentication technique using Aadhaar ⟦3[⟧ or
+    after:  -authentication technique using Aadhaar ‸or
+p39 | amendment bracket (closing) | ]
+    before: other ⟦]⟧ e-KYC services
+    after:  other‸ e-KYC services
+p39 | omission mark | 4[* * *
+    before: of key pairs ⟦4[* * *⟧ ] and creation of
+    after:  of key pairs ‸ and creation of
+p39 | amendment bracket (closing) | ]
+    before: of key pairs 4[* * * ⟦]⟧ and creation of
+    after:  of key pairs ‸ and creation of
+p39 | amendment bracket (opening) | 5[
+    before: Aadhaar ⟦5[⟧ or other] e-KYC services and
+    after:  Aadhaar ‸or other e-KYC services and
+p39 | amendment bracket (closing) | ]
+    before: Aadhaar 5[or other ⟦]⟧ e-KYC services and
+    after:  Aadhaar or other‸ e-KYC services and
+p39 | amendment bracket (opening) | 6[
+    before: the subscriber’s key pair ⟦6[⟧ and other e-
+    after:  the subscriber’s key pair ‸and other e-
+p39 | amendment bracket (closing) | ]
+    before: KYC services ⟦]⟧ shall be in accordance
+    after:  KYC services‸ shall be in accordance
+p40 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (g) The manner in which the
+    after:  ‸(g) The manner in which the
+p40 | amendment bracket (closing) | ]
+    before: verification of Digital Signature ⟦]⟧ 
+    after:  verification of Digital Signature‸
+p40 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ 2. e-authentication technique and proced
+    after:  ‸2. e-authentication technique and proced
+p41 | amendment bracket (closing) | ]
+    before: Digital Signature. ⟦]⟧ 
+    after:  Digital Signature.‸
+
+Other removals:
+[underscore rule] _______ 
+[footnote (not amendment)] 1. 17th October, 2000, vide notification No. G.S.R. 788 (E), dated 17th October, 2000, see Gazette of India, Extraordinary, Part II, sec. 3(ii).
+[footnote (not amendment)] 2. Section 66A has been struck down by supreme Court’s Order dated 24-3-2015 in the Shreya Singhal Vs. Union of India, AIR 2015 SC. 1523.
+[underscore rule] ______________ 
+[underscore rule] _______________ 
+[front matter / table of contents] The Information Technology Act, 2000
+[front matter / table of contents] (ACT NO. 21 OF 2000)
+[front matter / table of contents] [As on the 27th June, 2025]
+[front matter / table of contents] LIST OF AMENDING ACTS
+[front matter / table of contents] 1. The Negotiable Instruments (Amendment and Miscellaneous Provisions) Act, 2002 (55 of 2002).
+[front matter / table of contents] 2. The Information Technology (Amendment) Act, 2008 (10 of 2009).
+[front matter / table of contents] 3. The Finance Act, 2017 (7 of 2017).
+[front matter / table of contents] 4. The Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023).
+[front matter / table of contents] LIST OF ABBREVIATIONS USED
+[front matter / table of contents] Cl., cls. . . . . . for Clause, clauses.
+[front matter / table of contents] Ins. . . . . . ,, Inserted.
+[front matter / table of contents] Notifn. . . . . . ,, Notification.
+[front matter / table of contents] S., ss. . . . . . ,, Section, sections.
+[front matter / table of contents] Sch. . . . . . ,, Schedule.
+[front matter / table of contents] Subs. . . . . . ,, Substituted.
+[front matter / table of contents] w.e.f. . . . . . ,, with effect from.
+[front matter / table of contents] THE INFORMATION TECHNOLOGY ACT, 2000
+[front matter / table of contents] –––––––––
+[front matter / table of contents] ARRANGEMENT OF SECTIONS
+[front matter / table of contents] –––––––––
+[front matter / table of contents] CHAPTER I
+[front matter / table of contents] PRELIMINARY
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 1. Short title, extent, commencement and application.
+[front matter / table of contents] 2. Definitions.
+[front matter / table of contents] CHAPTER II
+[front matter / table of contents] DIGITAL SIGNATURE AND ELECTRONIC SIGNATURE
+[front matter / table of contents] 3. Authentication of electronic records.
+[front matter / table of contents] 3A. Electronic signature.
+[front matter / table of contents] CHAPTER III
+[front matter / table of contents] ELECTRONIC GOVERNANCE
+[front matter / table of contents] 4. Legal recognition of electronic records.
+[front matter / table of contents] 5. Legal recognition of electronic signatures.
+[front matter / table of contents] 6. Use of electronic records and electronic signatures in Government and its agencies.
+[front matter / table of contents] 6A. Delivery of services by service provider.
+[front matter / table of contents] 7. Retention of electronic records.
+[front matter / table of contents] 7A. Audit of documents, etc., maintained in electronic form.
+[front matter / table of contents] 8. Publication of rule, regulation, etc., in Electronic Gazette.
+[front matter / table of contents] 9. Sections 6, 7 and 8 not to confer right to insist document should be accepted in electronic form.
+[front matter / table of contents] 10. Power to make rules by Central Government in respect of electronic signature.
+[front matter / table of contents] 10A. Validity of contracts formed through electronic means.
+[front matter / table of contents] CHAPTER IV
+[front matter / table of contents] ATTRIBUTION, ACKNOWLEDGEMENT AND DESPATCH OF ELECTRONIC RECORDS
+[front matter / table of contents] 11. Attribution of electronic records.
+[front matter / table of contents] 12. Acknowledgment of receipt.
+[front matter / table of contents] 13. Time and place of despatch and receipt of electronic record.
+[front matter / table of contents] CHAPTER V
+[front matter / table of contents] SECURE ELECTRONIC RECORDS AND SECURE ELECTRONIC SIGNATURE
+[front matter / table of contents] 14. Secure electronic record.
+[front matter / table of contents] 15. Secure electronic signature.
+[front matter / table of contents] 16. Security procedure and practices.
+[front matter / table of contents] CHAPTER VI
+[front matter / table of contents] REGULATION OF CERTIFYING AUTHORITIES
+[front matter / table of contents] 17. Appointment of Controller and other officers.
+[front matter / table of contents] 18. Functions of Controller.
+[front matter / table of contents] 19. Recognition of foreign Certifying Authorities.
+[front matter / table of contents] 20. [Omitted.]
+[front matter / table of contents] 21. Licence to issue electronic signature Certificates.
+[front matter / table of contents] 22. Application for licence.
+[front matter / table of contents] 23. Renewal of licence.
+[front matter / table of contents] 24. Procedure for grant or rejection of licence.
+[front matter / table of contents] 25. Suspension of licence.
+[front matter / table of contents] 26. Notice of suspension or revocation of licence.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 27. Power to delegate.
+[front matter / table of contents] 28. Power to investigate contraventions.
+[front matter / table of contents] 29. Access to computers and data.
+[front matter / table of contents] 30. Certifying Authority to follow certain procedures.
+[front matter / table of contents] 31. Certifying Authority to ensure compliance of the Act, etc.
+[front matter / table of contents] 32. Display of licence.
+[front matter / table of contents] 33. Surrender of licence.
+[front matter / table of contents] 34. Disclosure.
+[front matter / table of contents] CHAPTER VII
+[front matter / table of contents] ELECTRONIC SIGNATURE CERTIFICATES
+[front matter / table of contents] 35. Certifying authority to issue electronic signature Certificate.
+[front matter / table of contents] 36. Representations upon issuance of Digital signature Certificate.
+[front matter / table of contents] 37. Suspension of Digital Signature Certificate.
+[front matter / table of contents] 38. Revocation of Digital Signature Certificate.
+[front matter / table of contents] 39. Notice of suspension or revocation.
+[front matter / table of contents] CHAPTER VIII
+[front matter / table of contents] DUTIES OF SUBSCRIBERS
+[front matter / table of contents] 40. Generating key pair.
+[front matter / table of contents] 40A. Duties of subscriber of Electronic Signature Certificate.
+[front matter / table of contents] 41. Acceptance of Digital Signature Certificate.
+[front matter / table of contents] 42. Control of private key.
+[front matter / table of contents] CHAPTER IX
+[front matter / table of contents] PENALTIES AND ADJUDICATION
+[front matter / table of contents] 43. Penalty and compensation for damage to computer, computer system, etc.
+[front matter / table of contents] 43A. Compensation for failure to protect data.
+[front matter / table of contents] 44. Penalty for failure to furnish information, return, etc.
+[front matter / table of contents] 45. Residuary penalty.
+[front matter / table of contents] 46. Power to adjudicate.
+[front matter / table of contents] 47. Factors to be taken into account by the adjudicating officer.
+[front matter / table of contents] CHAPTER X
+[front matter / table of contents] APPELLATE TRIBUNAL
+[front matter / table of contents] 48. Establishment of Appellate Tribunal.
+[front matter / table of contents] 49. [Omitted.]
+[front matter / table of contents] 50. [Omitted.]
+[front matter / table of contents] 51. [Omitted.]
+[front matter / table of contents] 52. [Omitted.]
+[front matter / table of contents] 52A. [Omitted.]
+[front matter / table of contents] 52B. [Omitted.]
+[front matter / table of contents] 52C. [Omitted.]
+[front matter / table of contents] 52D. Decision by majority.
+[front matter / table of contents] 53. [Omitted.]
+[front matter / table of contents] 54. [Omitted.]
+[front matter / table of contents] 55. Orders constituting Appellate Tribunal to be final and not to invalidate its proceedings.
+[front matter / table of contents] 56. [Omitted.]
+[front matter / table of contents] 57. Appeal to Appellate Tribunal.
+[front matter / table of contents] 58. Procedure and powers of the Appellate Tribunal.
+[front matter / table of contents] 59. Right to legal representation.
+[front matter / table of contents] 60. Limitation.
+[front matter / table of contents] 61. Civil court not to have jurisdiction.
+[front matter / table of contents] 62. Appeal to High Court.
+[front matter / table of contents] 63. Compounding of contraventions.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 64. Recovery of penalty.
+[front matter / table of contents] CHAPTER XI
+[front matter / table of contents] OFFENCES
+[front matter / table of contents] 65. Tampering with computer source documents.
+[front matter / table of contents] 66. Computer related offences.
+[front matter / table of contents] 66A. [Omitted.].
+[front matter / table of contents] 66B. Punishment for dishonestly receiving stolen computer resource or communication device.
+[front matter / table of contents] 66C. Punishment for identity theft.
+[front matter / table of contents] 66D. Punishment for cheating by personation by using computer resource.
+[front matter / table of contents] 66E. Punishment for violation of privacy.
+[front matter / table of contents] 66F. Punishment for cyber terrorism.
+[front matter / table of contents] 67. Punishment for publishing or transmitting obscene material in electronic form.
+[front matter / table of contents] 67A. Punishment for publishing or transmitting of material containing sexually explicit act, etc., in
+[front matter / table of contents] electronic form.
+[front matter / table of contents] 67B. Punishment for publishing or transmitting of material depicting children in sexually explicit act,
+[front matter / table of contents] etc., in electronic form.
+[front matter / table of contents] 67C. Preservation and retention of information by intermediaries.
+[front matter / table of contents] 68. Power of Controller to give directions.
+[front matter / table of contents] 69. Power to issue directions for interception or monitoring or decryption of any information through
+[front matter / table of contents] any computer resource.
+[front matter / table of contents] 69A. Power to issue directions for blocking for public access of any information through any
+[front matter / table of contents] computer resource.
+[front matter / table of contents] 69B. Power to authorise to monitor and collect traffic data or information through any computer
+[front matter / table of contents] resource for cyber security.
+[front matter / table of contents] 70. Protected system.
+[front matter / table of contents] 70A. National nodal agency.
+[front matter / table of contents] 70B. Indian Computer Emergency Response Team to serve as national agency for incident response.
+[front matter / table of contents] 71. Penalty for misrepresentation.
+[front matter / table of contents] 72. Penalty for Breach of confidentiality and privacy.
+[front matter / table of contents] 72A. Penalty for disclosure of information in breach of lawful contract.
+[front matter / table of contents] 73. Penalty for publishing electronic signature Certificate false in certain particulars.
+[front matter / table of contents] 74. Publication for fraudulent purpose.
+[front matter / table of contents] 75. Act to apply for offence or contravention committed outside India.
+[front matter / table of contents] 76. Confiscation.
+[front matter / table of contents] 77. Compensation, penalties or confiscation not to interfere with other punishment.
+[front matter / table of contents] 77A. Compounding of offences.
+[front matter / table of contents] 77B. Offences with three years imprisonment to be bailable.
+[front matter / table of contents] 78. Power to investigate offences.
+[front matter / table of contents] CHAPTER XII
+[front matter / table of contents] INTERMEDIARIES NOT TO BE LIABLE IN CERTAIN CASES
+[front matter / table of contents] 79. Exemption from liability of intermediary in certain cases.
+[front matter / table of contents] CHAPTER XIIA
+[front matter / table of contents] EXAMINER OF ELECTRONIC EVIDENCE
+[front matter / table of contents] 79A. Central Government to notify Examiner of Electronic Evidence.
+[front matter / table of contents] CHAPTER XIII
+[front matter / table of contents] MISCELLANEOUS
+[front matter / table of contents] 80. Power of police officer and other officers to enter, search, etc.
+[front matter / table of contents] 81. Act to have overriding effect.
+[front matter / table of contents] 81A. Application of the Act to electronic cheque and truncated cheque.
+[front matter / table of contents] 82. Chairperson, Members, officers and employees to be public servants.
+[front matter / table of contents] 83. Power to give directions.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 84. Protection of action taken in good faith.
+[front matter / table of contents] 84A. Modes or methods for encryption.
+[front matter / table of contents] 84B. Punishment for abetment of offences.
+[front matter / table of contents] 84C. Punishment for attempt to commit offences.
+[front matter / table of contents] 85. Offences by companies.
+[front matter / table of contents] 86. Removal of difficulties.
+[front matter / table of contents] 87. Power of Central Government to make rules.
+[front matter / table of contents] 88. Constitution of Advisory Committee.
+[front matter / table of contents] 89. Power of Controller to make regulations.
+[front matter / table of contents] 90. Power of State Government to make rules.
+[front matter / table of contents] 91. [Omitted].
+[front matter / table of contents] 92. [Omitted].
+[front matter / table of contents] 93. [Omitted].
+[front matter / table of contents] 94. [Omitted].
+[front matter / table of contents] THE FIRST SCHEDULE.
+[front matter / table of contents] THE SECOND SCHEDULE.
+[front matter / table of contents] THE THIRD SCHEDULE. [Omitted.]
+[front matter / table of contents] THE FOURTH SCHEDULE. [Omitted.]
+[statement of objects and reasons] STATEMENT OF OBJECTS AND REASONS
+[statement of objects and reasons] New communication systems and digital technology have made dramatic changes in the way we live.
+[statement of objects and reasons] A revolution is occurring in the way people transact business. Businesses and consumers are increasingly
+[statement of objects and reasons] using computers to create, transmit and store information in the electronic form instead of traditional
+[statement of objects and reasons] paper documents. Information stored in electronic form has many advantages. It is cheaper, easier to
+[statement of objects and reasons] store, retrieve and speedier to communicate. Although people are aware of these advantages they are
+[statement of objects and reasons] reluctant to conduct business or conclude any transaction in the electronic form due to lack of appropriate
+[statement of objects and reasons] legal framework. The two principal hurdles which stand in the way of facilitating electronic commerce
+[statement of objects and reasons] and electronic governance are the requirements as to writing and signature for legal recognition. At
+[statement of objects and reasons] present many legal provisions assume the existence of paper based records and documents and records
+[statement of objects and reasons] which should bear signatures. The Law of Evidence is traditionally based upon paper based records and
+[statement of objects and reasons] oral testimony. Since electronic commerce eliminates the need for paper based transactions, hence to
+[statement of objects and reasons] facilitate e-commerce, the need for legal changes have become an urgent necessity. International trade
+[statement of objects and reasons] through the medium of e-commerce is growing rapidly in the past few years and many countries have
+[statement of objects and reasons] switched over from traditional paper based commerce to e-commerce.
+[statement of objects and reasons] 2. The United Nations Commission on International Trade Law (UNCITRAL) adopted the Model Law
+[statement of objects and reasons] on Electronic Commerce in 1996. The General Assembly of United Nations by its Resolution No. 51/162
+[statement of objects and reasons] dated 30th January, 1997 recommended that all States should give favourable considerations to the said
+[statement of objects and reasons] Model Law when they enact or revise their laws. The Model Law provides for equal legal treatment of
+[statement of objects and reasons] users of electronic communication and paper based communication. Pursuant to a recent declaration by
+[statement of objects and reasons] member countries, the World Trade Organisation is likely to form a work programme to handle its work
+[statement of objects and reasons] in this area including the possible creation of multilateral trade deals through the medium of electronic
+[statement of objects and reasons] commerce.
+[statement of objects and reasons] 3. There is a need for bringing in suitable amendments in the existing laws in our country to facilitate
+[statement of objects and reasons] e-commerce. It is, therefore, proposed to provide for legal recognition of electronic records and digital
+[statement of objects and reasons] signatures. This will enable the conclusion of contracts and the creation of rights and obligations through
+[statement of objects and reasons] the electronic medium. It is also proposed to provide for a regulatory regime to supervise the Certifying
+[statement of objects and reasons] Authorities issuing Digital Signature Certificates. To prevent the possible misuse arising out of
+[statement of objects and reasons] transactions and other dealings concluded over the electronic medium, it is also proposed to create civil
+[statement of objects and reasons] and criminal liabilities for contravention of the provisions of the proposed legislation.
+[statement of objects and reasons] 4. With a view to facilitate Electronic Governance, it is proposed to provide for the use and acceptance
+[statement of objects and reasons] of electronic records and digital signatures in the Government offices and its agencies. This will make the
+[statement of objects and reasons] citizens interaction with the Governmental offices hassle free.
+[statement of objects and reasons] 5. It is also proposed to make consequential amendments in the Indian Penal Code and the Indian
+[statement of objects and reasons] Evidence Act, 1872 to provide for necessary changes in the various provisions which deal with offences
+[statement of objects and reasons] relating to documents and paper based transactions. It is also proposed to amend the Reserve Bank of
+[statement of objects and reasons] India Act, 1934 to facilitate electronic fund transfers between the financial institutions and banks and the
+[statement of objects and reasons] Bankers' Books Evidence Act, 1891 to give legal sanctity for books of account maintained in the
+[statement of objects and reasons] electronic form by the banks.
+[statement of objects and reasons] 6. The proposal was also circulated to the State Governments. They have supported the proposed
+[statement of objects and reasons] legislation and have also expressed urgency for such legislation.
+[statement of objects and reasons] 7. The Bill seeks to achieve the above objectives.
+[statement of objects and reasons] PRAMOD MAHAJAN.
+[statement of objects and reasons] NEW DELHI;
+[statement of objects and reasons] The 1st December, 1999.
+
+Hyphen joins (line breaks repaired, hyphen kept): 26-5-2017)., e-KYC, e-authentication, e-authentication,, sub-section
+Group headings: 

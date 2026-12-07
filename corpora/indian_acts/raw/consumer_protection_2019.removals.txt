@@ -1,0 +1,231 @@
+Removal report for docs/consumer_protection_2019.txt (written by scripts/pdf_to_text.py)
+
+Summary:
+      2 x footnote (not amendment)
+    148 x front matter / table of contents
+    107 x heading dash
+      2 x inline marker: amendment bracket (closing)
+      2 x inline marker: amendment bracket (opening)
+      1 x inline marker: superscript footnote number
+     42 x page number
+     41 x statement of objects and reasons
+      2 x underscore rule
+     42 x watermark
+
+Inline markers (rule 5), in document order:  page | kind | removed
+    before: original text, removed part in ⟦ ⟧
+    after:  cleaned text, ‸ = where it was
+
+p6 | superscript footnote number | 1
+    before: 3) It shall come into force on such date ⟦1⟧ as the Central Government may, by notif
+    after:  3) It shall come into force on such date‸ as the Central Government may, by notif
+p28 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ 2[(1A) Notwithstanding anything contain
+    after:  ‸ (1A) Notwithstanding anything containe
+p28 | amendment bracket (opening) | 2[
+    before: 1[ ⟦2[⟧ (1A) Notwithstanding anything contained
+    after:  ‸(1A) Notwithstanding anything contained
+p28 | amendment bracket (closing) | ]
+    before: ions of the Tribunals Reforms Act, 2026. ⟦]⟧ ]
+    after:  ions of the Tribunals Reforms Act, 2026.‸
+p28 | amendment bracket (closing) | ]
+    before: ons of the Tribunals Reforms Act, 2026.] ⟦]⟧ 
+    after:  ons of the Tribunals Reforms Act, 2026.‸
+
+Other removals:
+[underscore rule] ____________ 
+[underscore rule] ____________ 
+[footnote (not amendment)] *. Vide Notifn. No. S.O. 3912(E), dated 30th October, 2019, this Act is made applicable to the Union territory of Jammu and Kashmir and the Union territory of Ladakh
+[footnote (not amendment)] 1. 20th July, 2020.—S. 2 [Except clauses (4), (13), (14), (16), (40)], s. 3 to 9 (both inclusive), s. 28 to 73 (both inclusive) [Except sub-clause (iv) of clause (a) of sub-section (1) of section 58], s. 74 to 81 (both inclusive), s. 82 to 87 (both inclusive), s. 90 and 91 [Except sections 88, 89, 92 and 93], s. 95, 98,100 and 101 [Except clauses (f) to (m) and clauses (zg), (zh) and (zi) of sub-section 2], s. 102, 103, 105, 106, 107 [Except sections 94, 96, 97, 99, 104], vide Notifn. No. S.O. 2351(E), dated 15th July, 2020, see Gazette of India, Extraordinary, Part II, sec. 3(ii). 24th July, 2020.-- S. 2 [clauses (4), (13), (14), (16), (40)], s. 10 to 27 (both inclusive), sub-clause (iv) of clause (a) of sub-section (1) of section 58, s. 88, 89, 92 and 93, 94, 96, 97 and 99, clause (f) to (m) of sub-section 2 and clauses (zg), (zh) and (zi) of sub-section 2 of s. 101, 104, vide Notifn. No. S.O. 2421(E), dated 23rd July 2020, see Gazette of India, Extraordinary, Part II, sec. 3(ii).
+[front matter / table of contents] The Consumer Protection Act, 2019
+[front matter / table of contents] (ACT NO. 35 OF 2019)
+[front matter / table of contents] [As on the 1st September, 2026]
+[front matter / table of contents] LIST OF AMENDING ACTS
+[front matter / table of contents] 1. The Turbinal Reforms Act, 2021 (33 of 2021).
+[front matter / table of contents] 2. The Tribunals Reforms Act, 2026 (17 of 2026).
+[front matter / table of contents] LIST OF ABBREVIATIONS USED
+[front matter / table of contents] Cl., cls. . . . . . for Clause, clauses.
+[front matter / table of contents] Ins. . . . . . ,, Inserted.
+[front matter / table of contents] Notifn. . . . . . ,, Notification.
+[front matter / table of contents] S., ss. . . . . . ,, Section, sections.
+[front matter / table of contents] Sch. . . . . . ,, Schedule.
+[front matter / table of contents] Subs. . . . . . ,, Substituted.
+[front matter / table of contents] w.e.f. . . . . . ,, with effect from.
+[front matter / table of contents] THE CONSUMER PROTECTION ACT, 2019
+[front matter / table of contents] ARRANGEMENT OF SECTIONS
+[front matter / table of contents] CHAPTER I
+[front matter / table of contents] PRELIMINARY
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 1. Short title, extent, commencement and application.
+[front matter / table of contents] 2. Definitions.
+[front matter / table of contents] CHAPTER II
+[front matter / table of contents] CONSUMER PROTECTION COUNCILS.
+[front matter / table of contents] 3. Central Consumer Protection Council.
+[front matter / table of contents] 4. Procedure for meetings of Central Council.
+[front matter / table of contents] 5. Objects of Central Council.
+[front matter / table of contents] 6. State Consumer Protection Councils.
+[front matter / table of contents] 7. Objects of State Council.
+[front matter / table of contents] 8. District Consumer Protection Council.
+[front matter / table of contents] 9. Objects of District Council.
+[front matter / table of contents] CHAPTER III
+[front matter / table of contents] CENTRAL CONSUMER PROTECTION AUTHORITY
+[front matter / table of contents] 10. Establishment of Central Consumer Protection Authority.
+[front matter / table of contents] 11. Qualifications, method of recruitment, etc., of Chief Commissioner and Commissioners.
+[front matter / table of contents] 12. Vacancy, etc., not to invalidate proceedings of Central Authority.
+[front matter / table of contents] 13. Appointment of officers, experts, professionals and other employees of Central Authority.
+[front matter / table of contents] 14. Procedure of Central Authority.
+[front matter / table of contents] 15. Investigation Wing.
+[front matter / table of contents] 16. Power of District Collector.
+[front matter / table of contents] 17. Complaints to authorities.
+[front matter / table of contents] 18. Powers and functions of Central Authority.
+[front matter / table of contents] 19. Power of Central Authority to refer matter for investigation or to other Regulator.
+[front matter / table of contents] 20. Power of Central Authority to recall goods, etc.
+[front matter / table of contents] 21. Power of Central Authority to issue directions and penalties against false or misleading
+[front matter / table of contents] advertisements.
+[front matter / table of contents] 22. Search and seizure.
+[front matter / table of contents] 23. Designation of any statutory authority or body to function as Central Authority.
+[front matter / table of contents] 24. Appeal.
+[front matter / table of contents] 25. Grants by Central Government.
+[front matter / table of contents] 26. Accounts and audit.
+[front matter / table of contents] 27. Furnishing of annual reports, etc.
+[front matter / table of contents] CHAPTER IV
+[front matter / table of contents] CONSUMER DISPUTES REDRESSAL COMMISSION
+[front matter / table of contents] 28. Establishment of District Consumer Disputes Redressal Commission.
+[front matter / table of contents] 29. Qualifications, etc., of President and members of District Commission.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 30. Salaries, allowances and other terms and conditions of service of President and members of
+[front matter / table of contents] District Commission.
+[front matter / table of contents] 31. Transitional provision.
+[front matter / table of contents] 32. Vacancy in office of member of District Commission.
+[front matter / table of contents] 33. Officers and other employees of District Commission.
+[front matter / table of contents] 34. Jurisdiction of District Commission.
+[front matter / table of contents] 35. Manner in which complaint shall be made.
+[front matter / table of contents] 36. Proceedings before District Commission.
+[front matter / table of contents] 37. Reference to mediation.
+[front matter / table of contents] 38. Procedure on admission of complaint.
+[front matter / table of contents] 39. Findings of District Commission.
+[front matter / table of contents] 40. Review by District Commission in certain cases.
+[front matter / table of contents] 41. Appeal against order of District Commission.
+[front matter / table of contents] 42. Establishment of State Consumer Disputes Redressal Commission.
+[front matter / table of contents] 43. Qualifications, etc., of President and members of State Commission.
+[front matter / table of contents] 44. Salaries, allowances and other terms and conditions of service of President and members of State
+[front matter / table of contents] Commission.
+[front matter / table of contents] 45. Transitional provision.
+[front matter / table of contents] 46. Officers and employees of State Commission.
+[front matter / table of contents] 47. Jurisdiction of State Commission.
+[front matter / table of contents] 48. Transfer of cases.
+[front matter / table of contents] 49. Procedure applicable to State Commission.
+[front matter / table of contents] 50. Review by State Commission in certain cases.
+[front matter / table of contents] 51. Appeal to National Commission.
+[front matter / table of contents] 52. Hearing of appeal.
+[front matter / table of contents] 53. Establishment of National Consumer Disputes Redressal Commission.
+[front matter / table of contents] 54. Composition of National Commission.
+[front matter / table of contents] 55. Qualifications, etc., of President and members of National Commission.
+[front matter / table of contents] 56. Transitional provision.
+[front matter / table of contents] 57. Other officers and employees of National Commission.
+[front matter / table of contents] 58. Jurisdiction of National Commission.
+[front matter / table of contents] 59. Procedure applicable to National Commission.
+[front matter / table of contents] 60. Review by National Commission in certain cases.
+[front matter / table of contents] 61. Power to set aside ex parte orders.
+[front matter / table of contents] 62. Transfer of cases.
+[front matter / table of contents] 63. Vacancy in office of President of National Commission.
+[front matter / table of contents] 64. Vacancies or defects in appointment not to invalidate orders.
+[front matter / table of contents] 65. Service of notice, etc.
+[front matter / table of contents] 66. Experts to assist National Commission or State Commission.
+[front matter / table of contents] 67. Appeal against order of National Commission.
+[front matter / table of contents] 68. Finality of orders.
+[front matter / table of contents] 69. Limitation period.
+[front matter / table of contents] 70. Administrative control.
+[front matter / table of contents] 71. Enforcement of orders of District Commission, State Commission and National Commission.
+[front matter / table of contents] 72. Penalty for non-compliance of order.
+[front matter / table of contents] 73. Appeal against order passed under section 72.
+[front matter / table of contents] CHAPTER V
+[front matter / table of contents] MEDIATION
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 74. Establishment of consumer mediation cell.
+[front matter / table of contents] 75. Empanelment of mediators.
+[front matter / table of contents] 76. Nomination of mediators from panel.
+[front matter / table of contents] 77. Duty of mediator to disclose certain facts.
+[front matter / table of contents] 78. Replacement of mediator in certain cases.
+[front matter / table of contents] 79. Procedure for mediation.
+[front matter / table of contents] 80. Settlement through mediation.
+[front matter / table of contents] 81. Recording settlement and passing of order.
+[front matter / table of contents] CHAPTER VI
+[front matter / table of contents] PRODUCT LIABILITY
+[front matter / table of contents] 82. Application of Chapter.
+[front matter / table of contents] 83. Product liability action
+[front matter / table of contents] 84. Liability of product manufacturer.
+[front matter / table of contents] 85. Liability of product service provider.
+[front matter / table of contents] 86. Liability of product sellers.
+[front matter / table of contents] 87. Exceptions to product liability action.
+[front matter / table of contents] CHAPTER VII
+[front matter / table of contents] OFFENCES AND PENALTIES
+[front matter / table of contents] 88. Penalty for non-compliance of direction of Central Authority.
+[front matter / table of contents] 89. Punishment for false or misleading advertisement.
+[front matter / table of contents] 90. Punishment for manufacturing for sale or storing, selling or distributing or importing products
+[front matter / table of contents] containing adulterant.
+[front matter / table of contents] 91. Punishment for manufacturing for sale or for storing or selling or distributing or importing
+[front matter / table of contents] spurious goods.
+[front matter / table of contents] 92. Cognizance of offence by court.
+[front matter / table of contents] 93. Vexatious search.
+[front matter / table of contents] CHAPTER VIII
+[front matter / table of contents] MISCELLANEOUS
+[front matter / table of contents] 94. Measures to prevent unfair trade practices in e-commerce, direct selling, etc.
+[front matter / table of contents] 95. Presidents, members, Chief Commissioner, Commissioner and certain officers to be public
+[front matter / table of contents] servants.
+[front matter / table of contents] 96. Compounding of offences.
+[front matter / table of contents] 97. Manner of crediting penalty.
+[front matter / table of contents] 98. Protection of action taken in good faith.
+[front matter / table of contents] 99. Power to give directions by Central Government.
+[front matter / table of contents] 100. Act not in derogation of any other.
+[front matter / table of contents] 101. Power of Central Government to make rules.
+[front matter / table of contents] 102. Power of State Government to make rules.
+[front matter / table of contents] 103. Power of National Commission to make regulations.
+[front matter / table of contents] 104. Power of Central Authority to make regulations.
+[front matter / table of contents] 105. Rules and regulations to be laid before each House of Parliament.
+[front matter / table of contents] 106. Power to Remove Difficulties.
+[front matter / table of contents] 107. Repeal and savings.
+[statement of objects and reasons] STATEMENT OF OBJECTS AND REASONS
+[statement of objects and reasons] The Consumer Protection Act, 1986 (68 of 1986) was enacted to provide for better protection of the
+[statement of objects and reasons] interests of consumers and for the purpose of making provision for establishment of consumer protection
+[statement of objects and reasons] councils and other authorities for the settlement of consumer disputes, etc. Although, the working of the
+[statement of objects and reasons] consumer dispute redressal agencies has served the purpose to a considerable extent under the said Act,
+[statement of objects and reasons] the disposal of cases has not been fast due to various constraints. Several shortcomings have been noticed
+[statement of objects and reasons] while administering the various provisions of the said Act.
+[statement of objects and reasons] 2. Consumer markets for goods and services have undergone drastic transformation since the
+[statement of objects and reasons] enactment of the Consumer Protection Act in 1986. The modern market place contains a plethora of
+[statement of objects and reasons] products and services. The emergence of global supply chains, rise in international trade and the rapid
+[statement of objects and reasons] development of e-commerce have led to new delivery systems for goods and services and have provided
+[statement of objects and reasons] new options and opportunities for consumers. Equally, this has rendered the consumer vulnerable to new
+[statement of objects and reasons] forms of unfair trade and unethical business practices. Misleading advertisements, tele-marketing, multi-
+[statement of objects and reasons] level marketing, direct selling and e-commerce pose new challenges to consumer protection and will
+[statement of objects and reasons] require appropriate and swift executive interventions to prevent consumer detriment. Therefore, it has
+[statement of objects and reasons] become inevitable to amend the Act to address the myriad and constantly emerging vulnerabilities of the
+[statement of objects and reasons] consumers. In view of this, it is proposed to repeal and reenact the Act.
+[statement of objects and reasons] 3. Accordingly, a Bill, namely, the Consumer Protection Bill, 2018, was introduced in Lok Sabha on
+[statement of objects and reasons] the 5th January, 2018 and was passed by that House on the 20th December, 2018. While the Bill was
+[statement of objects and reasons] pending consideration in Rajya Sabha, the Sixteenth Lok Sabha was dissolved and the Bill got lapsed.
+[statement of objects and reasons] Hence, the present Bill, namely, the Consumer Protection Bill, 2019.
+[statement of objects and reasons] 4. The proposed Bill provides for the establishment of an executive agency to be known as the
+[statement of objects and reasons] Central Consumer Protection Authority (CCPA) to promote, protect and enforce the rights of consumers;
+[statement of objects and reasons] make interventions when necessary to prevent consumer detriment arising from unfair trade practices and
+[statement of objects and reasons] to initiate class action including enforcing recall, refund and return of products, etc. This fills an
+[statement of objects and reasons] institutional void in the regulatory regime extant. Currently, the task of prevention of or acting against
+[statement of objects and reasons] unfair trade practices is not vested in any authority. This has been provided for in a manner that the role
+[statement of objects and reasons] envisaged for the CCPA complements that of the sector regulators and duplication, overlap or potential
+[statement of objects and reasons] conflict is avoided.
+[statement of objects and reasons] 5. The Bill also envisages provisions for product liability action on account of harm caused to
+[statement of objects and reasons] consumers due to a defective product or by deficiency in services. Further, provision of “Mediation” as an
+[statement of objects and reasons] Alternate Dispute Resolution Mechanism has also been provided.
+[statement of objects and reasons] 6. The Bill provides for several provisions aimed at simplifying the consumer dispute adjudication
+[statement of objects and reasons] process of the Consumer Disputes Redressal Agencies, inter alia, relating to enhancing the pecuniary
+[statement of objects and reasons] jurisdiction of the Consumer Disputes Redressal Agencies; increasing minimum number of Members in
+[statement of objects and reasons] the State Consumer Disputes Redressal Commissions and provisions for consumers to file complaints
+[statement of objects and reasons] electronically, etc.
+[statement of objects and reasons] 7. The Bill seeks to achieve the above objectives.
+[statement of objects and reasons] RAM VILAS PASWAN.
+[statement of objects and reasons] NEW DELHI;
+[statement of objects and reasons] The 2nd July, 2019.
+
+Hyphen joins (line breaks repaired, hyphen kept): 
+Group headings: 

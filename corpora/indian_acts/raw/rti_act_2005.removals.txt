@@ -1,0 +1,231 @@
+Removal report for docs/rti_act_2005.txt (written by scripts/pdf_to_text.py)
+
+Summary:
+     64 x front matter / table of contents
+     31 x heading dash
+     19 x inline marker: amendment bracket (closing)
+     19 x inline marker: amendment bracket (opening)
+      3 x inline marker: omission mark
+     25 x page number
+     19 x statement of objects and reasons
+      3 x underscore rule
+     25 x watermark
+
+Inline markers (rule 5), in document order:  page | kind | removed
+    before: original text, removed part in ⟦ ⟧
+    after:  cleaned text, ‸ = where it was
+
+p5 | omission mark | 1***
+    before: (2) It extends to the whole of India ⟦1***⟧ .
+    after:  (2) It extends to the whole of India‸.
+p11 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (j) information which relates to persona
+    after:  ‸(j) information which relates to persona
+p11 | amendment bracket (closing) | ]
+    before: n which relates to personal information; ⟦]⟧ 
+    after:  n which relates to personal information;‸
+p13 | amendment bracket (opening) | 1[
+    before: office ⟦1[⟧ for such term as may be prescribed by th
+    after:  office ‸for such term as may be prescribed by th
+p13 | amendment bracket (closing) | ]
+    before: be prescribed by the Central Government ⟦]⟧ and shall not be eligible for
+    after:  be prescribed by the Central Government‸ and shall not be eligible for
+p13 | amendment bracket (opening) | 1[
+    before: ormation Commissioner shall hold office ⟦1[⟧ for such term as may be prescribed by th
+    after:  ormation Commissioner shall hold office ‸for such term as may be prescribed by th
+p13 | amendment bracket (closing) | ]
+    before: Central Government ⟦]⟧ or till he attains the age of sixty-fiv
+    after:  Central Government‸ or till he attains the age of sixty-fiv
+p13 | amendment bracket (opening) | 2[
+    before:  ⟦2[⟧ (5) The salaries and allowances payable
+    after:  ‸(5) The salaries and allowances payable
+p13 | amendment bracket (closing) | ]
+    before: 19 (24 of 2019) had not come into force. ⟦]⟧ 
+    after:  19 (24 of 2019) had not come into force.‸
+p15 | amendment bracket (opening) | 1[
+    before: hold office ⟦1[⟧ for such term as may be prescribed by th
+    after:  hold office ‸for such term as may be prescribed by th
+p15 | amendment bracket (closing) | ]
+    before: be prescribed by the Central Government ⟦]⟧ and shall not be eligible for
+    after:  be prescribed by the Central Government‸ and shall not be eligible for
+p15 | amendment bracket (opening) | 1[
+    before: ormation Commissioner shall hold office ⟦1[⟧ for such term as may be prescribed by
+    after:  ormation Commissioner shall hold office ‸for such term as may be prescribed by
+p15 | amendment bracket (closing) | ]
+    before: the Central Government ⟦]⟧ or till he attains the age of sixty-fiv
+    after:  the Central Government‸ or till he attains the age of sixty-fiv
+p16 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (5) The salaries and allowances payable
+    after:  ‸(5) The salaries and allowances payable
+p16 | amendment bracket (closing) | ]
+    before: ment) Act, 2019 had not come into force. ⟦]⟧ 
+    after:  ment) Act, 2019 had not come into force.‸
+p21 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ (ca) the term of office of the Chief Inf
+    after:  ‸(ca) the term of office of the Chief Inf
+p21 | amendment bracket (closing) | ]
+    before: section 16; ⟦]⟧ 
+    after:  section 16;‸
+p24 | amendment bracket (opening) | 1[
+    before:  ⟦1[⟧ 2. Research and Analysis Wing including
+    after:  ‸2. Research and Analysis Wing including
+p24 | amendment bracket (closing) | ]
+    before: Centre of the Cabinet Secretariat. ⟦]⟧ 
+    after:  Centre of the Cabinet Secretariat.‸
+p24 | omission mark | 2***
+    before: 7. ⟦2***⟧ .
+    after:  7. ‸.
+p24 | amendment bracket (opening) | 3[
+    before: 8. Special ⟦3[⟧ Frontier] Force of the Cabinet Secretari
+    after:  8. Special ‸Frontier Force of the Cabinet Secretari
+p24 | amendment bracket (closing) | ]
+    before: 8. Special 3[Frontier ⟦]⟧ Force of the Cabinet Secretariat.
+    after:  8. Special Frontier‸ Force of the Cabinet Secretariat.
+p24 | amendment bracket (opening) | 4[
+    before:  ⟦4[⟧ 15. Sashtra Seema Bal.]
+    after:  ‸15. Sashtra Seema Bal.
+p24 | amendment bracket (closing) | ]
+    before: 4[15. Sashtra Seema Bal. ⟦]⟧ 
+    after:  15. Sashtra Seema Bal.‸
+p24 | amendment bracket (opening) | 5[
+    before:  ⟦5[⟧ 16. Directorate General of Income-tax (I
+    after:  ‸16. Directorate General of Income-tax (I
+p24 | amendment bracket (closing) | ]
+    before: e General of Income-tax (Investigation). ⟦]⟧ 
+    after:  e General of Income-tax (Investigation).‸
+p24 | amendment bracket (opening) | 5[
+    before:  ⟦5[⟧ 17. National Technical Research Organisa
+    after:  ‸17. National Technical Research Organisa
+p24 | amendment bracket (closing) | ]
+    before: ational Technical Research Organisation. ⟦]⟧ 
+    after:  ational Technical Research Organisation.‸
+p24 | amendment bracket (opening) | 5[
+    before:  ⟦5[⟧ 18. Financial Intelligence Unit, India.]
+    after:  ‸18. Financial Intelligence Unit, India.
+p24 | amendment bracket (closing) | ]
+    before: [18. Financial Intelligence Unit, India. ⟦]⟧ 
+    after:  18. Financial Intelligence Unit, India.‸
+p24 | amendment bracket (opening) | 6[
+    before:  ⟦6[⟧ 19. Special Protection Group.
+    after:  ‸19. Special Protection Group.
+p24 | omission mark | 7* * * * *
+    before:  ⟦7* * * * *⟧ ]
+    after:  ‸
+p24 | amendment bracket (closing) | ]
+    before: 7* * * * * ⟦]⟧ 
+    after:  ‸
+p24 | amendment bracket (opening) | 8[
+    before:  ⟦8[⟧ 22. National Security Council Secretaria
+    after:  ‸22. National Security Council Secretaria
+p24 | amendment bracket (closing) | ]
+    before: . National Security Council Secretariat. ⟦]⟧ 
+    after:  . National Security Council Secretariat.‸
+p24 | amendment bracket (opening) | 9[
+    before:  ⟦9[⟧ 23. Central Bureau of Investigation.
+    after:  ‸23. Central Bureau of Investigation.
+p24 | amendment bracket (closing) | ]
+    before: 25. National Intelligence Grid. ⟦]⟧ 
+    after:  25. National Intelligence Grid.‸
+p24 | amendment bracket (opening) | 10[
+    before:  ⟦10[⟧ 26. Strategic Forces Command.]
+    after:  ‸26. Strategic Forces Command.
+p24 | amendment bracket (closing) | ]
+    before: 10[26. Strategic Forces Command. ⟦]⟧ 
+    after:  26. Strategic Forces Command.‸
+p24 | amendment bracket (opening) | 11[
+    before:  ⟦11[⟧ 27. Indian Computer Emergency Response T
+    after:  ‸27. Indian Computer Emergency Response T
+p24 | amendment bracket (closing) | ]
+    before: Indian Computer Emergency Response Team. ⟦]⟧ 
+    after:  Indian Computer Emergency Response Team.‸
+
+Other removals:
+[underscore rule] _______ 
+[underscore rule] __________________ 
+[underscore rule] __________________ 
+[front matter / table of contents] The Right to Information Act, 2005
+[front matter / table of contents] (ACT NO. 22 OF 2005)
+[front matter / table of contents] [As on the 18th November, 2025]
+[front matter / table of contents] LIST OF AMENDING ACTS
+[front matter / table of contents] 1. The Right to Information (Amendment) Act, 2019 (24 of 2019).
+[front matter / table of contents] 2. The Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019).
+[front matter / table of contents] 3. The Digital Personal Data Protection Act, 2023 (22 of 2023).
+[front matter / table of contents] LIST OF ABBREVIATIONS USED
+[front matter / table of contents] Cl., cls. . . . . . for Clause, clauses.
+[front matter / table of contents] Ins. . . . . . ,, Inserted.
+[front matter / table of contents] Notifn. . . . . . ,, Notification.
+[front matter / table of contents] S., ss. . . . . . ,, Section, sections.
+[front matter / table of contents] Sch. . . . . . ,, Schedule.
+[front matter / table of contents] Subs. . . . . . ,, Substituted.
+[front matter / table of contents] w.e.f. . . . . . ,, with effect from.
+[front matter / table of contents] THE RIGHT TO INFORMATION ACT, 2005
+[front matter / table of contents] ARRANGEMENT OF SECTIONS
+[front matter / table of contents] CHAPTER I
+[front matter / table of contents] PRELIMINARY
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 1. Short title, extent and commencement.
+[front matter / table of contents] 2. Definitions.
+[front matter / table of contents] CHAPTER II
+[front matter / table of contents] RIGHT TO INFORMATION AND OBLIGATIONS OF PUBLIC AUTHORITIES
+[front matter / table of contents] 3. Right to information.
+[front matter / table of contents] 4. Obligations of public authorities.
+[front matter / table of contents] 5. Designation of Public Information Officers.
+[front matter / table of contents] 6. Request for obtaining information.
+[front matter / table of contents] 7. Disposal of request.
+[front matter / table of contents] 8. Exemption from disclosure of information.
+[front matter / table of contents] 9. Grounds for rejection to access in certain cases.
+[front matter / table of contents] 10. Severability.
+[front matter / table of contents] 11. Third party information.
+[front matter / table of contents] CHAPTER III
+[front matter / table of contents] THE CENTRAL INFORMATION COMMISSION
+[front matter / table of contents] 12. Constitution of Central Information Commission.
+[front matter / table of contents] 13. Terms of office and conditions of service.
+[front matter / table of contents] 14. Removal of Chief Information Commissioner or Information Commissioner.
+[front matter / table of contents] CHAPTER IV
+[front matter / table of contents] THE STATE INFORMATION COMMISSION
+[front matter / table of contents] 15. Constitution of State Information Commission.
+[front matter / table of contents] 16. Term of office and conditions of service.
+[front matter / table of contents] 17. Removal of State Chief Information Commissioner or State Information Commissioner.
+[front matter / table of contents] CHAPTER V
+[front matter / table of contents] POWERS AND FUNCTIONS OF THE INFORMATION COMMISSIONS, APPEAL AND PENALTIES
+[front matter / table of contents] 18. Powers and functions of Information Commissions.
+[front matter / table of contents] SECTIONS
+[front matter / table of contents] 19. Appeal.
+[front matter / table of contents] 20. Penalties.
+[front matter / table of contents] CHAPTER VI
+[front matter / table of contents] MISCELLANEOUS
+[front matter / table of contents] 21. Protection of action taken in good faith.
+[front matter / table of contents] 22. Act to have overriding effect.
+[front matter / table of contents] 23. Bar of jurisdiction of courts.
+[front matter / table of contents] 24. Act not to apply to certain organisations.
+[front matter / table of contents] 25. Monitoring and reporting.
+[front matter / table of contents] 26. Appropriate Government to prepare programmes.
+[front matter / table of contents] 27. Power to make rules by appropriate Government.
+[front matter / table of contents] 28. Power to make rules by competent authority.
+[front matter / table of contents] 29. Laying of rules.
+[front matter / table of contents] 30. Power to remove difficulties.
+[front matter / table of contents] 31. Repeal.
+[front matter / table of contents] THE FIRST SCHEDULE.
+[front matter / table of contents] THE SECOND SCHEDULE.
+[statement of objects and reasons] STATEMENT OF OBJECTS AND REASONS
+[statement of objects and reasons] In order to ensure greater and more effective access to information, the Government resolved
+[statement of objects and reasons] that the Freedom of Information Act, 2002 enacted by the Parliament needs to be made more
+[statement of objects and reasons] progressive, participatory and meaningful. The National Advisory Council deliberated on the
+[statement of objects and reasons] issue and suggested certain important changes to be incorporated in the existing Act to ensure
+[statement of objects and reasons] smoother and greater access to information. The Government examined the suggestions made by
+[statement of objects and reasons] the National Advisory Council and others and decided to make a number of changes in the law.
+[statement of objects and reasons] The important changes proposed to be incorporated, inter alia, include establishment of an
+[statement of objects and reasons] appellate machinery with investigating powers to review decisions of the Public Information
+[statement of objects and reasons] Officers; penal provisions for failure to provide information as per law; provisions to ensure
+[statement of objects and reasons] maximum disclosure and minimum exemptions, consistent with the constitutional provisions,
+[statement of objects and reasons] and effective mechanism for access to information and disclosure by authorities, etc. In view of
+[statement of objects and reasons] significant changes proposed in the existing Act, the Government also decided to repeal the
+[statement of objects and reasons] Freedom of Information Act, 2002. The proposed legislation will provide an effective framework
+[statement of objects and reasons] for effectuating the right of information recognized under Article 19 of the Constitution of India.
+[statement of objects and reasons] The Bill seeks to achieve the above objects.
+[statement of objects and reasons] SURESH PACHOURI.
+[statement of objects and reasons] NEW DELHI;
+[statement of objects and reasons] The 18th December, 2004
+
+Hyphen joins (line breaks repaired, hyphen kept): 24-10-2019)., sub-district, sub-section, sub-section,
+Group headings: 
