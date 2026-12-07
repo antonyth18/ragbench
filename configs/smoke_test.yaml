@@ -1,0 +1,15 @@
+# Quick end-to-end check on the tiny invented test corpus.
+name: smoke-bm25-fixed-200
+corpus: tests/fixtures/mini_corpus
+chunker:
+  type: fixed
+  size: 200       # characters
+  overlap: 40
+retriever:
+  type: bm25
+  k1: 1.5
+  b: 0.75
+relevance:
+  min_overlap: 0.5
+k_values: [1, 3, 5]
+seed: 0

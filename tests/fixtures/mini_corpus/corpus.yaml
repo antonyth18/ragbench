@@ -1,0 +1,5 @@
+name: mini_corpus
+description: >
+  Tiny invented corpus used by the automated tests and the smoke-test config.
+  The two "Acts" are fictional and written for testing; they are not real law.
+source: Written for ragbench's test suite.

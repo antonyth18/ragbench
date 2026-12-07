@@ -1,0 +1,15 @@
+# Baseline: BM25 over fixed 512-character chunks of the Indian bare Acts corpus.
+name: bm25-fixed-512
+corpus: corpora/indian_acts
+chunker:
+  type: fixed
+  size: 512       # characters
+  overlap: 64
+retriever:
+  type: bm25
+  k1: 1.5
+  b: 0.75
+relevance:
+  min_overlap: 0.5
+k_values: [1, 3, 5, 10]
+seed: 0
