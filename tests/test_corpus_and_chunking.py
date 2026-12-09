@@ -107,9 +107,9 @@ def test_config_defaults_and_k_values_sorted():
 
 def test_config_errors_are_readable():
     with pytest.raises(ConfigError, match="chunker: Value error, overlap"):
-        parse_config({"name": "n", "corpus": "c", "chunker": {"size": 100, "overlap": 100}})
+        parse_config({"name": "n", "corpus": "c", "chunker": {"type": "fixed", "size": 100, "overlap": 100}})
     with pytest.raises(ConfigError, match="overlab"):
-        parse_config({"name": "n", "corpus": "c", "chunker": {"overlab": 10}})
+        parse_config({"name": "n", "corpus": "c", "chunker": {"type": "fixed", "overlab": 10}})
 
 
 def test_config_hash_ignores_key_order():

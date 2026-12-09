@@ -16,6 +16,11 @@ the set of gold-span indices that result i is relevant to (empty if none).
 recall@k
     Fraction of the question's gold spans hit by at least one of the top k results.
 
+hit@k
+    1 if any of the question's gold spans is hit by the top k results, else 0.
+    Equal to recall@k for single-passage questions. For multi-passage questions
+    it asks "did the top k contain anything useful at all".
+
 reciprocal rank
     1 / rank of the first relevant result (rank starts at 1); 0 if none was
     retrieved. Averaged over questions this is MRR.
@@ -65,6 +70,10 @@ def recall_at_k(hits: Hits, n_gold: int, k: int) -> float:
     return len(found) / n_gold
 
 
+def hit_at_k(hits: Hits, k: int) -> float:
+    return 1.0 if any(hits[:k]) else 0.0
+
+
 def reciprocal_rank(hits: Hits) -> float:
     for rank, h in enumerate(hits, start=1):
         if h:
@@ -90,6 +99,7 @@ def question_metrics(hits: Hits, n_gold: int, k_values: Sequence[int]) -> dict[s
     m: dict[str, float] = {"mrr": reciprocal_rank(hits)}
     for k in k_values:
         m[f"recall@{k}"] = recall_at_k(hits, n_gold, k)
+        m[f"hit@{k}"] = hit_at_k(hits, k)
         m[f"ndcg@{k}"] = ndcg_at_k(hits, n_gold, k)
     return m
 

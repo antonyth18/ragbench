@@ -20,11 +20,12 @@ from pathlib import Path
 import numpy as np
 
 from . import __version__
+from .cache import DEFAULT_CACHE_DIR, Cache
 from .chunking import chunk_documents
 from .config import RunConfig
 from .corpus import Corpus, load_corpus
 from .metrics import judge, mean_by_group, mean_metrics, percentile, question_metrics
-from .retrievers import build_retriever
+from .retrievers import build_pipeline
 from .store import DEFAULT_RUNS_DIR, load_run, new_run_id, write_run
 
 log = logging.getLogger(__name__)
@@ -41,17 +42,26 @@ class Evaluation:
     per_question: list[dict]
 
 
-def evaluate(cfg: RunConfig, corpus: Corpus) -> Evaluation:
-    """Run the pipeline in memory and return metrics and per-question results."""
-    # BM25 has no randomness, but later components (rerankers, sampling) may.
+def evaluate(cfg: RunConfig, corpus: Corpus, cache: Cache | None = None) -> Evaluation:
+    """Run the pipeline in memory and return metrics and per-question results.
+
+    build_seconds covers chunking and building the pipeline (including model
+    loading and cache reads). The pipeline is warmed up before any query is timed.
+    """
+    cache = cache or Cache(enabled=False)
     random.seed(cfg.seed)
     np.random.seed(cfg.seed)
+    if cfg.uses_models:
+        from .models import seed_models
+
+        seed_models(cfg.seed)
 
     t0 = time.perf_counter()
     chunks = chunk_documents(corpus.documents, cfg.chunker)
-    retriever = build_retriever(cfg.retriever, chunks)
+    retriever = build_pipeline(cfg, chunks, cache)
     build_seconds = time.perf_counter() - t0
     log.info("Indexed %d chunks from %d documents in %.2fs", len(chunks), len(corpus.documents), build_seconds)
+    retriever.warmup()
 
     rows, groups, per_question, latencies = [], [], [], []
     for q in corpus.questions:
@@ -86,6 +96,7 @@ def evaluate(cfg: RunConfig, corpus: Corpus) -> Evaluation:
                         "doc_id": c.doc_id,
                         "start": c.start,
                         "end": c.end,
+                        "label": c.label,
                         "score": round(score, 6),
                         "gold_hits": sorted(h),
                         "text": c.text,
@@ -111,7 +122,12 @@ def evaluate(cfg: RunConfig, corpus: Corpus) -> Evaluation:
     return Evaluation(metrics=metrics, per_question=per_question)
 
 
-def run_experiment(cfg: RunConfig, runs_dir: Path = DEFAULT_RUNS_DIR) -> Path:
+def run_experiment(
+    cfg: RunConfig,
+    runs_dir: Path = DEFAULT_RUNS_DIR,
+    cache_dir: Path = DEFAULT_CACHE_DIR,
+    use_cache: bool = True,
+) -> Path:
     """Evaluate a config and store the run. Returns the run folder."""
     corpus = load_corpus(cfg.corpus)
     log.info(
@@ -119,7 +135,8 @@ def run_experiment(cfg: RunConfig, runs_dir: Path = DEFAULT_RUNS_DIR) -> Path:
         corpus.name, len(corpus.documents), len(corpus.questions), corpus.data_hash,
     )
     started = datetime.now(timezone.utc)
-    result = evaluate(cfg, corpus)
+    cache = Cache(cache_dir, enabled=use_cache)
+    result = evaluate(cfg, corpus, cache)
     run_id = new_run_id(cfg, runs_dir)
     meta = {
         "run_id": run_id,
@@ -129,6 +146,7 @@ def run_experiment(cfg: RunConfig, runs_dir: Path = DEFAULT_RUNS_DIR) -> Path:
         "corpus_path": cfg.corpus,
         "data_hash": corpus.data_hash,
         "started_at": started.isoformat(timespec="seconds"),
+        "cache": dict(cache.events),
         "environment": environment(),
     }
     path = write_run(runs_dir, run_id, cfg, meta, result.metrics, result.per_question)
@@ -143,8 +161,17 @@ class VerifyReport:
     differences: list[str]
 
 
-def verify_run(run_id: str, runs_dir: Path = DEFAULT_RUNS_DIR) -> VerifyReport:
-    """Re-run a stored config on the current corpus data and compare with the stored results."""
+def verify_run(
+    run_id: str,
+    runs_dir: Path = DEFAULT_RUNS_DIR,
+    cache_dir: Path = DEFAULT_CACHE_DIR,
+    use_cache: bool = False,
+) -> VerifyReport:
+    """Re-run a stored config on the current corpus data and compare with the stored results.
+
+    By default everything is rebuilt without the cache, so the check covers the
+    whole pipeline (a stale cache entry cannot hide a difference).
+    """
     stored = load_run(run_id, runs_dir)
     cfg: RunConfig = stored["config"]
     corpus = load_corpus(cfg.corpus)
@@ -154,7 +181,7 @@ def verify_run(run_id: str, runs_dir: Path = DEFAULT_RUNS_DIR) -> VerifyReport:
             f"corpus data changed since the run (hash {stored['meta']['data_hash']} -> {corpus.data_hash}); "
             "results are not expected to match"
         )
-    fresh = evaluate(cfg, corpus)
+    fresh = evaluate(cfg, corpus, Cache(cache_dir, enabled=use_cache))
     for key in DETERMINISTIC_KEYS:
         if fresh.metrics[key] != stored["metrics"][key]:
             diffs.append(f"metrics.{key} differs: stored {stored['metrics'][key]} vs now {fresh.metrics[key]}")
@@ -182,5 +209,8 @@ def environment() -> dict:
         "ragbench": __version__,
         "python": sys.version.split()[0],
         "platform": platform.platform(),
-        "packages": {p: version(p) for p in ("numpy", "rank-bm25", "pydantic", "PyYAML")},
+        "packages": {
+            p: version(p)
+            for p in ("numpy", "rank-bm25", "pydantic", "PyYAML", "sentence-transformers", "transformers", "torch")
+        },
     }

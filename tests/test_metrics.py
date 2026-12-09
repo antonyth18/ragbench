@@ -27,6 +27,8 @@ import pytest
 from ragbench.chunking import Chunk
 from ragbench.corpus import GoldSpan
 from ragbench.metrics import (
+    hit_at_k,
+    question_metrics,
     is_relevant,
     judge,
     mean_by_group,
@@ -114,3 +116,15 @@ def test_mean_by_group():
 def test_percentile_matches_numpy(p):
     values = [3.0, 1.0, 4.0, 1.5, 9.0, 2.6]
     assert percentile(values, p) == pytest.approx(float(np.percentile(values, p)))
+
+
+def test_hit_at_k_hand_computed():
+    assert hit_at_k(HITS, 1) == 0.0
+    assert hit_at_k(HITS, 2) == 1.0
+    assert hit_at_k(HITS, 10) == 1.0
+    assert hit_at_k([], 3) == 0.0
+
+
+def test_question_metrics_include_hit_at_k():
+    m = question_metrics(HITS, 2, [1, 2])
+    assert m["hit@1"] == 0.0 and m["hit@2"] == 1.0 and m["recall@2"] == 0.5

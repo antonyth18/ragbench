@@ -1,0 +1,16 @@
+# BM25 over sections of the Acts; sections longer than 1000 characters are split
+# at sentence boundaries and every part is indexed with its section heading.
+name: bm25-section-1000
+corpus: corpora/indian_acts
+chunker:
+  type: section
+  max_size: 1000           # characters
+  include_heading: true
+retriever:
+  type: bm25
+  k1: 1.5
+  b: 0.75
+relevance:
+  min_overlap: 0.5
+k_values: [1, 3, 5, 10]
+seed: 0

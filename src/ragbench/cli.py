@@ -4,6 +4,8 @@
     ragbench run CONFIG.yaml       run one configuration and store the results
     ragbench runs                  list stored runs
     ragbench verify RUN_ID         re-run a stored run and check the metrics are identical
+    ragbench cache [--clear]       show (or delete) cached BM25 indexes and embeddings
+    ragbench ui [--port 8501]      start the web dashboard
 """
 
 from __future__ import annotations
@@ -15,8 +17,10 @@ from collections import Counter
 from pathlib import Path
 
 from . import __version__
+from .cache import DEFAULT_CACHE_DIR, cache_summary, clear_cache
 from .config import ConfigError, load_config
 from .corpus import CorpusError, load_corpus
+from .models import ModelError
 from .runner import run_experiment, verify_run
 from .store import DEFAULT_RUNS_DIR, RunNotFound, list_runs, load_run
 
@@ -28,6 +32,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--version", action="version", version=f"ragbench {__version__}")
     parser.add_argument("-v", "--verbose", action="store_true", help="show debug logging")
     parser.add_argument("--runs-dir", type=Path, default=DEFAULT_RUNS_DIR, help="where runs are stored (default: runs)")
+    parser.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE_DIR, help="where index pieces are cached (default: cache)")
     sub = parser.add_subparsers(dest="command", required=True)
 
     p = sub.add_parser("validate", help="check a corpus folder and its gold questions")
@@ -36,6 +41,7 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("run", help="run one configuration and store the results")
     p.add_argument("config", type=Path)
+    p.add_argument("--no-cache", action="store_true", help="build everything from scratch and store nothing")
     p.set_defaults(func=_cmd_run)
 
     p = sub.add_parser("runs", help="list stored runs")
@@ -43,7 +49,16 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("verify", help="re-run a stored run and check the metrics are identical")
     p.add_argument("run_id")
+    p.add_argument("--use-cache", action="store_true", help="reuse cached index pieces (default: rebuild everything)")
     p.set_defaults(func=_cmd_verify)
+
+    p = sub.add_parser("cache", help="show cached BM25 indexes and embeddings")
+    p.add_argument("--clear", action="store_true", help="delete every cache entry")
+    p.set_defaults(func=_cmd_cache)
+
+    p = sub.add_parser("ui", help="start the web dashboard (Streamlit)")
+    p.add_argument("--port", type=int, default=8501)
+    p.set_defaults(func=_cmd_ui)
 
     args = parser.parse_args(argv)
     logging.basicConfig(
@@ -53,7 +68,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     try:
         return args.func(args)
-    except (ConfigError, CorpusError, RunNotFound) as exc:
+    except (ConfigError, CorpusError, RunNotFound, ModelError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 2
 
@@ -73,7 +88,7 @@ def _cmd_validate(args: argparse.Namespace) -> int:
 
 def _cmd_run(args: argparse.Namespace) -> int:
     cfg = load_config(args.config)
-    path = run_experiment(cfg, args.runs_dir)
+    path = run_experiment(cfg, args.runs_dir, args.cache_dir, use_cache=not args.no_cache)
     run = load_run(path.name, args.runs_dir)
     _print_metrics(run["meta"]["run_id"], cfg.name, run["metrics"])
     return 0
@@ -93,7 +108,7 @@ def _cmd_runs(args: argparse.Namespace) -> int:
 
 
 def _cmd_verify(args: argparse.Namespace) -> int:
-    report = verify_run(args.run_id, args.runs_dir)
+    report = verify_run(args.run_id, args.runs_dir, args.cache_dir, use_cache=args.use_cache)
     if report.identical:
         print(f"Run {report.run_id} reproduced: metrics and rankings are identical.")
         return 0
@@ -103,6 +118,42 @@ def _cmd_verify(args: argparse.Namespace) -> int:
     return 1
 
 
+def _cmd_cache(args: argparse.Namespace) -> int:
+    if args.clear:
+        n = clear_cache(args.cache_dir)
+        print(f"Removed {n} cache entries from {args.cache_dir}.")
+        return 0
+    summary = cache_summary(args.cache_dir)
+    if not summary:
+        print(f"Cache {args.cache_dir} is empty.")
+        return 0
+    print(f"{'KIND':<14} {'ENTRIES':>8} {'SIZE':>12}")
+    for kind, s in summary.items():
+        print(f"{kind:<14} {s['entries']:>8} {s['bytes'] / 1024 / 1024:>9.1f} MiB")
+    return 0
+
+
+def _cmd_ui(args: argparse.Namespace) -> int:
+    import subprocess
+
+    app = Path(__file__).parent / "ui" / "app.py"
+    cmd = [
+        sys.executable, "-m", "streamlit", "run", str(app),
+        "--server.port", str(args.port),
+        "--server.headless", "true",  # no first-run email prompt; the URL is logged below
+        "--browser.gatherUsageStats", "false",
+        "--",
+        "--root", str(Path.cwd()),
+        "--runs-dir", str(args.runs_dir.resolve()),
+        "--cache-dir", str(args.cache_dir.resolve()),
+    ]
+    log.info("Starting the dashboard on http://localhost:%d (Ctrl+C to stop)", args.port)
+    try:
+        return subprocess.call(cmd)
+    except KeyboardInterrupt:
+        return 0
+
+
 def _print_metrics(run_id: str, name: str, metrics: dict) -> None:
     o = metrics["overall"]
     print(f"\nRun {run_id}  ({name})")
@@ -110,7 +161,7 @@ def _print_metrics(run_id: str, name: str, metrics: dict) -> None:
     print(f"  MRR:         {o['mrr']:.3f}")
     for key in sorted((k for k in o if k.startswith("recall@")), key=lambda k: int(k.split("@")[1])):
         k = key.split("@")[1]
-        print(f"  recall@{k:<4} {o[key]:.3f}    nDCG@{k:<4} {o[f'ndcg@{k}']:.3f}")
+        print(f"  recall@{k:<4} {o[key]:.3f}    hit@{k:<4} {o[f'hit@{k}']:.3f}    nDCG@{k:<4} {o[f'ndcg@{k}']:.3f}")
     lat = metrics["latency_ms"]
     print(f"  latency:     mean {lat['mean']:.2f} ms, p95 {lat['p95']:.2f} ms")
     idx = metrics["index"]

@@ -51,6 +51,9 @@ Defined in `src/ragbench/metrics.py` and tested against hand-computed values in
 `tests/test_metrics.py`.
 
 - **recall@k**: fraction of a question's gold spans hit by at least one of the top k results.
+- **hit@k**: 1 if any gold span is hit in the top k, else 0. Same as recall@k for
+  single-passage questions; for multi-section questions it shows whether the top k
+  held anything useful at all.
 - **MRR**: mean over questions of 1 / rank of the first relevant result (0 if none in the top max(k)).
 - **nDCG@k**: binary gains; a result earns gain only for a gold span not already hit
   higher up, so returning overlapping chunks of the same passage is not rewarded twice.
@@ -69,13 +72,124 @@ one setup beats another (for example on paraphrased questions).
   defaults filled in). Key order in the YAML does not matter.
 - **Data hash** = SHA-256 of `corpus.yaml`, `questions.jsonl` and every document.
   Stored with the run so a changed corpus is detected.
-- **Determinism**: chunks are produced in `doc_id` order, BM25 ties are broken by
-  chunk position, and seeds are set for Python and NumPy (unused by BM25, there
-  for later components).
+- **Determinism**: chunks are produced in `doc_id` order, score ties (BM25, dense,
+  fusion, reranker) are broken by chunk position, and seeds are set for Python and
+  NumPy, and for torch when the config uses a model (`uses_models`). Models run in
+  inference mode, so the seed is a safeguard rather than a requirement.
 - **`ragbench verify RUN_ID`** re-runs a stored config and compares every metric
   except latency, plus the ranking of every question. Latency measures the
   machine, not the pipeline, so it is excluded.
 - Each run also records Python, platform and library versions.
+
+## Decision 5: pipelines
+
+A pipeline is a chunker, a first-stage retriever and an optional reranker. In the
+config, `chunker` and `retriever` are discriminated unions on `type`, so each type
+has its own settings and a setting of another type is an error.
+
+| Chunker | Unit | Splits at | Settings |
+|---|---|---|---|
+| `fixed` | characters | every `size - overlap` characters, mid-word | `size`, `overlap` |
+| `sentence` | sentences | sentence boundaries, packed greedily | `max_size`, `overlap_sentences` |
+| `section` | sections of an Act | section headings; long sections at sentences | `max_size`, `include_heading` |
+
+Every chunk keeps a span `[start, end)` that points at real document text; `text`
+is what gets indexed. Relevance is judged on the span only.
+
+**Sentence splitter.** A boundary is any line break, or `.` `?` `!` followed by
+spaces, an optional opening quote or bracket, and a capital letter or digit. The
+stop does not end a sentence when the word before it is a legal abbreviation
+(`s.`, `ss.`, `sec.`, `No.`, `cl.`, `art.`, `sub-s.`, `i.e.`, `e.g.`, `viz.`,
+`Rs.`, `Govt.`, `ibid.`, `Sch.`, `illus.` and a few others), a section number
+(`7.`, `66A.`) or a single letter (initials). Packing groups consecutive sentences
+up to `max_size` characters; a sentence longer than that is first cut into the
+fewest equal parts that fit. With `overlap_sentences` n, the next chunk starts with
+the previous chunk's last n sentences but always advances by at least one.
+
+**Section detection.** A section starts at an unindented line like `7. Title`,
+`66A. Title`, `3.Title` or `76-123. [Repealed.]`. Indented lines are footnotes and
+stay with the section above them. Unindented, heading-free text just before a
+heading (Act title, chapter title, a Contract Act group heading such as "Void
+agreements") joins that section when it is under 300 characters; any other text
+outside a section, such as a long preamble, becomes a chunk with an empty label.
+Every non-space character of every document ends up in some chunk.
+
+**`include_heading`** prepends `heading + "\n"` to the indexed text of each part
+of a split section that does not already contain the heading. The span is left
+unchanged, so the heading helps retrieval without changing what counts as a hit.
+
+**Dense search is exact**: one matrix-vector product over L2-normalised chunk
+embeddings. A few thousand chunks take well under a millisecond, so an
+approximate index (FAISS) would save nothing measurable and would add its own
+recall loss to the numbers being studied.
+
+**Fusion.** `rrf` sums `1 / (rrf_k + rank)` over BM25 and dense; it uses only
+ranks, so the two score scales never need to agree, and is the default.
+`weighted` uses `dense_weight * minmax(dense) + (1 - dense_weight) * minmax(bm25)`;
+it keeps the size of score gaps, but a single outlier score compresses all others.
+Ties are broken by lower chunk index everywhere.
+
+**Reranker.** A cross-encoder re-scores the first stage's top `candidates`
+(at least `max(k_values)`); equal scores keep the first-stage order. It can only
+reorder what the first stage found, so its ceiling is the first stage's
+recall@candidates.
+
+**Token limits.** Embedding models read a limited number of tokens and silently
+ignore the rest: all-MiniLM-L6-v2 reads 256, about 1000 characters of English
+legal text at roughly 4 characters per token. That is why the dense and hybrid
+configs use section chunks of at most 1000 characters. The dense retriever logs a
+warning with the estimated number of chunks over the model's limit.
+
+## Decision 6: caching
+
+BM25 indexes and chunk embeddings are cached on disk (`cache/<kind>/<key>`), since
+embedding a corpus on a CPU takes minutes and is deterministic.
+
+- **Key** = first 24 hex digits of the SHA-256 of the key parts as sorted JSON.
+  BM25: chunk fingerprint, `k1`, `b`, tokenizer version, rank-bm25 version.
+  Embeddings: chunk fingerprint, model, `doc_prefix`, `batch_size`, `device`,
+  sentence-transformers version. The chunk fingerprint is a SHA-256 over every
+  chunk's id, span and indexed text, so any chunker change gives a new key.
+  A `.json` file next to each entry records its key parts and creation time.
+- **Atomic writes**: a temporary file in the same folder, then `os.replace`, so an
+  interrupted run never leaves a half-written entry. An entry that cannot be read
+  is logged and rebuilt.
+- **No query-embedding cache**: encoding the question is part of search latency,
+  so it is measured on every run.
+- **Recorded**: `meta.json` stores `hit`, `miss` or `disabled` per kind.
+- **`verify` ignores the cache** by default and rebuilds everything, so a stale or
+  corrupted entry cannot make a run look reproducible (`--use-cache` to reuse).
+
+## Decision 7: the dashboard
+
+The dashboard (`ragbench ui`) is a Streamlit multipage app. It only arranges
+data; every number it shows comes from `analysis.py`.
+
+- **Why the analysis lives outside the UI.** `analysis.py` turns run folders
+  into pandas tables, paired comparisons and export files with no Streamlit code,
+  so it is unit-tested with hand-built runs (`tests/test_analysis.py`) and can be
+  used from a notebook or a script for the written study. The UI tests
+  (`tests/test_ui.py`, Streamlit's AppTest) then only check that pages render and
+  react to input.
+- **Paired comparison.** Two runs are compared question by question on the same
+  corpus data (equal data hash; otherwise the comparison is refused). The 95%
+  interval is a percentile bootstrap over questions (10,000 resamples,
+  `numpy.default_rng(seed)`, so it is reproducible). The verdict is "B is better"
+  or "A is better" only when the interval excludes 0.
+- **Loading.** `scan_runs` reads every run folder and turns a missing or invalid
+  file into an error naming the run and file instead of an exception, so one broken
+  folder never hides the others. Pages cache the scan with `st.cache_data`, keyed
+  on the modification times of the run files, so new runs appear on the next page
+  load without a restart.
+- **Structure.** `ui/app.py` declares the pages with `st.navigation`;
+  `ui/pages/*.py` are the pages; `ui/common.py` holds settings, cached loading,
+  labels and gold-span highlighting (from stored spans, never recomputed);
+  `ui/forms.py` builds the config form from the pydantic models, so a new
+  setting appears in the form without UI changes. Charts use Altair; no custom
+  JavaScript.
+- **Running from the UI** calls the same `run_experiment` as the CLI, with a
+  logging handler that streams log lines into `st.status`. Errors are shown in
+  plain words; tracebacks go to the terminal log only.
 
 ## Run folder
 
@@ -97,15 +211,19 @@ retrieved versus gold passages without re-running anything.
 src/ragbench/
   config.py       config schema (pydantic) and loading with readable errors
   corpus.py       corpus folder loading and validation, quote resolution, data hash
-  chunking.py     chunkers; every chunk keeps its character offsets
-  retrievers/     retriever interface and BM25
+  chunking.py     fixed, sentence and section chunkers; every chunk keeps its character offsets
+  cache.py        on-disk cache for BM25 indexes and chunk embeddings
+  models.py       lazy sentence-transformers wrappers (embedder, cross-encoder)
+  retrievers/     base interface, bm25, dense, hybrid (fusion), rerank (reranker, pipeline)
   metrics.py      relevance rule and metrics (pure functions)
   runner.py       evaluate a config, store a run, verify a run
   store.py        run folder read/write
+  analysis.py     run tables, paired bootstrap comparison, exports (no UI code)
   cli.py          command-line interface
+  ui/             Streamlit dashboard: app.py, pages/, common.py, forms.py
 ```
 
 ## Not built yet
 
-Sentence and section-aware chunkers, embedding and hybrid retrievers, reranker,
-caching of chunks and embeddings, the web dashboard and export.
+Nothing from the original plan. Possible next steps: more corpora, query-side
+features (query rewriting), and approximate search for much larger corpora.

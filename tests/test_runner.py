@@ -25,7 +25,7 @@ def make_config(corpus: Path, **overrides):
 
 def test_run_stores_every_file(tmp_path):
     cfg = make_config(FIXTURE)
-    path = run_experiment(cfg, tmp_path / "runs")
+    path = run_experiment(cfg, tmp_path / "runs", tmp_path / "cache")
     assert sorted(p.name for p in path.iterdir()) == [
         "config.json", "meta.json", "metrics.json", "per_question.jsonl",
     ]
@@ -40,8 +40,8 @@ def test_run_stores_every_file(tmp_path):
 
 def test_same_config_twice_gives_identical_metrics(tmp_path):
     cfg = make_config(FIXTURE)
-    a = load_run(run_experiment(cfg, tmp_path / "runs").name, tmp_path / "runs")
-    b = load_run(run_experiment(cfg, tmp_path / "runs").name, tmp_path / "runs")
+    a = load_run(run_experiment(cfg, tmp_path / "runs", tmp_path / "cache").name, tmp_path / "runs")
+    b = load_run(run_experiment(cfg, tmp_path / "runs", tmp_path / "cache").name, tmp_path / "runs")
     assert a["meta"]["run_id"] != b["meta"]["run_id"]
     for key in DETERMINISTIC_KEYS:
         assert a["metrics"][key] == b["metrics"][key]
@@ -52,8 +52,8 @@ def test_verify_detects_changed_data(tmp_path):
     corpus = tmp_path / "corpus"
     shutil.copytree(FIXTURE, corpus)
     runs = tmp_path / "runs"
-    run_id = run_experiment(make_config(corpus), runs).name
-    assert verify_run(run_id, runs).identical
+    run_id = run_experiment(make_config(corpus), runs, tmp_path / "cache").name
+    assert verify_run(run_id, runs, tmp_path / "cache").identical
 
     lines = (corpus / "questions.jsonl").read_text().splitlines()
     q = json.loads(lines[0])
@@ -61,16 +61,16 @@ def test_verify_detects_changed_data(tmp_path):
     lines[0] = json.dumps(q)
     (corpus / "questions.jsonl").write_text("\n".join(lines) + "\n")
 
-    report = verify_run(run_id, runs)
+    report = verify_run(run_id, runs, tmp_path / "cache")
     assert not report.identical
     assert any("corpus data changed" in d for d in report.differences)
 
 
 def test_cli_run_and_list(tmp_path, capsys):
     cfg_path = tmp_path / "cfg.yaml"
-    cfg_path.write_text(f"name: cli-test\ncorpus: {FIXTURE}\nchunker: {{size: 300, overlap: 30}}\n")
+    cfg_path.write_text(f"name: cli-test\ncorpus: {FIXTURE}\nchunker: {{type: fixed, size: 300, overlap: 30}}\n")
     runs = tmp_path / "runs"
-    assert main(["--runs-dir", str(runs), "run", str(cfg_path)]) == 0
+    assert main(["--runs-dir", str(runs), "--cache-dir", str(tmp_path / "cache"), "run", str(cfg_path)]) == 0
     assert "MRR:" in capsys.readouterr().out
     assert len(list_runs(runs)) == 1
     assert main(["--runs-dir", str(runs), "runs"]) == 0
@@ -79,7 +79,7 @@ def test_cli_run_and_list(tmp_path, capsys):
 
 def test_cli_reports_bad_config_without_traceback(tmp_path, capsys):
     cfg_path = tmp_path / "bad.yaml"
-    cfg_path.write_text("name: x\ncorpus: nowhere\nchunker: {size: 10, overlap: 20}\n")
+    cfg_path.write_text("name: x\ncorpus: nowhere\nchunker: {type: fixed, size: 10, overlap: 20}\n")
     assert main(["run", str(cfg_path)]) == 2
     err = capsys.readouterr().err
     assert err.startswith("Error:") and "overlap" in err
