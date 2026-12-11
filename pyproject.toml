@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ragbench"
-version = "0.3.0"
+version = "1.0.0"
 description = "Benchmark workbench for document RAG retrieval: chunking, retrievers and metrics."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -19,7 +19,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=7.4"]
+dev = ["pytest>=7.4", "build>=1.0", "matplotlib>=3.7"]
 
 [project.scripts]
 ragbench = "ragbench.cli:main"
@@ -29,6 +29,12 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 "ragbench.ui" = ["pages/*.py"]
+ragbench = [
+    "data/indian_acts/corpus.yaml",
+    "data/indian_acts/questions.jsonl",
+    "data/indian_acts/docs/*.txt",
+    "data/configs/*.yaml",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

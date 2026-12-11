@@ -1,0 +1,19 @@
+# Chunking (BM25 fixed): do chunks that follow the Act's sections beat fixed windows?
+name: s04-section1000-bm25
+corpus: corpora/indian_acts
+chunker:
+  type: section
+  max_size: 1000
+  include_heading: true
+retriever:
+  type: bm25
+  k1: 1.5
+  b: 0.75
+relevance:
+  min_overlap: 0.5
+k_values:
+- 1
+- 3
+- 5
+- 10
+seed: 0

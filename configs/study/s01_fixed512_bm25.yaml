@@ -1,0 +1,19 @@
+# Chunking (BM25 fixed): baseline, fixed 512-character windows with 64 overlap.
+name: s01-fixed512-bm25
+corpus: corpora/indian_acts
+chunker:
+  type: fixed
+  size: 512
+  overlap: 64
+retriever:
+  type: bm25
+  k1: 1.5
+  b: 0.75
+relevance:
+  min_overlap: 0.5
+k_values:
+- 1
+- 3
+- 5
+- 10
+seed: 0

@@ -11,51 +11,83 @@ the answers.
 > See [DESIGN.md](DESIGN.md) for the data model and the design decisions, and
 > [CHANGELOG.md](CHANGELOG.md) for what changed.
 
-## Install (development)
+## Try it in 15 minutes
 
-Requires Python 3.10 or newer.
+Requires Python 3.10 or newer and an internet connection (for the packages and,
+on first use, a 90 MB embedding model).
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -e ".[dev]"
+python -m venv ragbench-env
+source ragbench-env/bin/activate     # Windows: ragbench-env\Scripts\activate
+pip install ragbench-0.3.0-py3-none-any.whl     # or, from a clone: pip install .
+ragbench demo
 ```
 
-**Linux without a GPU:** install the CPU build of PyTorch *before* the line above.
-Otherwise pip pulls the CUDA build, which is several gigabytes:
+`ragbench demo` creates `./ragbench-workspace` with the bundled sample corpus
+(four Indian Acts, 48 questions with gold passages) and the configs, runs a BM25
+config and a dense (all-MiniLM-L6-v2) config on it, and starts the dashboard at
+http://localhost:8501. Stop it with Ctrl+C; later, `cd ragbench-workspace` and
+run `ragbench ui` again. `ragbench demo --no-ui` stops after the two runs.
+
+On a laptop the install takes a few minutes (most of it is PyTorch) and the
+demo about two minutes the first time.
+
+**Linux without a GPU:** install the CPU build of PyTorch first, otherwise pip
+pulls the CUDA build, which is several gigabytes:
 
 ```bash
 pip install torch --index-url https://download.pytorch.org/whl/cpu
 ```
 
-Dense, hybrid and reranker configs download their models from Hugging Face the
-first time they run (about 90 MB for all-MiniLM-L6-v2). BM25-only runs never
-import torch.
+To set up a workspace without running anything: `ragbench init [FOLDER]`. It
+never overwrites files you changed unless you pass `--force`.
 
-## Quick check
+## Install for development
+
+```bash
+git clone <repository> && cd ragbench
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+pytest                               # uses fake models; downloads nothing
+python -m build                      # builds dist/ragbench-*.whl
+```
+
+The sample corpus and configs are bundled in the package (`src/ragbench/data/`)
+as copies of `corpora/indian_acts` and `configs/`, which are the source of truth.
+After changing those, run `python scripts/sync_package_data.py`; a test fails
+until the copies match.
+
+Dense, hybrid and reranker configs download their models from Hugging Face the
+first time they run. BM25-only runs never import torch.
+
+## Quick check (development)
 
 ```bash
 ragbench validate tests/fixtures/mini_corpus
 ragbench run configs/smoke_test.yaml
 ragbench runs
 ragbench verify <run_id from the previous command>
-pytest
 ```
 
-`tests/fixtures/mini_corpus` is a tiny invented corpus for testing only. The test
-suite uses fake models, so it downloads nothing.
+`tests/fixtures/mini_corpus` is a tiny invented corpus for testing only.
 
 ## Commands
 
 ```
 ragbench validate CORPUS_DIR      check a corpus folder and its gold questions
-ragbench run CONFIG.yaml          run one configuration and store the results
+ragbench run CONFIG.yaml...       run one or more configs one after another; a failing
+                                  config is reported, the rest still run (exit code 2 if any failed)
          [--no-cache]             build everything from scratch and store nothing in the cache
 ragbench runs                     list stored runs
 ragbench verify RUN_ID            re-run a stored run (without the cache) and compare
          [--use-cache]            reuse cached index pieces instead
 ragbench cache [--clear]          show (or delete) cached BM25 indexes and embeddings
 ragbench ui [--port 8501]         start the web dashboard
+ragbench verify-all [RUN_ID...]   re-run runs without the cache, write study/reproducibility.md
+         [--study-dir DIR]        default runs: those of the configs in configs/study (else all)
+ragbench init [FOLDER]            create a workspace (default ./ragbench-workspace)
+         [--force]                replace files that differ from the bundled ones
+ragbench demo [FOLDER] [--no-ui]  init, run a BM25 and a dense config, start the dashboard
 
 global options: --runs-dir DIR (default runs)  --cache-dir DIR (default cache)  -v
 ```

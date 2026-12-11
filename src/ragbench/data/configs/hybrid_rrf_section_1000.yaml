@@ -1,0 +1,22 @@
+# Hybrid: BM25 + all-MiniLM-L6-v2 over section chunks, fused with reciprocal rank fusion.
+name: hybrid-rrf-section-1000
+corpus: corpora/indian_acts
+chunker:
+  type: section
+  max_size: 1000
+  include_heading: true
+retriever:
+  type: hybrid
+  bm25:
+    k1: 1.5
+    b: 0.75
+  dense:
+    model: sentence-transformers/all-MiniLM-L6-v2
+    batch_size: 32
+    device: cpu
+  fusion: rrf
+  rrf_k: 60
+relevance:
+  min_overlap: 0.5
+k_values: [1, 3, 5, 10]
+seed: 0

@@ -1,11 +1,14 @@
 """Command-line interface.
 
     ragbench validate CORPUS_DIR   check a corpus folder and its gold questions
-    ragbench run CONFIG.yaml       run one configuration and store the results
+    ragbench run CONFIG.yaml...    run one or more configurations and store the results
     ragbench runs                  list stored runs
     ragbench verify RUN_ID         re-run a stored run and check the metrics are identical
     ragbench cache [--clear]       show (or delete) cached BM25 indexes and embeddings
     ragbench ui [--port 8501]      start the web dashboard
+    ragbench verify-all [RUN_ID...] re-run many runs without the cache and write a report
+    ragbench init [FOLDER]         create a workspace with the sample corpus and configs
+    ragbench demo [FOLDER]         init, run a BM25 and a dense config, start the dashboard
 """
 
 from __future__ import annotations
@@ -23,8 +26,14 @@ from .corpus import CorpusError, load_corpus
 from .models import ModelError
 from .runner import run_experiment, verify_run
 from .store import DEFAULT_RUNS_DIR, RunNotFound, list_runs, load_run
+from .workspace import DEFAULT_WORKSPACE, WorkspaceError, init_workspace, is_workspace, working_directory
 
 log = logging.getLogger("ragbench")
+
+
+def _own_info_only(record: logging.LogRecord) -> bool:
+    """Keep ragbench's INFO lines and every library's warnings; drop library INFO chatter."""
+    return record.levelno >= logging.WARNING or record.name == "ragbench" or record.name.startswith("ragbench.")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -39,8 +48,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("corpus", type=Path)
     p.set_defaults(func=_cmd_validate)
 
-    p = sub.add_parser("run", help="run one configuration and store the results")
-    p.add_argument("config", type=Path)
+    p = sub.add_parser("run", help="run one or more configurations and store the results")
+    p.add_argument("config", type=Path, nargs="+", help="config files, run one after another")
     p.add_argument("--no-cache", action="store_true", help="build everything from scratch and store nothing")
     p.set_defaults(func=_cmd_run)
 
@@ -60,15 +69,37 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--port", type=int, default=8501)
     p.set_defaults(func=_cmd_ui)
 
+    p = sub.add_parser("verify-all", help="re-run many runs without the cache and write a reproducibility report")
+    p.add_argument("run_ids", nargs="*", help="default: every run of a config in --study-dir, or all runs if none")
+    p.add_argument("--study-dir", type=Path, default=Path("configs/study"))
+    p.add_argument("--report", type=Path, default=Path("study/reproducibility.md"))
+    p.set_defaults(func=_cmd_verify_all)
+
+    p = sub.add_parser("init", help="create a workspace with the sample corpus and configs")
+    p.add_argument("folder", type=Path, nargs="?", default=DEFAULT_WORKSPACE)
+    p.add_argument("--force", action="store_true", help="replace existing files that differ from the bundled ones")
+    p.set_defaults(func=_cmd_init)
+
+    p = sub.add_parser("demo", help="create a workspace, run a BM25 and a dense config, start the dashboard")
+    p.add_argument("folder", type=Path, nargs="?", default=DEFAULT_WORKSPACE)
+    p.add_argument("--no-ui", action="store_true", help="do not start the dashboard")
+    p.add_argument("--port", type=int, default=8501)
+    p.set_defaults(func=_cmd_demo)
+
     args = parser.parse_args(argv)
     logging.basicConfig(
         level=logging.DEBUG if args.verbose else logging.INFO,
         format="%(asctime)s %(levelname)-7s %(message)s",
         datefmt="%H:%M:%S",
     )
+    if not args.verbose:
+        # Libraries such as the Hugging Face HTTP client log every request at INFO.
+        # Without -v, show INFO only from ragbench itself and warnings from everyone.
+        for handler in logging.getLogger().handlers:
+            handler.addFilter(_own_info_only)
     try:
         return args.func(args)
-    except (ConfigError, CorpusError, RunNotFound, ModelError) as exc:
+    except (ConfigError, CorpusError, RunNotFound, ModelError, WorkspaceError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 2
 
@@ -87,11 +118,42 @@ def _cmd_validate(args: argparse.Namespace) -> int:
 
 
 def _cmd_run(args: argparse.Namespace) -> int:
-    cfg = load_config(args.config)
-    path = run_experiment(cfg, args.runs_dir, args.cache_dir, use_cache=not args.no_cache)
-    run = load_run(path.name, args.runs_dir)
-    _print_metrics(run["meta"]["run_id"], cfg.name, run["metrics"])
-    return 0
+    failed = run_configs(args.config, args.runs_dir, args.cache_dir, use_cache=not args.no_cache)
+    return 2 if failed else 0
+
+
+def run_configs(paths: list[Path], runs_dir: Path, cache_dir: Path, use_cache: bool = True) -> list[Path]:
+    """Run configs one after another. A failing config is reported and the rest still run.
+
+    Returns the configs that failed.
+    """
+    failed: list[Path] = []
+
+    def prefix(path: Path) -> str:
+        return "Error: " if len(paths) == 1 else f"Error in {path}: "
+
+    for n, path in enumerate(paths, start=1):
+        if len(paths) > 1:
+            print(f"\n[{n}/{len(paths)}] {path}", flush=True)
+        try:
+            cfg = load_config(path)
+            run_path = run_experiment(cfg, runs_dir, cache_dir, use_cache=use_cache)
+            run = load_run(run_path.name, runs_dir)
+            _print_metrics(run["meta"]["run_id"], cfg.name, run["metrics"])
+        except (ConfigError, CorpusError, ModelError) as exc:
+            print(f"{prefix(path)}{exc}", file=sys.stderr)
+            failed.append(path)
+        except Exception as exc:  # noqa: BLE001 - report and continue with the next config
+            log.exception("Run of %s failed", path)
+            print(f"{prefix(path)}{type(exc).__name__}: {exc}", file=sys.stderr)
+            failed.append(path)
+    if len(paths) > 1:
+        ok = len(paths) - len(failed)
+        line = f"\n{ok} of {len(paths)} configs ran."
+        if failed:
+            line += " Failed: " + ", ".join(str(f) for f in failed)
+        print(line)
+    return failed
 
 
 def _cmd_runs(args: argparse.Namespace) -> int:
@@ -134,24 +196,95 @@ def _cmd_cache(args: argparse.Namespace) -> int:
 
 
 def _cmd_ui(args: argparse.Namespace) -> int:
+    return start_ui(args.port, Path.cwd(), args.runs_dir, args.cache_dir)
+
+
+def start_ui(port: int, root: Path, runs_dir: Path, cache_dir: Path) -> int:
     import subprocess
 
     app = Path(__file__).parent / "ui" / "app.py"
     cmd = [
         sys.executable, "-m", "streamlit", "run", str(app),
-        "--server.port", str(args.port),
+        "--server.port", str(port),
         "--server.headless", "true",  # no first-run email prompt; the URL is logged below
         "--browser.gatherUsageStats", "false",
         "--",
-        "--root", str(Path.cwd()),
-        "--runs-dir", str(args.runs_dir.resolve()),
-        "--cache-dir", str(args.cache_dir.resolve()),
+        "--root", str(root.resolve()),
+        "--runs-dir", str(runs_dir.resolve()),
+        "--cache-dir", str(cache_dir.resolve()),
     ]
-    log.info("Starting the dashboard on http://localhost:%d (Ctrl+C to stop)", args.port)
+    log.info("Starting the dashboard on http://localhost:%d (Ctrl+C to stop)", port)
     try:
         return subprocess.call(cmd)
     except KeyboardInterrupt:
         return 0
+
+
+def _cmd_init(args: argparse.Namespace) -> int:
+    result = init_workspace(args.folder, force=args.force)
+    _print_init(result)
+    print("\nNext:")
+    print(f"  cd {args.folder}")
+    print("  ragbench run configs/bm25_section_1000.yaml")
+    print("  ragbench ui")
+    return 0
+
+
+def _print_init(result) -> None:
+    folder = result.folder
+    if result.created:
+        print(f"Created in {folder}:")
+        for group, label in (("corpora/", "sample corpus"), ("configs/", "configs"), ("runs/", "runs folder"),
+                             ("cache/", "cache folder")):
+            items = [p for p in result.created if p.startswith(group)]
+            if items:
+                print(f"  {group:<10} {label} ({len(items)} files)" if group in ("corpora/", "configs/")
+                      else f"  {group:<10} {label}")
+    if result.overwritten:
+        print(f"Replaced {len(result.overwritten)} files with the bundled versions (--force).")
+    if result.unchanged:
+        print(f"{len(result.unchanged)} bundled files were already present and unchanged.")
+    if not (result.created or result.overwritten):
+        print(f"{folder} is already a complete workspace; nothing was changed.")
+
+
+DEMO_CONFIGS = ["configs/bm25_section_1000.yaml", "configs/dense_minilm_section_1000.yaml"]
+
+
+def _cmd_demo(args: argparse.Namespace) -> int:
+    folder: Path = args.folder
+    if is_workspace(folder):
+        print(f"Using the existing workspace {folder}.")
+    else:
+        _print_init(init_workspace(folder))
+    print(
+        "\nRunning two configs on the sample corpus (4 Indian Acts, 48 questions):\n"
+        "  1. BM25 over section chunks (a few seconds)\n"
+        "  2. dense retrieval with all-MiniLM-L6-v2 over section chunks. The first time, this downloads\n"
+        "     the model from Hugging Face (about 90 MB) and embeds about 800 chunks on the CPU\n"
+        "     (typically under two minutes).\n",
+        flush=True,
+    )
+    with working_directory(folder):
+        failed = run_configs([Path(c) for c in DEMO_CONFIGS], Path("runs"), Path("cache"))
+        if failed:
+            print("\nSome demo runs failed (see above); the dashboard shows the runs that worked.", file=sys.stderr)
+        if args.no_ui:
+            print(f"\nDone. To look at the results: cd {folder} && ragbench ui")
+            return 2 if failed else 0
+        print(f"\nStarting the dashboard: http://localhost:{args.port}  (Ctrl+C to stop)", flush=True)
+        code = start_ui(args.port, Path.cwd(), Path("runs"), Path("cache"))
+    return 2 if failed else code
+
+
+def _cmd_verify_all(args: argparse.Namespace) -> int:
+    from .verify_all import verify_all
+
+    report = verify_all(args.run_ids, args.runs_dir, args.cache_dir, args.study_dir, args.report)
+    for row in report.rows:
+        print(f"{row.run_id:<26} {row.config:<40} {'identical' if row.identical else 'DIFFERENT'}")
+    print(f"\n{report.n_identical} of {len(report.rows)} runs reproduced identically. Report: {args.report}")
+    return 0 if report.all_identical else 1
 
 
 def _print_metrics(run_id: str, name: str, metrics: dict) -> None:

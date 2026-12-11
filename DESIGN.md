@@ -191,6 +191,16 @@ data; every number it shows comes from `analysis.py`.
   logging handler that streams log lines into `st.status`. Errors are shown in
   plain words; tracebacks go to the terminal log only.
 
+## Decision 8: distribution
+
+A reviewer should get from a clean computer to results with one command, so the
+wheel carries everything that command needs: the sample corpus text (not the
+PDFs) and the configs, as package data. `ragbench init` copies them into a
+workspace folder whose layout matches the repository (corpora/, configs/, runs/,
+cache/), so the same relative config paths work in both. The repository copies
+stay the source of truth; a test compares them byte for byte with the packaged
+copies. `smoke_test.yaml` is not bundled because it points at the test fixtures.
+
 ## Run folder
 
 ```
@@ -219,7 +229,10 @@ src/ragbench/
   runner.py       evaluate a config, store a run, verify a run
   store.py        run folder read/write
   analysis.py     run tables, paired bootstrap comparison, exports (no UI code)
-  cli.py          command-line interface
+  cli.py          command-line interface (run, verify-all, init, demo, ui, ...)
+  workspace.py    bundled sample data and `ragbench init`
+  verify_all.py   reproducibility report over many runs
+  data/           bundled corpus and configs (copies; see scripts/sync_package_data.py)
   ui/             Streamlit dashboard: app.py, pages/, common.py, forms.py
 ```
 

@@ -1,0 +1,28 @@
+# Retriever (section 1000 fixed): does BM25 + MiniLM with reciprocal rank fusion beat either alone?
+name: s07-section1000-hybrid-rrf
+corpus: corpora/indian_acts
+chunker:
+  type: section
+  max_size: 1000
+  include_heading: true
+retriever:
+  type: hybrid
+  bm25:
+    k1: 1.5
+    b: 0.75
+  dense:
+    model: sentence-transformers/all-MiniLM-L6-v2
+    query_prefix: ''
+    doc_prefix: ''
+    batch_size: 32
+    device: cpu
+  fusion: rrf
+  rrf_k: 60
+relevance:
+  min_overlap: 0.5
+k_values:
+- 1
+- 3
+- 5
+- 10
+seed: 0

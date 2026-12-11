@@ -1,0 +1,28 @@
+# Relevance-rule sensitivity: s07 judged with a looser rule (min_overlap 0.3).
+name: s13-section1000-hybrid-rrf-overlap03
+corpus: corpora/indian_acts
+chunker:
+  type: section
+  max_size: 1000
+  include_heading: true
+retriever:
+  type: hybrid
+  bm25:
+    k1: 1.5
+    b: 0.75
+  dense:
+    model: sentence-transformers/all-MiniLM-L6-v2
+    query_prefix: ''
+    doc_prefix: ''
+    batch_size: 32
+    device: cpu
+  fusion: rrf
+  rrf_k: 60
+relevance:
+  min_overlap: 0.3
+k_values:
+- 1
+- 3
+- 5
+- 10
+seed: 0

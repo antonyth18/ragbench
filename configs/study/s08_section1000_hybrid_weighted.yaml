@@ -1,0 +1,28 @@
+# Retriever (section 1000 fixed): does score-weighted fusion (dense_weight 0.5) differ from RRF?
+name: s08-section1000-hybrid-weighted
+corpus: corpora/indian_acts
+chunker:
+  type: section
+  max_size: 1000
+  include_heading: true
+retriever:
+  type: hybrid
+  bm25:
+    k1: 1.5
+    b: 0.75
+  dense:
+    model: sentence-transformers/all-MiniLM-L6-v2
+    query_prefix: ''
+    doc_prefix: ''
+    batch_size: 32
+    device: cpu
+  fusion: weighted
+  dense_weight: 0.5
+relevance:
+  min_overlap: 0.5
+k_values:
+- 1
+- 3
+- 5
+- 10
+seed: 0
