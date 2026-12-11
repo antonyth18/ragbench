@@ -17,7 +17,25 @@ log = logging.getLogger(__name__)
 
 
 class ModelError(Exception):
-    """Raised when a model cannot be loaded. The message is shown to the user."""
+    """Raised when a model cannot be loaded or gives unusable output. The message is shown to the user."""
+
+
+def realign_parameters(module, alignment: int = 64) -> int:
+    """Copy any parameter or buffer whose memory is not `alignment`-byte aligned; return how many.
+
+    Some safetensors files are memory-mapped so that a weight starts at an odd
+    address. On at least macOS arm64 with torch 2.10, a float32 matrix multiply
+    on such a weight returns garbage (values near 3e38, then NaN), with no error.
+    cross-encoder/ms-marco-MiniLM-L-6-v2 is one such file. A copy is aligned.
+    """
+    if not (hasattr(module, "parameters") and hasattr(module, "buffers")):
+        return 0
+    moved = 0
+    for tensor in list(module.parameters()) + list(module.buffers()):
+        if tensor.numel() and tensor.data_ptr() % alignment:
+            tensor.data = tensor.data.clone()
+            moved += 1
+    return moved
 
 
 def _load(class_name: str, name: str, device: str):
@@ -29,13 +47,27 @@ def _load(class_name: str, name: str, device: str):
             "configs (pip install 'sentence-transformers>=3.0')"
         ) from exc
     try:
-        return getattr(st, class_name)(name, device=device)
+        model = getattr(st, class_name)(name, device=device)
     except Exception as exc:  # noqa: BLE001 - any loading failure becomes one readable message
         raise ModelError(
             f"Could not load model '{name}' on device '{device}': {exc}. "
             "The first use of a model downloads it from Hugging Face; check the model name and "
             "your internet connection, or give the path of a local model folder instead."
         ) from exc
+    moved = realign_parameters(model)
+    if moved:
+        log.debug("Copied %d misaligned tensors of %s", moved, name)
+    return model
+
+
+def _check_finite(values: np.ndarray, name: str, what: str) -> np.ndarray:
+    if not np.isfinite(values).all():
+        bad = int((~np.isfinite(values)).sum())
+        raise ModelError(
+            f"Model '{name}' returned {bad} non-finite {what} (NaN or infinity); its output cannot be used. "
+            "Try another device, or another version of torch."
+        )
+    return values
 
 
 class SentenceTransformerEmbedder:
@@ -48,6 +80,11 @@ class SentenceTransformerEmbedder:
     def max_seq_length(self) -> int:
         return int(self._model.max_seq_length)
 
+    def count_tokens(self, texts: list[str]) -> list[int]:
+        """Tokens per text as the model sees them (special tokens included, before truncation)."""
+        ids = self._model.tokenizer(list(texts), add_special_tokens=True, verbose=False)["input_ids"]
+        return [len(x) for x in ids]
+
     def encode(self, texts: list[str], batch_size: int = 32) -> np.ndarray:
         """float32 array of shape (len(texts), dim), every row L2-normalised."""
         vectors = self._model.encode(
@@ -57,7 +94,7 @@ class SentenceTransformerEmbedder:
             convert_to_numpy=True,
             normalize_embeddings=True,
         )
-        return np.asarray(vectors, dtype=np.float32)
+        return _check_finite(np.asarray(vectors, dtype=np.float32), self.name, "embedding values")
 
 
 class SentenceTransformerCrossEncoder:
@@ -76,7 +113,7 @@ class SentenceTransformerCrossEncoder:
             show_progress_bar=False,
             convert_to_numpy=True,
         )
-        return np.asarray(scores, dtype=np.float32).reshape(-1)
+        return _check_finite(np.asarray(scores, dtype=np.float32).reshape(-1), self.name, "scores")
 
 
 @functools.lru_cache(maxsize=None)

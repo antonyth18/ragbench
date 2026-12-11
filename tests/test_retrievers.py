@@ -80,6 +80,7 @@ def test_dense_warns_about_long_chunks(fake_models, chunks, caplog):
     corpus = load_corpus(FIXTURE)
     build_retriever(_cfg(retriever={"type": "dense"}).retriever, chunk_documents(corpus.documents, long.chunker))
     assert "longer than" in caplog.text and "128 tokens" in caplog.text
+    assert "estimated as characters / 4" in caplog.text
 
 
 # --- hybrid and reranker ------------------------------------------------------------------
@@ -123,3 +124,15 @@ def test_reranker_ties_keep_first_stage_order(fake_models, chunks):
     candidates = [(4, 9.0), (2, 8.0), (0, 7.0)]
     # a query sharing no words with any chunk: every cross-encoder score is 0
     assert reranker.rerank("zzzz qqqq", candidates) == [(4, 0.0), (2, 0.0), (0, 0.0)]
+
+
+def test_dense_counts_long_chunks_with_the_tokenizer_when_it_can(fake_models, chunks, caplog, monkeypatch):
+    from conftest import FakeEmbedder
+
+    # one "token" per word: no fixture chunk has more than 128 words, except the ones we lengthen
+    monkeypatch.setattr(FakeEmbedder, "count_tokens", lambda self, texts: [len(t.split()) * 100 for t in texts],
+                        raising=False)
+    build_retriever(_cfg(retriever={"type": "dense"}).retriever, chunks)
+    n = len(chunks)
+    assert f"{n} of {n} chunks (100.0%) are longer than" in caplog.text
+    assert "counted with the model's tokenizer" in caplog.text

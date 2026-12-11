@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pytest
 
+from ragbench import cli
 from ragbench.cli import main
 from ragbench.config import parse_config
 from ragbench.corpus import load_corpus
@@ -192,3 +193,45 @@ def test_verify_all_without_study_configs_checks_all_runs(tmp_path, capsys):
                  "--study-dir", str(tmp_path / "empty"), "--report", str(tmp_path / "r.md")])
     assert code == 0
     assert "3 of 3 runs reproduced identically" in capsys.readouterr().out
+
+
+def _listening_socket():
+    import socket
+
+    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    sock.bind(("127.0.0.1", 0))
+    sock.listen(1)
+    return sock
+
+
+def test_port_in_use_detects_a_listening_port():
+    sock = _listening_socket()
+    try:
+        assert cli.port_in_use(sock.getsockname()[1])
+    finally:
+        port = sock.getsockname()[1]
+        sock.close()
+    assert not cli.port_in_use(port)
+
+
+def test_ui_on_a_busy_port_is_a_plain_error(tmp_path, capsys, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    sock = _listening_socket()
+    port = sock.getsockname()[1]
+    try:
+        assert cli.main(["ui", "--port", str(port)]) == 2
+    finally:
+        sock.close()
+    err = capsys.readouterr().err
+    assert f"port {port} is already in use" in err and f"--port {port + 1}" in err
+
+
+def test_demo_checks_the_port_before_running_anything(tmp_path, capsys):
+    sock = _listening_socket()
+    port = sock.getsockname()[1]
+    try:
+        assert cli.main(["demo", str(tmp_path / "ws"), "--port", str(port)]) == 2
+    finally:
+        sock.close()
+    assert "already in use" in capsys.readouterr().err
+    assert not (tmp_path / "ws" / "runs").exists() or not any((tmp_path / "ws" / "runs").iterdir())

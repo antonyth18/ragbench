@@ -223,7 +223,8 @@ src/ragbench/
   corpus.py       corpus folder loading and validation, quote resolution, data hash
   chunking.py     fixed, sentence and section chunkers; every chunk keeps its character offsets
   cache.py        on-disk cache for BM25 indexes and chunk embeddings
-  models.py       lazy sentence-transformers wrappers (embedder, cross-encoder)
+  models.py       lazy sentence-transformers wrappers (embedder, cross-encoder); weights
+                  realigned after loading, NaN output is an error
   retrievers/     base interface, bm25, dense, hybrid (fusion), rerank (reranker, pipeline)
   metrics.py      relevance rule and metrics (pure functions)
   runner.py       evaluate a config, store a run, verify a run
@@ -234,6 +235,16 @@ src/ragbench/
   verify_all.py   reproducibility report over many runs
   data/           bundled corpus and configs (copies; see scripts/sync_package_data.py)
   ui/             Streamlit dashboard: app.py, pages/, common.py, forms.py
+```
+
+```
+scripts/
+  pdf_to_text.py, check_corpus.py   build and check the sample corpus from the PDFs
+  sync_package_data.py              copy corpora/indian_acts and configs/ into src/ragbench/data
+  record_environment.py             study/environment.md
+  make_study_results.py             study/results.md, comparisons.md, figures/ from the stored runs
+  make_release.py                   the wheel and dist/ragbench-<version>.zip
+study/                              STUDY.md, the generated files and the 14 runs (study/runs/)
 ```
 
 ## Not built yet

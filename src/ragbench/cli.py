@@ -5,7 +5,7 @@
     ragbench runs                  list stored runs
     ragbench verify RUN_ID         re-run a stored run and check the metrics are identical
     ragbench cache [--clear]       show (or delete) cached BM25 indexes and embeddings
-    ragbench ui [--port 8501]      start the web dashboard
+    ragbench ui [--port 8501] [--host localhost]   start the web dashboard
     ragbench verify-all [RUN_ID...] re-run many runs without the cache and write a report
     ragbench init [FOLDER]         create a workspace with the sample corpus and configs
     ragbench demo [FOLDER]         init, run a BM25 and a dense config, start the dashboard
@@ -67,6 +67,8 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("ui", help="start the web dashboard (Streamlit)")
     p.add_argument("--port", type=int, default=8501)
+    p.add_argument("--host", default="localhost",
+                   help="address to listen on (default localhost: this computer only; 0.0.0.0 for the network)")
     p.set_defaults(func=_cmd_ui)
 
     p = sub.add_parser("verify-all", help="re-run many runs without the cache and write a reproducibility report")
@@ -84,6 +86,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("folder", type=Path, nargs="?", default=DEFAULT_WORKSPACE)
     p.add_argument("--no-ui", action="store_true", help="do not start the dashboard")
     p.add_argument("--port", type=int, default=8501)
+    p.add_argument("--host", default="localhost", help="address the dashboard listens on (default localhost)")
     p.set_defaults(func=_cmd_demo)
 
     args = parser.parse_args(argv)
@@ -196,15 +199,42 @@ def _cmd_cache(args: argparse.Namespace) -> int:
 
 
 def _cmd_ui(args: argparse.Namespace) -> int:
-    return start_ui(args.port, Path.cwd(), args.runs_dir, args.cache_dir)
+    return start_ui(args.port, Path.cwd(), args.runs_dir, args.cache_dir, host=args.host)
 
 
-def start_ui(port: int, root: Path, runs_dir: Path, cache_dir: Path) -> int:
+def port_in_use(port: int) -> bool:
+    """True if something on this computer already accepts connections on the port."""
+    import socket
+
+    for family, address in ((socket.AF_INET, "127.0.0.1"), (socket.AF_INET6, "::1")):
+        try:
+            with socket.socket(family, socket.SOCK_STREAM) as sock:
+                sock.settimeout(0.5)
+                if sock.connect_ex((address, port)) == 0:
+                    return True
+        except OSError:  # e.g. no IPv6 on this machine
+            continue
+    return False
+
+
+def _port_error(port: int) -> int:
+    print(
+        f"Error: port {port} is already in use (perhaps by another ragbench dashboard). "
+        f"Stop that program, or choose another port: --port {port + 1}",
+        file=sys.stderr,
+    )
+    return 2
+
+
+def start_ui(port: int, root: Path, runs_dir: Path, cache_dir: Path, host: str = "localhost") -> int:
     import subprocess
 
+    if port_in_use(port):
+        return _port_error(port)
     app = Path(__file__).parent / "ui" / "app.py"
     cmd = [
         sys.executable, "-m", "streamlit", "run", str(app),
+        "--server.address", host,
         "--server.port", str(port),
         "--server.headless", "true",  # no first-run email prompt; the URL is logged below
         "--browser.gatherUsageStats", "false",
@@ -213,7 +243,8 @@ def start_ui(port: int, root: Path, runs_dir: Path, cache_dir: Path) -> int:
         "--runs-dir", str(runs_dir.resolve()),
         "--cache-dir", str(cache_dir.resolve()),
     ]
-    log.info("Starting the dashboard on http://localhost:%d (Ctrl+C to stop)", port)
+    url_host = "localhost" if host in ("localhost", "127.0.0.1", "0.0.0.0", "::") else host
+    log.info("Starting the dashboard on http://%s:%d (Ctrl+C to stop)", url_host, port)
     try:
         return subprocess.call(cmd)
     except KeyboardInterrupt:
@@ -265,6 +296,8 @@ def _cmd_demo(args: argparse.Namespace) -> int:
         "     (typically under two minutes).\n",
         flush=True,
     )
+    if not args.no_ui and port_in_use(args.port):  # say so now, not after the runs
+        return _port_error(args.port)
     with working_directory(folder):
         failed = run_configs([Path(c) for c in DEMO_CONFIGS], Path("runs"), Path("cache"))
         if failed:
@@ -272,8 +305,7 @@ def _cmd_demo(args: argparse.Namespace) -> int:
         if args.no_ui:
             print(f"\nDone. To look at the results: cd {folder} && ragbench ui")
             return 2 if failed else 0
-        print(f"\nStarting the dashboard: http://localhost:{args.port}  (Ctrl+C to stop)", flush=True)
-        code = start_ui(args.port, Path.cwd(), Path("runs"), Path("cache"))
+        code = start_ui(args.port, Path.cwd(), Path("runs"), Path("cache"), host=args.host)
     return 2 if failed else code
 
 

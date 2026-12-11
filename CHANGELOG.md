@@ -1,5 +1,51 @@
 # Changelog
 
+## 1.0.0 (2026-12-11)
+
+First release. Installs from a wheel, runs on the bundled corpus with one
+command, and ships the study that compares 14 retrieval setups.
+
+### Added
+- Packaging: the sample corpus (`indian_acts`, without the PDFs) and the
+  configs are bundled in the package (`src/ragbench/data/`); a test keeps them
+  identical to the repository copies (`scripts/sync_package_data.py` updates them).
+- `ragbench init [FOLDER]`: creates a workspace with corpora/, configs/, runs/
+  and cache/; refuses to overwrite changed files unless `--force`.
+- `ragbench demo [FOLDER] [--no-ui]`: init, run a BM25 and a dense config on the
+  sample corpus, then start the dashboard.
+- `ragbench verify-all [RUN_ID...]`: re-runs many runs with the cache disabled
+  and writes a reproducibility report (`study/reproducibility.md` by default).
+- The study: configs `configs/study/s01`–`s14`; `scripts/record_environment.py`;
+  `scripts/make_study_results.py` (tables, paired comparisons, figures, all from
+  the stored runs); `study/` with STUDY.md, the generated files and the 14 runs.
+- `scripts/make_release.py`: builds the wheel and the source zip.
+- Dev extra: `build`, `matplotlib`.
+
+### Changed
+- `ragbench run` takes several config files and runs them one after another; a
+  failing config is reported and the others still run (exit code 2 if any failed).
+- Without `-v`, only ragbench's own INFO lines are logged; libraries (such as the
+  Hugging Face download client) show warnings and errors only.
+- The dashboard listens on this computer only (`localhost`); `ragbench ui --host
+  0.0.0.0` (also `demo --host`) makes it reachable from the network.
+- `ragbench ui` and `ragbench demo` check the port first: a port in use is a plain
+  error that names another port to try, and `demo` says so before running anything.
+- A config that gives the same key twice is rejected (YAML would silently keep the
+  last value).
+- The warning about chunks longer than an embedding model's input limit counts
+  tokens with the model's tokenizer instead of estimating them from characters.
+
+### Fixed
+- Reranking had no effect on some machines: the cross-encoder
+  `cross-encoder/ms-marco-MiniLM-L-6-v2` returned NaN for every score (weights
+  memory-mapped at a misaligned address give garbage in float32 matrix
+  multiplication on macOS arm64 with torch 2.10), and sorting NaN scores kept
+  the first-stage order. Models are now copied to aligned memory after loading,
+  and a model that returns NaN or infinite values stops the run with an error.
+
+### Removed
+- `Comparison.as_dict()` (unused).
+
 ## 0.3.0 (Day 3)
 
 ### Added

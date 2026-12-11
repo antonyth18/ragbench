@@ -123,3 +123,17 @@ def test_config_hash_ignores_key_order():
 def test_top_k_breaks_ties_by_index():
     scores = np.array([1.0, 3.0, 3.0, 0.5, 3.0])
     assert [i for i, _ in top_k(scores, 4)] == [1, 2, 4, 0]
+
+
+def test_config_with_a_repeated_key_is_rejected(tmp_path):
+    # Plain YAML keeps the last of two equal keys without a word; a config must not.
+    from ragbench.config import ConfigError, load_config
+
+    path = tmp_path / "dup.yaml"
+    path.write_text(
+        "name: dup\ncorpus: corpora/x\nchunker: {type: fixed}\n"
+        "retriever:\n  type: dense\n  batch_size: 8\n  batch_size: 32\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(ConfigError, match="'batch_size' is given more than once"):
+        load_config(path)

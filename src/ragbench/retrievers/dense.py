@@ -51,12 +51,18 @@ class DenseRetriever(Retriever):
 
     def _warn_long_chunks(self, texts: list[str]) -> None:
         limit = self.embedder.max_seq_length
-        long = sum(1 for t in texts if len(t) / CHARS_PER_TOKEN > limit)
+        count_tokens = getattr(self.embedder, "count_tokens", None)
+        if count_tokens is not None:
+            long = sum(1 for n in count_tokens(texts) if n > limit)
+            how = "counted with the model's tokenizer"
+        else:
+            long = sum(1 for t in texts if len(t) / CHARS_PER_TOKEN > limit)
+            how = f"estimated as characters / {CHARS_PER_TOKEN}"
         if long:
             log.warning(
-                "About %d of %d chunks (%.0f%%) are longer than %s's limit of %d tokens "
-                "(estimated as characters / %d); the model ignores the rest of those chunks",
-                long, len(texts), 100 * long / len(texts), self.cfg.model, limit, CHARS_PER_TOKEN,
+                "%d of %d chunks (%.1f%%) are longer than %s's limit of %d tokens (%s); "
+                "the model reads only the first %d tokens of those chunks",
+                long, len(texts), 100 * long / len(texts), self.cfg.model, limit, how, limit,
             )
 
     def encode_query(self, query: str) -> np.ndarray:

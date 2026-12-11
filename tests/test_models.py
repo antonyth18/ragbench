@@ -22,6 +22,8 @@ class _StandInST:
 
     def encode(self, texts, **kwargs):
         self.calls.append((list(texts), kwargs))
+        if self.name == "nan/model":
+            return np.full((len(texts), 3), np.nan)
         return np.ones((len(texts), 3), dtype=np.float64) / np.sqrt(3)
 
 
@@ -32,6 +34,8 @@ class _StandInCE:
 
     def predict(self, pairs, **kwargs):
         self.calls.append((list(pairs), kwargs))
+        if self.name == "nan/model":
+            return np.full((len(pairs), 1), np.nan)
         return np.arange(len(pairs), dtype=np.float64)[:, None]
 
 
@@ -102,3 +106,35 @@ def test_bm25_only_code_does_not_import_torch():
     )
     out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True)
     assert out.stdout.strip() == "False False"
+
+
+def test_nan_scores_are_a_model_error_not_a_silent_ranking(stand_in):
+    # A cross-encoder that returns NaN must stop the run: sorting NaN scores keeps the
+    # first-stage order and would make a reranker look like it changed nothing.
+    ce = models.SentenceTransformerCrossEncoder("nan/model", device="cpu")
+    with pytest.raises(models.ModelError, match="returned 2 non-finite scores"):
+        ce.score("q", ["x", "y"])
+
+
+def test_nan_embeddings_are_a_model_error(stand_in):
+    emb = models.SentenceTransformerEmbedder("nan/model", device="cpu")
+    with pytest.raises(models.ModelError, match="non-finite embedding values"):
+        emb.encode(["a"])
+
+
+def test_realign_copies_misaligned_weights_and_keeps_values():
+    torch = pytest.importorskip("torch")
+    layer = torch.nn.Linear(4, 3)
+    original = layer.weight.detach().clone()
+    backing = torch.zeros(1 + original.numel(), dtype=torch.float32)
+    backing[1:] = original.flatten()
+    layer.weight.data = backing[1:].view(3, 4)  # starts 4 bytes into its storage
+    assert layer.weight.data_ptr() % 64 != 0
+    assert models.realign_parameters(layer) == 1
+    assert layer.weight.data_ptr() % 64 == 0
+    assert torch.equal(layer.weight, original)
+    assert models.realign_parameters(layer) == 0
+
+
+def test_realign_ignores_objects_without_parameters():
+    assert models.realign_parameters(object()) == 0

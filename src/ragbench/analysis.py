@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import asdict, dataclass, field
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import numpy as np
@@ -261,9 +261,6 @@ class Comparison:
     a_better: int
     tied: int
     verdict: str
-
-    def as_dict(self) -> dict:
-        return asdict(self)
 
 
 def paired_bootstrap(diffs, n_boot: int = 10000, seed: int = 0) -> tuple[float, float, float]:
